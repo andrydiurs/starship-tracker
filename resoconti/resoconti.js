@@ -126,11 +126,11 @@
   function renderMese(R, idx) {
     document.title = R.titolo + " · Resoconti · Starship Tracker";
     $("updated").innerHTML = "Resoconto mensile · aggiornato al <strong>" + esc(R.aggiornato) + "</strong>";
-    var nx = 0;
+    var nx = 0, NX = R.prossimo || R.novembre, NXID = R.prossimo ? "prossimo" : "novembre";
     R.sezioni.forEach(function (s) { s.blocchi.forEach(function (b) { if (b.x) nx++; }); });
     var toc = R.sezioni.map(function (s) {
       return '<a class="toc-item acc-' + s.k + '" href="#' + s.k + '">' + ico(s.k, "sm") + "<span>" + esc(s.titolo) + "</span></a>";
-    }).join("") + (R.timeline ? '<a class="toc-item acc-test" href="#timeline">' + ico("timeline", "sm") + "<span>" + esc(R.timeline.titolo) + "</span></a>" : "") + '<a class="toc-item acc-prossimo" href="#novembre">' + ico("prossimo", "sm") + "<span>" + esc(R.novembre.titolo) + "</span></a>";
+    }).join("") + (R.timeline ? '<a class="toc-item acc-test" href="#timeline">' + ico("timeline", "sm") + "<span>" + esc(R.timeline.titolo) + "</span></a>" : "") + (NX ? '<a class="toc-item acc-prossimo" href="#' + NXID + '">' + ico("prossimo", "sm") + "<span>" + esc(NX.titolo) + "</span></a>" : "");
     var h = '<div class="report-grid"><aside class="report-toc" aria-label="Indice"><p class="toc-label">In questo resoconto</p><nav>' + toc + '</nav><a class="toc-back" href="./">' + svg("book") + "Tutti i resoconti</a></aside>";
     h += '<article class="report">';
     h += '<header class="card report-hero"><p class="kicker">' + svg("book") + esc(R.occhiello) + " · " + esc(R.mese) + "</p><h1>" + esc(R.titolo) + '</h1><p class="report-note">' + svg("info") + "<span>" + rich(R.nota) + '</span></p><div class="prose lead">' + R.intro.map(function (p) { return "<p>" + rich(p) + "</p>"; }).join("") + '</div><p class="report-meta">' + esc(R.periodo) + " · " + R.sezioni.length + " sezioni · " + nx + " post da X</p></header>";
@@ -138,7 +138,7 @@
       h += '<section class="card accented acc-' + s.k + ' report-sec" id="' + s.k + '"><div class="sec-head">' + ico(s.k) + "<h2>" + esc(s.titolo) + "</h2>" + (s.sottotitolo ? '<p class="sub">' + esc(s.sottotitolo) + "</p>" : "") + '</div><div class="prose">' + blocchi(s.blocchi, s.k) + "</div></section>";
     });
     if (R.timeline) h += renderTimeline(R.timeline);
-    h += '<section class="card accented acc-prossimo report-sec" id="novembre"><div class="sec-head">' + ico("prossimo") + "<h2>" + esc(R.novembre.titolo) + '</h2></div><div class="prose">' + blocchi(R.novembre.blocchi, "prossimo") + "</div></section>";
+    if (NX) h += '<section class="card accented acc-prossimo report-sec" id="' + NXID + '"><div class="sec-head">' + ico("prossimo") + "<h2>" + esc(NX.titolo) + '</h2></div><div class="prose">' + blocchi(NX.blocchi, "prossimo") + "</div></section>";
     if (R.fonti && R.fonti.length) {
       h += '<section class="card report-sec" id="fonti"><div class="sec-head">' + ico("notizie", "sm acc-notizie") + '<h3>Fonti principali</h3></div><ul class="rfonti">' + R.fonti.map(function (f) {
         return '<li><a href="' + esc(f.url) + '" target="_blank" rel="noopener noreferrer">' + esc(f.label) + svg("ext") + "</a></li>";

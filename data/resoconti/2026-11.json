@@ -1,0 +1,650 @@
+{
+ "id": "2026-11",
+ "mese": "Novembre 2026",
+ "titolo": "Novembre 2026: la prima Ship afferrata dalla torre",
+ "occhiello": "Resoconto mensile",
+ "periodo": "1-30 novembre 2026",
+ "aggiornato": "1 dic 2026, 08:52",
+ "nota": "Resoconto completo del mese, dal 1° al 30 novembre, con le notizie arrivate fino alla mattina del 1° dicembre. Date e orari in ora di Roma; le date provvisorie (NET), le stime e le segnalazioni della community sono indicate come non ufficiali o non confermate.",
+ "sommario": "Il Flight 15 decolla il 13 novembre e il giorno dopo la Ship 42 torna dall'orbita e viene afferrata dai chopsticks; Booster 22 devia invece nel Golfo. Poi la coppia del Flight 17 a Massey's e un Flight 16 ancora senza data.",
+ "intro": [
+  "Novembre è stato il mese in cui Starship è tornata a casa. Dopo un mese di ottobre passato a terra, il [Flight 15](https://www.spacex.com/launches/starship-flight-15/) è decollato da Starbase venerdì 13 novembre alle 23:47 ora di Roma con l'obiettivo dichiarato di afferrare con la torre entrambi gli stadi. Il Super Heavy, Booster 22, ha interrotto da solo il ritorno ed è finito nel Golfo del Messico; la Ship 42, invece, ha raggiunto l'orbita, rilasciato 26 satelliti Starlink V3, è rimasta in volo per oltre 22 ore e sabato 14 novembre alle 22:20 è stata catturata dai chopsticks del Pad 2. Secondo [NASASpaceflight](https://www.nasaspaceflight.com/2026/11/starship-flight-15-spacex-history/) è la prima volta che uno stadio superiore di Starship viene recuperato dalla torre dopo una missione orbitale; [Jonathan McDowell](https://x.com/planet4589/status/2121717075437588971) ha ricordato che non si recuperava uno stadio superiore orbitale dai tempi dello Space Shuttle.",
+  "Il lancio è arrivato al termine di due settimane scandite da date e documenti: il NET è passato dal 12 al 13 novembre, SpaceX lo ha ufficializzato il 7, e la modifica della licenza FAA, la VOL 23-129 revisione 10, è stata emessa solo il giorno stesso del decollo, circa quattro ore prima secondo NSF. Nella seconda metà del mese l'attenzione si è spostata sui veicoli successivi: la Ship 44 e il Booster 24, indicati come coppia del Flight 17, hanno completato le prove criogeniche a Massey's e sono rientrati insieme al sito di produzione, mentre il Flight 16 con Booster 23 e Ship 43 è arrivato al 30 novembre senza una data ufficiale e con un'incognita in più: partirà dalla Florida, come previsto a ottobre, o di nuovo da Starbase?"
+ ],
+ "sezioni": [
+  {
+   "k": "siti",
+   "titolo": "Cantieri",
+   "sottotitolo": "Il Pad 2 tra due catture, il Pad 1 che cresce, la Gigabay che chiude le porte",
+   "blocchi": [
+    {
+     "p": "Il mese si è aperto con il Pad 2 al centro di tutto. Il 3 novembre [@VickiCocks15](https://x.com/VickiCocks15/status/2117698839163601197) ha documentato i lavori sui bracci di sgancio rapido del booster (BQD) per ossigeno liquido e metano; il 5 novembre la torre ha ripetuto prove di chopsticks e del sistema ad acqua, riassunte in un [timelapse di RGV Aerial Photography](https://x.com/RGVaerialphotos/status/2118557148183683543), e tra il 6 e l'8 novembre sono state provate più volte le morse di ritenuta del booster, prima una per una e poi tutte insieme (osservazioni della community, [non confermate da SpaceX](https://x.com/VickiCocks15/status/2119580715314491576)). Il 10 novembre è comparsa anche una restrizione di volo per «test ad alta energia» al sito di lancio a partire dal 12, che [non riguardava il lancio](https://x.com/NASASpaceflight/status/2120223623948759502): il tipo di prova non è stato chiarito."
+    },
+    {
+     "p": "Dopo la cattura della Ship 42, la torre è tornata rapidamente cantiere. La Ship è stata calata dai chopsticks il 15 novembre verso le 19:56 e ha percorso la strada verso il sito di produzione in una piccola «parata», arrivando poco dopo la mezzanotte. Nei giorni seguenti la community ha segnalato il ritorno della struttura di servizio nel supporto di lancio, i chopsticks abbassati alla base della torre il 18 e nuove prove dei BQD; tra il 25 e il 26 novembre sono stati sostituiti [entrambi i puntoni stabilizzatori dei chopsticks](https://x.com/VickiCocks15/status/2125737115405173188), prima il sinistro e poi il destro, senza che sia chiaro se si trattasse di pezzi nuovi o rigenerati (non confermato)."
+    },
+    {
+     "x": {
+      "autore": "@NASASpaceflight",
+      "data": "15 nov",
+      "ora": "19:56",
+      "testo": "La Ship 42 viene calata dalla torre del Pad 2 prima della «parata» verso il sito di produzione.",
+      "url": "https://x.com/NASASpaceflight/status/2122041138748231857",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2122041054887055360/img/mn66RbIavgvF9kwz.jpg",
+        "w": 1048,
+        "h": 588
+       }
+      ]
+     }
+    },
+    {
+     "p": "Il Pad 1, la prima rampa di Starbase in ricostruzione, è avanzato per tutto il mese. Il 10 novembre NSF ha mostrato l'installazione della [seconda delle quattro pareti inclinate del flame trench](https://x.com/NASASpaceflight/status/2120268988621971885), seguita il 20 da un'altra sezione sollevata dalla gru LR11000 noleggiata. Il 12 novembre un account locale ha ripreso in autostrada l'[estensione del braccio di rifornimento della Ship destinata al Pad 1](https://x.com/CSI_Starbase/status/2120894203987202295) e il 17 i chopsticks della torre sono stati portati a metà altezza. A fine mese il supporto di lancio era ancora nel lotto di Sanchez: secondo una stima di [RGV Aerial Photography](https://x.com/RGVaerialphotos/status/2126827502400401479), basata sui tempi dei veicoli precedenti e quindi non ufficiale, il primo booster potrebbe arrivare al Pad 1 in circa una settimana e una ship a metà dicembre."
+    },
+    {
+     "x": {
+      "autore": "@NASASpaceflight",
+      "data": "10 nov",
+      "ora": "22:34",
+      "testo": "Pad 1: in installazione la seconda delle quattro pareti inclinate del flame trench.",
+      "url": "https://x.com/NASASpaceflight/status/2120268988621971885",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HWy0d_WWkAAXaXu.jpg",
+        "w": 1054,
+        "h": 585
+       }
+      ]
+     }
+    },
+    {
+     "p": "La Gigabay di Starbase, l'enorme edificio di integrazione accanto alla Starfactory, ha raggiunto diversi traguardi. Il 3 novembre è stato rimosso il braccio della [terza delle quattro gru a torre](https://x.com/efraser77/status/2117766071575089429); il 7 la Ship 40, recuperata dall'Oceano Indiano, è diventata il primo veicolo a entrarci, anche se NSF ha precisato che questo non significa che l'edificio sia operativo. Il 23 novembre la porta principale destra è stata [chiusa per la prima volta](https://x.com/RGVaerialphotos/status/2125014299609645490) e nel frattempo è avanzato il collegamento coperto con la Starfactory."
+    },
+    {
+     "x": {
+      "autore": "@RGVaerialphotos",
+      "data": "24 nov",
+      "ora": "00:51",
+      "testo": "Gigabay di Starbase: la porta principale destra chiusa per la prima volta.",
+      "url": "https://x.com/RGVaerialphotos/status/2125014299609645490",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2125014014728286208/img/OuIShiQekdzbxyTa.jpg",
+        "w": 3840,
+        "h": 2160
+       }
+      ]
+     }
+    },
+    {
+     "p": "A Massey's, il sito di prova dei serbatoi e delle accensioni, novembre è stato un mese di pulizie. Il 3 novembre RGV ha fotografato l'articolo di prova S43.1 dentro il «Can Crusher» con [un secondo banco in costruzione accanto](https://x.com/RGVaerialphotos/status/2117546071882702870); il 18 è iniziata la demolizione della [Ship 39.1](https://x.com/RGVaerialphotos/status/2122853716818804854), l'articolo di prova della sezione di coda Block 3, e il 26 quella del test article del serbatoio LOX di atterraggio del booster (non confermato). I banchi «thrust simulator» di Ship e Booster sono andati e tornati tra Massey's e Sanchez per accompagnare le prove della coppia del Flight 17. Sul fronte delle infrastrutture minori, una richiesta depositata nello stato del Texas e [riportata da Texas Construction Hub](https://www.texasconstructionhub.com/stories/spacex-mcgregor-storage-starship-park-filings) descrive un nuovo magazzino a McGregor e uno «Starship Park» commemorativo a Starbase."
+    },
+    {
+     "x": {
+      "autore": "@RGVaerialphotos",
+      "data": "18 nov",
+      "ora": "01:45",
+      "testo": "A Massey's viene demolita la Ship 39.1, l'articolo di prova della sezione di coda Block 3.",
+      "url": "https://x.com/RGVaerialphotos/status/2122853716818804854",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HXXj65iasAAQaq5.jpg",
+        "w": 4096,
+        "h": 2731
+       }
+      ]
+     }
+    },
+    {
+     "p": "In Florida il pad Starship del LC-39A ha svolto il 5 novembre un [test completo del sistema ad acqua](https://x.com/NASASpaceflight/status/2118473546813043048), ripetuto in serata secondo Erik Fraser di NSF. Kiko Dontchev, vicepresidente lancio di SpaceX, ha detto ad [Ars Technica](https://arstechnica.com/space/2026/11/spacex-now-fundamentally-an-infrastructure-company-senior-official-says/) che il 39A è «di fatto completo» e che SpaceX spera di fare i primi trasporti via chiatta verso Cape Canaveral a dicembre. Il 29 novembre, con il lancio di Cygnus NG-25 da SLC-40, è tornato a volare un [Falcon 9 dalla Florida](https://www.spacex.com/launches/lc-39a), chiudendo la pausa di circa sei settimane annunciata in ottobre. Resta invece non confermata la notizia, rilanciata da alcuni account il 4 novembre, di un avviso NASA per circa 55 acri a sud di Schwartz Road destinati a un banco per static fire."
+    },
+    {
+     "x": {
+      "autore": "@NASASpaceflight",
+      "data": "5 nov",
+      "ora": "23:40",
+      "testo": "Il pad Starship del LC-39A in Florida durante un test completo del sistema ad acqua.",
+      "url": "https://x.com/NASASpaceflight/status/2118473546813043048",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2118473482933555200/img/sALveheRoruRsaIN.jpg",
+        "w": 1064,
+        "h": 592
+       }
+      ]
+     }
+    },
+    {
+     "p": "Sul piano normativo, la FAA ha trasformato in [incontri solo virtuali](https://www.federalregister.gov/documents/full_text/text/2026/11/10/2026-22898.txt) le sessioni pubbliche del 17, 18 e 19 novembre sulla revisione ambientale (PEIS) che potrebbe portare Starbase fino a 456 lanci l'anno, e ha prorogato la raccolta dei commenti dal 30 novembre al 7 dicembre. Secondo [KRGV](https://www.krgv.com/videos/faa-holds-first-online-public-meetings-on-spacex-request-to-expand-boca-chica-launches/) la scelta era legata al lancio del Flight 15."
+    }
+   ]
+  },
+  {
+   "k": "prototipi",
+   "titolo": "Prototipi",
+   "sottotitolo": "Booster 22 e Ship 42 al pad, la Ship catturata, la coppia del Flight 17 in pista",
+   "blocchi": [
+    {
+     "p": "I due veicoli del Flight 15 hanno passato la prima settimana del mese nelle Mega Bay per i controlli finali. Nella notte tra il 9 e il 10 novembre Booster 22 è uscito dalla Mega Bay 1 ed è stato sollevato sul supporto di lancio del Pad 2 verso le 04:34. Il 10 novembre [SpaceX](https://x.com/SpaceX/status/2120220290219208884) ha confermato che si trattava del primo Super Heavy V3 destinato al ritorno e alla cattura, e che all'arrivo era stato usato per le ultime prove di cattura, compreso uno «squeeze test» sospeso all'altezza dei chopsticks."
+    },
+    {
+     "x": {
+      "autore": "@SpaceX",
+      "data": "10 nov",
+      "ora": "19:21",
+      "testo": "Booster 22 al Pad 2: le prove di cattura finali, con lo «squeeze test» sospeso all'altezza dei chopsticks.",
+      "url": "https://x.com/SpaceX/status/2120220290219208884",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HWyJCAYXcAAFtkn.jpg",
+        "w": 1920,
+        "h": 1280
+       },
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HWyJD07XwAANxuA.jpg",
+        "w": 1920,
+        "h": 1280
+       },
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HWyJFLKWIAAOuYn.jpg",
+        "w": 1920,
+        "h": 1280
+       },
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HWyJGbQXcAAwXqr.jpg",
+        "w": 1920,
+        "h": 1280
+       }
+      ]
+     }
+    },
+    {
+     "p": "La Ship 42, intanto, riceveva il carico: l'11 novembre lo «Starlink Speed Loader» è uscito dalla Starfactory per [inserire i 26 satelliti Starlink V3](https://x.com/NASASpaceflight/status/2120641416384922015). Il 12 la Ship è stata portata al pad e nella notte del 13 è stata impilata sopra il booster, con il braccio di rifornimento SQD collegato poco dopo. Sullo scafo sono comparsi dei segni che sembrano marcatori di allineamento, forse per le operazioni dopo la cattura (ipotesi della community, non confermata)."
+    },
+    {
+     "x": {
+      "autore": "@SpaceX",
+      "data": "13 nov",
+      "ora": "01:56",
+      "testo": "La Ship 42 viene portata al pad di Starbase prima del lancio.",
+      "url": "https://x.com/SpaceX/status/2121044579470233638",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HW92p7AWgAA-N1n.jpg",
+        "w": 4096,
+        "h": 2304
+       },
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HW92saPXUAAenRM.jpg",
+        "w": 4096,
+        "h": 2304
+       },
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HW92tsGW4AA1FRd.jpg",
+        "w": 4096,
+        "h": 2731
+       },
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HW92vD_WIAAmDOP.jpg",
+        "w": 4096,
+        "h": 2304
+       }
+      ]
+     }
+    },
+    {
+     "p": "Dopo il volo le strade dei due stadi si sono separate. Di Booster 22 sono rimasti solo i resti nel Golfo: [@mcrs987](https://x.com/mcrs987/status/2121385822985363898) ha fotografato il tubo di trasferimento del metano che spuntava dall'acqua poche ore dopo il lancio e, il 19 novembre, ha [mappato i punti in cui la community ha trovato detriti](https://x.com/mcrs987/status/2123529475736645846) sulla spiaggia, coerenti con vento e onde di quella mattina. Elon Musk ha ricordato che il booster era già un modello superato e che la sua perdita non dovrebbe causare grandi ritardi ([NSF](https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/))."
+    },
+    {
+     "x": {
+      "autore": "@mcrs987",
+      "data": "14 nov",
+      "ora": "00:32",
+      "testo": "Il tubo di trasferimento di Booster 22 spunta dal mare dopo l'ammaraggio nel Golfo.",
+      "url": "https://x.com/mcrs987/status/2121385822985363898",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HXCtJYFWcAAL8fk.jpg",
+        "w": 2048,
+        "h": 1152
+       }
+      ]
+     }
+    },
+    {
+     "p": "La Ship 42, al contrario, è tornata a Starbase intera ed è diventata il veicolo più fotografato del mese. La sera del 15 Musk ha scritto di aver esaminato lo scudo termico: «nel complesso sembra ottimo» e la Ship [«potrebbe probabilmente rivolare con poche settimane di ricondizionamento»](https://x.com/elonmusk/status/2122092374016806969), anche se per una riutilizzabilità immediata servono ancora molte piccole modifiche. Secondo NSF, però, Musk ha detto in seguito che difficilmente volerà di nuovo per il suo valore storico, e la Ship potrebbe finire in esposizione accanto al Booster 12. SpaceX ha pubblicato il 16 novembre le foto «Starship 42 back on Earth»."
+    },
+    {
+     "x": {
+      "autore": "@SpaceX",
+      "data": "16 nov",
+      "ora": "22:49",
+      "testo": "«Starship 42 back on Earth»: la Ship 42 dopo il rientro dall'orbita e la cattura.",
+      "url": "https://x.com/SpaceX/status/2122446937286971592",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HXRyNOsXcAAbNvf.jpg",
+        "w": 4096,
+        "h": 3072
+       },
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HXRyDsiWAAAhXUJ.jpg",
+        "w": 3277,
+        "h": 4096
+       },
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HXRyFe5WgAAgOVw.jpg",
+        "w": 2159,
+        "h": 2880
+       },
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HXRyILiXwAAAiUS.jpg",
+        "w": 2730,
+        "h": 4096
+       }
+      ]
+     }
+    },
+    {
+     "p": "Le analisi più minuziose sono arrivate da [@mcrs987](https://x.com/mcrs987/status/2122091766799376399), che ha fotografato la Ship da vicinissimo per giorni. Le sue immagini mostrano una sola tegola persa sulla linea centrale dello scudo, staccatasi in salita dai perni più alti, con il materiale di riempimento fuso attorno; una scia di ruggine sotto il punto scoperto, che NSF spiega con l'acciaio fuso e ossidato durante il rientro; e una toppa di «lana d'acciaio» usata come [sostituto dell'ablativo](https://x.com/mcrs987/status/2124532905850679539) proprio dove i chopsticks fanno presa. Secondo NSF è una soluzione che SpaceX starebbe provando per evitare che l'ablativo venga grattato via a ogni cattura. Il 18 novembre la Ship è stata sollevata e riabbassata più volte nella Mega Bay 2 e spostata su un nuovo supporto di lavoro (non confermato)."
+    },
+    {
+     "x": {
+      "autore": "@mcrs987",
+      "data": "22 nov",
+      "ora": "16:58",
+      "testo": "Ship 42: la zona con la tegola persa in salita sui perni più alti e, a destra, la lana d'acciaio usata come sostituto dell'ablativo.",
+      "url": "https://x.com/mcrs987/status/2124532905850679539",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HXvbPSTW4AA3qdF.jpg",
+        "w": 2644,
+        "h": 3525
+       }
+      ]
+     }
+    },
+    {
+     "p": "Il 16 novembre Musk ha anche anticipato le caratteristiche della prossima generazione: secondo il suo [post](https://x.com/elonmusk/status/2122141019894383027) Starship V4 sarà lunga circa 70 metri, con oltre il 60% di propellente in più e nove motori, cioè tre Raptor Vacuum aggiuntivi, tutti Raptor V4 più potenti. Si tratta di un annuncio di intenti, non di una specifica pubblicata."
+    },
+    {
+     "p": "Il resto della flotta ha continuato a crescere. Secondo [NSF](https://www.nasaspaceflight.com/2026/11/starship-flight-15-awaits-faa/), il 6 novembre Booster 24 era completamente impilato e l'impilamento di Booster 25 era iniziato verso il 2; per B25 la community ha seguito nelle settimane successive l'arrivo delle sezioni, del tubo di trasferimento e del serbatoio LOX di atterraggio in Mega Bay 1, e il 27 novembre @mcrs987 ha mostrato un [rinforzo ai supporti del serbatoio header LOX](https://x.com/mcrs987/status/2126403319740715488) applicato almeno dai booster 24 in poi (non confermato da SpaceX). In Mega Bay 2 la Ship 45 ha completato il serbatoio del metano e, secondo la community, ha ricevuto i tubi di trasferimento; a fine mese sono comparse le sezioni dell'ogiva e del common dome della Ship 46 (non confermato), mentre nella Starfactory la community vede probabili Ship 47 e Ship 49 in lavorazione (designazioni non confermate). Il riepilogo «Starbase This Week» del 1° novembre ha parlato anche di un [mockup di cabina per il lander lunare HLS](https://x.com/TrackingTheSB/status/2116973778219749564) in costruzione nella Starfactory: nessuna conferma da SpaceX."
+    },
+    {
+     "x": {
+      "autore": "@mcrs987",
+      "data": "27 nov",
+      "ora": "20:50",
+      "testo": "Booster 25: il rinforzo ai supporti del serbatoio header LOX (a sinistra, foto LabPadre) a confronto con la configurazione precedente nel modello di @mcrs987.",
+      "url": "https://x.com/mcrs987/status/2126403319740715488",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HYKAfBqXMAEMQbG.jpg",
+        "w": 1206,
+        "h": 904
+       },
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HYKAUZxXIAA03Ae.png",
+        "w": 638,
+        "h": 566
+       }
+      ]
+     }
+    },
+    {
+     "p": "La novità più importante della seconda metà del mese è stata la coppia del Flight 17. La Ship 44 è uscita dalla Mega Bay 2 il 19 novembre ed è arrivata alla stazione criogenica di Massey's verso le 22:24; il giorno dopo l'ha raggiunta Booster 24. NSF li indica come veicoli del [Flight 17](https://x.com/NASASpaceflight/status/2124653947994702178), che potrebbe diventare il debutto di Starship dal LC-39A (non confermato da SpaceX; il post di NSF cita per errore la Ship 42). NSF ha notato che, rispetto alla Ship 43, la Ship 44 è arrivata a Massey's con una settimana di anticipo sui tempi di lavoro dopo l'impilamento. Nella notte tra il 23 e il 24 novembre i due veicoli hanno lasciato Massey's insieme, in quello che [Starship Tracking](https://x.com/TrackingTheSB/status/2125119272477479129) ha definito il primo «doppio trasferimento» nella stessa direzione del programma. Della coppia del Flight 16 si è visto meno: NSF ha riferito che la Ship 43 sta ricevendo i motori, mentre Booster 23 è in Mega Bay 1 in preparazione al passo successivo (non confermato)."
+    },
+    {
+     "x": {
+      "autore": "@TrackingTheSB",
+      "data": "24 nov",
+      "ora": "07:48",
+      "testo": "Booster 24 e Ship 44 in fila in fondo a Massey's Way prima del rientro insieme al sito di produzione (foto NSF).",
+      "url": "https://x.com/TrackingTheSB/status/2125119272477479129",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HX3vvmBacAA8VvN.jpg",
+        "w": 905,
+        "h": 839
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "k": "test",
+   "titolo": "Test",
+   "sottotitolo": "Le prove al pad prima del volo, la criogenia del Flight 17 e una settimana difficile a McGregor",
+   "blocchi": [
+    {
+     "p": "Con gli static fire di Booster 22 e Ship 42 già completati a fine ottobre, i test di novembre per il Flight 15 si sono concentrati sul pad. Oltre alle prove dei chopsticks, del sistema ad acqua e delle morse di ritenuta descritte tra i cantieri, il passaggio chiave è stato lo squeeze test di Booster 22 sospeso all'altezza di cattura, confermato da SpaceX il 10 novembre, seguito dal collegamento del braccio SQD alla Ship 42 dopo l'impilamento, nella notte del 13."
+    },
+    {
+     "x": {
+      "autore": "@RGVaerialphotos",
+      "data": "6 nov",
+      "ora": "05:12",
+      "testo": "Timelapse delle prove dei chopsticks e del sistema ad acqua al Pad 2 del 5 novembre.",
+      "url": "https://x.com/RGVaerialphotos/status/2118557148183683543",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2118556199486664704/img/JuDLPSPJnlzhbkTC.jpg",
+        "w": 3840,
+        "h": 2160
+       }
+      ]
+     }
+    },
+    {
+     "x": {
+      "autore": "@TrackingTheSB",
+      "data": "13 nov",
+      "ora": "02:32",
+      "testo": "Il braccio SQD viene collegato alla Ship 42 dopo l'impilamento sopra Booster 22.",
+      "url": "https://x.com/TrackingTheSB/status/2121053588348866651",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HW98TimawAAHxe_.jpg",
+        "w": 3240,
+        "h": 2160
+       }
+      ]
+     }
+    },
+    {
+     "p": "Nella seconda metà del mese la scena si è spostata a Massey's con la coppia del Flight 17. La Ship 44 ha completato il [primo cryo proof il 20 novembre](https://x.com/RGVaerialphotos/status/2124265745681117187): si tratta della prova in cui i serbatoi vengono riempiti con propellente criogenico o azoto liquido per verificarne la tenuta a pressione e a bassa temperatura. Secondo @VickiCocks15 nella stessa notte c'è stato un doppio round di carichi (non confermato). Booster 24 ha iniziato la sua prima prova la sera del 22, con la brina ben visibile sia sul serbatoio LOX sia su quello del metano, e l'ha completata il 23; nella notte tra il 23 e il 24 la Ship 44 ha ricevuto un terzo carico criogenico, che RGV indica come terzo cryo proof completato (non confermato da SpaceX), prima del rientro in produzione."
+    },
+    {
+     "x": {
+      "autore": "@RGVaerialphotos",
+      "data": "22 nov",
+      "ora": "22:16",
+      "testo": "Booster 24 al primo cryo proof a Massey's: brina sui serbatoi LOX e del metano.",
+      "url": "https://x.com/RGVaerialphotos/status/2124613056231817244",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HXwkTmwbgAEj6Xv.jpg",
+        "w": 3840,
+        "h": 2160
+       }
+      ]
+     }
+    },
+    {
+     "x": {
+      "autore": "@RGVaerialphotos",
+      "data": "24 nov",
+      "ora": "08:00",
+      "testo": "La Ship 44 al termine del terzo cryo proof a Massey's.",
+      "url": "https://x.com/RGVaerialphotos/status/2125122247467663651",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2125113384828121088/img/qr4LFYBA47UpHnZp.jpg",
+        "w": 3840,
+        "h": 2160
+       }
+      ]
+     }
+    },
+    {
+     "p": "A McGregor, in Texas centrale, i banchi dei Raptor hanno lavorato tutto il mese, seguiti dalla community attraverso i transiti dei motori. Il 20 novembre @SpaceRhin0 ha segnalato il [Raptor 3 numero 301](https://x.com/SpaceRhin0/status/2123906349633540103), un nuovo traguardo di produzione (dato non ufficiale). Il 25 novembre, però, sono arrivati due probabili guasti all'avvio nello stesso giorno, verso le 20:28 al banco verticale e verso le 23:34 su un secondo banco: secondo Starship Tracking erano i primi dopo cinque mesi. [@mcrs987](https://x.com/mcrs987/status/2125726851695800460) ha descritto il secondo nel dettaglio: si sentono i tre «impulsi» tipici dell'avvio e il motore cede proprio sul terzo, quando si accende la camera di combustione principale. SpaceX non ha commentato."
+    },
+    {
+     "x": {
+      "autore": "@mcrs987",
+      "data": "26 nov",
+      "ora": "00:02",
+      "testo": "McGregor, 25 novembre: un Raptor esplode all'avvio, secondo guasto della giornata (non confermato da SpaceX).",
+      "url": "https://x.com/mcrs987/status/2125726851695800460",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2125726809887064064/img/yyIfMlZGL1U7ncGO.jpg",
+        "w": 2144,
+        "h": 1206
+       }
+      ]
+     }
+    },
+    {
+     "p": "Nessuno static fire si è svolto a novembre. Secondo [NSF](https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/), Booster 23 era atteso al Pad 2 per il suo static fire una volta rimessa in ordine la rampa dopo il Flight 15, mentre lo static fire della Ship 43 è stimato a metà dicembre: entrambe le date sono stime non ufficiali."
+    }
+   ]
+  },
+  {
+   "k": "lanci",
+   "titolo": "Lanci",
+   "sottotitolo": "Il Flight 15, dalla licenza arrivata all'ultimo alla cattura della Ship 42",
+   "blocchi": [
+    {
+     "p": "Il mese era partito con un NET non ufficiale del 12 novembre, preso da una slide CADENA di fine ottobre. Il 5 novembre Kiko Dontchev ha indicato all'UP.Summit l'obiettivo di [venerdì 13](https://x.com/SciGuySpace/status/2118446089191690338) e il giorno dopo NSF ha riferito di una nuova slide CADENA con la stessa data, sottolineando che il vero ostacolo era la modifica della licenza FAA per riportare la Ship sopra la terraferma. Il 7 novembre [SpaceX ha ufficializzato](https://x.com/SpaceX/status/2119093662957060389) il NET di venerdì 13 novembre, con una finestra di 75 minuti dalle 23:45 ora di Roma, «in attesa dell'approvazione normativa», e ha pubblicato la [pagina della missione](https://www.spacex.com/launches/starship-flight-15/): circa 14 orbite a circa 275 km, 26 Starlink V3 di cui tre con telecamere per ispezionare lo scudo termico, e cattura della Ship circa 22 ore e 32 minuti dopo il decollo."
+    },
+    {
+     "x": {
+      "autore": "@SpaceX",
+      "data": "7 nov",
+      "ora": "16:44",
+      "testo": "«Starship is preparing for catch»: SpaceX annuncia il Flight 15 a NET venerdì 13 novembre, in attesa dell'approvazione normativa.",
+      "url": "https://x.com/SpaceX/status/2119093662957060389",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2119092960125956096/img/Z8AJUBX8VV0RDzzY.jpg",
+        "w": 3840,
+        "h": 2160
+       }
+      ]
+     }
+    },
+    {
+     "p": "La stessa sera @mcrs987 ha pubblicato la sua [simulazione 3D del profilo di volo](https://x.com/mcrs987/status/2119185826995491001), con le viste dai principali punti di osservazione, frutto della ricostruzione dei voli precedenti; già il 1° novembre aveva stimato che la Ship, nel rientro, sarebbe rimasta a sud del confine con gli Stati Uniti quasi fino all'avvicinamento finale. Sono seguiti i documenti: il 9 novembre gli [avvisi di navigazione](https://x.com/SpaceNotices/status/2119744232415986143) con la prima zona per la cattura della Ship 42 e un'area di rientro di emergenza vicino alle Hawaii nel caso in cui l'accensione di deorbit venisse annullata; lo stesso giorno l'inserimento di lancio e rientro nel piano operativo FAA; l'11 e il 12 gli avvisi FAA con la finestra di lancio del 13 novembre dalle 23:45 alle 01:40 e quella di rientro del 14 dalle 21:56 alle 01:14, con le riserve nei giorni successivi."
+    },
+    {
+     "x": {
+      "autore": "@SpaceNotices",
+      "data": "9 nov",
+      "ora": "11:49",
+      "testo": "Gli avvisi di navigazione del Flight 15, con la prima zona per la cattura della Ship 42 e l'area di emergenza vicino alle Hawaii.",
+      "url": "https://x.com/SpaceNotices/status/2119744232415986143",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HWrYJLjXsAACa-Y.jpg",
+        "w": 1920,
+        "h": 1080
+       },
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HWrYJLfXYAA7WLt.jpg",
+        "w": 1920,
+        "h": 1080
+       }
+      ]
+     }
+    },
+    {
+     "p": "Fino alla mattina del 13 la pagina di SpaceX indicava ancora il lancio «in attesa dell'approvazione normativa». La FAA ha emesso la licenza VOL 23-129 revisione 10, che copre lancio e rientri del Flight 15 compreso il ritorno della Ship a Starbase, il 13 novembre: secondo [NSF](https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/) circa quattro ore prima del decollo. Il documento risulta nel [registro FAA delle licenze](https://drs.faa.gov/browse/LAUNCH_VEHICLE_OPERATOR_LICENSES/doctypeDetails) come revisione numero 10."
+    },
+    {
+     "p": "Booster 22 e Ship 42 sono decollati dal Pad 2 alle 23:47 ora di Roma. Secondo il [resoconto di SpaceX](https://www.spacex.com/launches/starship-flight-15/), dopo la salita con 33 Raptor e la separazione a caldo, il booster ha riacceso 32 dei 33 motori per il boostback, che si è però concluso in anticipo per una massa di carburante insufficiente, con la causa ancora sotto indagine. Durante la planata il sistema di guida ha attivato in automatico l'interruzione del ritorno e ha deviato il booster verso un punto in mare: lì ha eseguito l'accensione di atterraggio, restando sospeso sull'acqua, e allo spegnimento dei motori è scattato il sistema di terminazione del volo. In diretta SpaceX aveva parlato inizialmente di un problema di guida, ma il giorno dopo il portavoce Dan Huot ha precisato che il sistema di guida aveva fatto esattamente ciò per cui è progettato ([Space.com](https://www.space.com/space-exploration/launches-spacecraft/spacex-says-starship-flight-15-booster-aborted-chopsticks-landing-catch-after-launch-due-to-guidance-issue-video)). Musk ha ipotizzato un leggero calo di prestazioni dei motori, avvertendo che le prime conclusioni sono spesso in parte sbagliate."
+    },
+    {
+     "x": {
+      "autore": "@SpaceX",
+      "data": "13 nov",
+      "ora": "23:48",
+      "testo": "«Liftoff of Starship!»: il decollo del Flight 15 dal Pad 2 di Starbase.",
+      "url": "https://x.com/SpaceX/status/2121374779680964991",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2121374662450159616/img/ageOrY8-i3IftQfP.jpg",
+        "w": 3840,
+        "h": 2160
+       }
+      ]
+     }
+    },
+    {
+     "x": {
+      "autore": "@SpaceX",
+      "data": "13 nov",
+      "ora": "23:55",
+      "testo": "«Super Heavy has diverted to an offshore splashdown in the Gulf»: Booster 22 deviato in mare.",
+      "url": "https://x.com/SpaceX/status/2121376372576915909",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2121376252674367488/img/cljOHqC79eFpRygT.jpg",
+        "w": 3840,
+        "h": 2160
+       }
+      ]
+     }
+    },
+    {
+     "p": "La Ship 42 ha completato la salita con tutti e sei i motori e, dopo una breve fase di volo inerziale, ha riacceso un solo Raptor per l'inserimento in orbita, la seconda volta per Starship dopo il Flight 14. NSF riporta un'orbita di 263 per 277 km inclinata di 30,5 gradi; il rilascio dei 26 Starlink V3 è durato circa 42 minuti e SpaceX ha detto di aver contattato tutti i satelliti, che hanno iniziato ad alzare l'orbita. Poi è cominciata la lunga crociera: alle 06:44 del 14 novembre SpaceX ha comunicato che [nave e scudo termico erano in buone condizioni](https://x.com/SpaceX/status/2121479482582441991), e la missione ha superato uno dopo l'altro i tre punti di controllo che avrebbero permesso di chiuderla in anticipo nel Pacifico."
+    },
+    {
+     "p": "Sabato 14, poco dopo le 20:15, i controllori hanno dato il via libera al ritorno. La Ship ha acceso un Raptor per circa dieci secondi per l'uscita dall'orbita verso le 21:23, è rientrata nell'atmosfera sorvolando il Messico, ha usato i flap per evitare i centri abitati e, sopra la Rio Grande Valley, ha virato verso il Golfo per l'ultima manovra, l'ultimo punto in cui avrebbe ancora potuto ammarare. Alle 22:20 ora di Roma, dopo circa 22 ore e 32 minuti di volo, ha riacceso tre motori per il ribaltamento finale ed è stata [afferrata dai chopsticks](https://x.com/SpaceX/status/2121715216597827756) del Pad 2. «Starship has landed!», ha gridato in diretta Lars Blackmore di SpaceX, secondo NSF."
+    },
+    {
+     "x": {
+      "autore": "@SpaceX",
+      "data": "14 nov",
+      "ora": "22:21",
+      "testo": "«Mechazilla catches Starship!»: la Ship 42 afferrata dai chopsticks del Pad 2.",
+      "url": "https://x.com/SpaceX/status/2121715216597827756",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2121715092903596032/img/RamESGt4tVwjBYVb.jpg",
+        "w": 3840,
+        "h": 2160
+       }
+      ]
+     }
+    },
+    {
+     "p": "Nei giorni seguenti SpaceX ha pubblicato il materiale del volo: il 16 novembre i video ripresi dalla Ship nell'avvicinamento finale e le [viste da Mechazilla](https://x.com/SpaceX/status/2122427170328883425), il 17 nuove riprese della cattura, il 18 le foto della squadra della torre accanto alla Ship e il 20 le immagini dei Raptor in volo. Il 19 novembre SpaceX ha ribadito che il Super Heavy aveva eseguito «correttamente» un'interruzione sicura del ritorno. [@planet4589](https://x.com/planet4589/status/2121717793066262824) ha riportato per i satelliti del Group 31-2 un'orbita iniziale di 262 per 272 km."
+    },
+    {
+     "x": {
+      "autore": "@SpaceX",
+      "data": "16 nov",
+      "ora": "21:30",
+      "testo": "Le viste da Mechazilla della prima cattura di una Ship.",
+      "url": "https://x.com/SpaceX/status/2122427170328883425",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2122421373616185344/img/bAtIv1xqa27PK-pH.jpg",
+        "w": 3840,
+        "h": 2160
+       }
+      ]
+     }
+    },
+    {
+     "p": "Per il Flight 16 novembre si è chiuso senza date ufficiali. A ottobre la coppia Booster 23 e Ship 43 era destinata al primo lancio dal LC-39A, con un NET non ufficiale del 10 dicembre preso dalle slide CADENA; già il 6 novembre NSF riteneva più probabile l'inizio del 2027. Dopo la perdita di Booster 22, [NSF ha ipotizzato](https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/) che il Flight 16 possa partire di nuovo da Starbase, per dimostrare la cattura di un booster V3 e ripetere quella della Ship, lasciando il debutto in Florida al Flight 17 di Booster 24 e Ship 44, non prima di febbraio. Secondo il sito di monitoraggio [Starship Desk](https://starshipdesk.com/flights/F16/), il Flight 16 non compare più nelle slide CADENA del 19 e del 25 novembre (non ufficiale). SpaceX non ha comunicato né data né sito, e il «Flight 16 🔜» pubblicato da RGV Aerial Photography il 28 novembre non è accompagnato da alcun dettaglio."
+    },
+    {
+     "p": "Infine, un tema normativo che riguarda i carichi futuri: il 25 novembre la FCC ha [autorizzato SpaceX](https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/) a schierare fino a un milione di satelliti «Starmind», pensati come centri di calcolo orbitali per l'intelligenza artificiale, entro il 2040. Come ha ricordato [@planet4589](https://x.com/planet4589/status/2125929944631193772), per lanciarli con Starship servirà comunque anche una licenza di lancio FAA."
+    }
+   ]
+  }
+ ],
+ "prossimo": {
+  "titolo": "Cosa aspettarsi il mese prossimo",
+  "blocchi": [
+   {
+    "p": "Dicembre dovrebbe dire da dove e quando partirà il Flight 16. Il primo segnale da osservare è lo static fire di Booster 23 al Pad 2, che NSF attendeva tra fine novembre e inizio dicembre, seguito da quello della Ship 43 stimato a metà mese; solo dopo si potrà parlare seriamente di una data. Il NET del 10 dicembre circolato a ottobre appare superato e, finché SpaceX non annuncerà qualcosa, ogni data resta una stima. Se il volo partirà da Starbase, l'obiettivo più probabile sarà ripetere il profilo del Flight 15 con la doppia cattura; se invece si andrà in Florida, servirà prima una modifica della licenza FAA che aggiunga il LC-39A, e il trasporto via chiatta dei veicoli che Dontchev sperava di avviare proprio a dicembre."
+   },
+   {
+    "p": "A Starbase andranno seguiti il ritorno del supporto di lancio al Pad 1, le ispezioni della Ship 42 e il suo destino tra ricondizionamento ed esposizione, il completamento di Booster 25 e Ship 45 e i prossimi passi di Booster 24 e Ship 44 verso il Flight 17. Sul fronte dei motori resta da capire che cosa abbia causato il boostback troppo corto di Booster 22 e i due guasti di Raptor del 25 novembre a McGregor. Le prime notizie di dicembre riguardano anche i satelliti del Flight 15: secondo [@planet4589](https://x.com/planet4589/status/2127573725721583890) alcuni Starlink V3 del Group 31-2 non stanno alzando l'orbita come previsto (dato non confermato da SpaceX). Sul piano normativo, i commenti pubblici sulla revisione ambientale di Starbase restano aperti fino al 7 dicembre."
+   }
+  ]
+ },
+ "fonti": [
+  {
+   "label": "SpaceX: pagina della missione Flight 15",
+   "url": "https://www.spacex.com/launches/starship-flight-15/"
+  },
+  {
+   "label": "NSF, 6 nov: il Flight 15 attende la FAA",
+   "url": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-awaits-faa/"
+  },
+  {
+   "label": "NSF: Flight 15, Booster 22 in mare e Ship 42 nella storia",
+   "url": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-spacex-history/"
+  },
+  {
+   "label": "NSF, 20 nov: dopo la cattura della Ship 42",
+   "url": "https://www.nasaspaceflight.com/2026/11/ship-42-catch-future/"
+  },
+  {
+   "label": "NSF, 26 nov: la FCC autorizza la costellazione Starmind",
+   "url": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/"
+  },
+  {
+   "label": "Space.com, 14 nov: l'indagine sull'abort di Booster 22",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-says-starship-flight-15-booster-aborted-chopsticks-landing-catch-after-launch-due-to-guidance-issue-video"
+  },
+  {
+   "label": "Ars Technica, 9 nov: Dontchev sul LC-39A",
+   "url": "https://arstechnica.com/space/2026/11/spacex-now-fundamentally-an-infrastructure-company-senior-official-says/"
+  },
+  {
+   "label": "FAA: registro licenze, VOL 23-129",
+   "url": "https://drs.faa.gov/browse/LAUNCH_VEHICLE_OPERATOR_LICENSES/doctypeDetails"
+  },
+  {
+   "label": "Federal Register, 10 nov: incontri PEIS solo virtuali, commenti al 7 dic",
+   "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/10/2026-22898.txt"
+  },
+  {
+   "label": "FAA: progetto Starship a Starbase",
+   "url": "https://www.faa.gov/space/stakeholder_engagement/spacex_starship"
+  },
+  {
+   "label": "SpaceX: lanci da LC-39A e SLC-40",
+   "url": "https://www.spacex.com/launches/lc-39a"
+  },
+  {
+   "label": "Starship Desk: Flight 16 (aggregatore, non ufficiale)",
+   "url": "https://starshipdesk.com/flights/F16/"
+  },
+  {
+   "label": "Texas Construction Hub, 4 nov: McGregor e Starship Park",
+   "url": "https://www.texasconstructionhub.com/stories/spacex-mcgregor-storage-starship-park-filings"
+  }
+ ]
+}

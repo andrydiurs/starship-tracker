@@ -51,6 +51,6 @@
     </figure>
   </dialog>
 
-  <script src="resoconti.js?v=20261101b" defer></script>
+  <script src="resoconti.js?v=20261201a" defer></script>
 </body>
 </html>
