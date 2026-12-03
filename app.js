@@ -49,7 +49,7 @@
     return '<div class="sec-head acc-' + k + '">' + ico(k) + "<h" + level + (level === 2 ? ' id="h-' + k + '"' : "") + ">" + esc(title) + "</h" + level + ">" + (sub ? '<div class="sub">' + esc(sub) + "</div>" : "") + "</div>";
   }
 
-  var STATO_TONE = { Pronto: "success", Test: "accent", Distrutto: "danger" };
+  var STATO_TONE = { Pronto: "success", "In test": "accent", Test: "accent", "In costruzione": "neutral", "In attesa": "accent", Ritirato: "neutral" };
   var ESITO_TONE = { Completato: "success", Anomalia: "warning", "In corso": "accent" };
 
   // ---------- Lista con dettagli espandibili ----------
@@ -161,6 +161,66 @@
     }).join("") + "</div>";
   }
 
+  function esitoTone(esito) {
+    if (!esito) return "neutral";
+    if (ESITO_TONE[esito]) return ESITO_TONE[esito];
+    if (esito.indexOf("Completato") === 0) return "success";
+    if (esito.indexOf("Anomalia") === 0) return "warning";
+    return "neutral";
+  }
+
+  function renderVeicoli(vs) {
+    if (!vs.length) return '<p class="note">Nessun veicolo con questi filtri.</p>';
+    return '<div class="vgrid">' + vs.map(function (v) {
+      var id = "vn" + (++rowSeq);
+      var voloLabel = "";
+      if (v.volo) {
+        voloLabel = v.volato
+          ? (v.tipo === "Ship" ? "Volata nel " : "Volato nel ") + v.volo
+          : v.volo + (v.voloNc ? " (prob.)" : "");
+      }
+      var h = '<article class="vcard">';
+      h += '<div class="vcard-top"><div class="vcard-name"><h3>' + esc(v.serial) + "</h3>";
+      if (v.versione) h += '<span class="chip">' + esc(v.versione) + "</span>";
+      h += "</div>" + badge(v.stato, STATO_TONE[v.stato] || "neutral") + "</div>";
+      h += '<div class="vcard-meta">';
+      if (v.luogo) {
+        h += '<span class="vluogo">' + esc(v.luogo) + "</span>";
+        if (v.luogoNc) h += '<span class="badge nc">non confermato</span>';
+      }
+      if (voloLabel) h += '<span class="chip">' + esc(voloLabel) + "</span>";
+      if (v.voloNc) h += '<span class="badge nc">non confermato</span>';
+      h += "</div>";
+      if (v.breve) h += '<p class="vcard-breve">' + esc(v.breve) + "</p>";
+      var prove = v.prove || [];
+      h += '<div class="vprove"><h4>Date dei test</h4>';
+      if (!prove.length) {
+        h += '<p class="vempty">Nessuna data di test nota.</p>';
+      } else {
+        h += '<ol class="vtl">';
+        prove.forEach(function (pr) {
+          h += "<li" + (pr.nc ? ' class="nc"' : "") + '>';
+          h += '<span class="vd">' + esc(pr.data || "—") + '</span><div class="vb">';
+          h += '<div class="vt">' + esc(pr.tipo) + '</div><div class="vm">';
+          if (pr.luogo) h += "<span>" + esc(pr.luogo) + "</span>";
+          if (pr.esito) h += badge(pr.esito, esitoTone(pr.esito));
+          if (pr.nc) h += '<span class="badge nc">non confermato</span>';
+          h += "</div>";
+          if (pr.nota) h += '<p class="vn">' + esc(pr.nota) + "</p>";
+          if (pr.src) h += fonte(pr.src);
+          h += "</div></li>";
+        });
+        h += "</ol>";
+      }
+      h += "</div>";
+      h += '<div class="row-foot">';
+      if (v.note) h += '<button class="btn-det" type="button" aria-expanded="false" aria-controls="' + id + '"><span>dettagli</span>' + svg("chevron") + "</button>";
+      h += fonte(v.src) + "</div>";
+      if (v.note) h += '<div class="detail" id="' + id + '" hidden>' + esc(v.note) + "</div>";
+      return h + "</article>";
+    }).join("") + "</div>";
+  }
+
   function renderSezione(D) {
     var k = state.tab, h = '<div class="card accented acc-' + k + '">';
     var titoli = { siti: "Siti di costruzione", prototipi: "Prototipi", test: "Test a terra", lanci: "Lanci" };
@@ -174,12 +234,10 @@
       h += more("Segnalazioni non confermate", lista(D.NON_CONFERMATI.map(function (n) { return { data: n.data, titolo: n.titolo, breve: n.testo, nc: true, src: D.NC_SRC }; })));
     } else if (k === "prototipi") {
       h += '<div class="filters">' + seg("tipo", ["Tutti", "Ship", "Booster"], state.tipo) +
-        '<label class="sel">Stato <select id="sel-stato">' + ["Tutti", "In costruzione", "Test", "Pronto", "Lanciato", "Distrutto", "Ritirato"].map(function (o) { return "<option" + (o === state.stato ? " selected" : "") + ">" + esc(o) + "</option>"; }).join("") + "</select></label></div>";
+        '<label class="sel">Stato <select id="sel-stato">' + ["Tutti", "In costruzione", "In test", "Pronto", "In attesa", "Ritirato"].map(function (o) { return "<option" + (o === state.stato ? " selected" : "") + ">" + esc(o) + "</option>"; }).join("") + "</select></label></div>";
       h += legenda(D.LEGENDE.prototipi);
       var vs = D.VEICOLI.filter(function (v) { return (state.tipo === "Tutti" || v.tipo === state.tipo) && (state.stato === "Tutti" || v.stato === state.stato); });
-      h += vs.length ? lista(vs.map(function (v) {
-        return { data: v.data, titolo: v.serial, tag: v.versione + " · " + v.volo + (v.voloNc ? " (non confermato)" : ""), badge: { label: v.stato, tone: STATO_TONE[v.stato] || "neutral" }, breve: v.breve, dettaglio: v.note, src: v.src };
-      })) : '<p class="note">Nessun veicolo con questi filtri.</p>';
+      h += renderVeicoli(vs);
       h += '<p class="note">' + esc(D.NOTA_PROTOTIPI) + "</p>";
       h += xBlock(D, k);
     } else if (k === "test") {

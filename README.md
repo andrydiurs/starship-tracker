@@ -17,7 +17,8 @@ It works on any static host as is (GitHub Pages, Netlify, …). The only externa
 | `PROSSIMO_VOLO` | Top panel: `volo`, `net`/`netBreve`, `licenzaFaa`/`licenzaBreve`, `sito`, `obiettivo`, plus `ship` and `booster` = `{titolo, versione, stato{label,tone}, milestones[{nome, fatto, data, nota, src}]}` (progress bar = completed milestones) |
 | `NEWS` | `{data, sez, testo, src, nc?}`, newest first. The first 6 are visible and the rest go under "Notizie precedenti". `sez` = section tag (siti/prototipi/test/lanci) |
 | `IN_BREVE` | One summary sentence per section `{siti, prototipi, test, lanci}` |
-| `SITI`, `VEICOLI`, `TEST`, `LANCI` | Rows for each tab: a short title and summary (`breve`), longer text for the "dettagli" expander (`note`/`ultimo`), `data`, `src` = source link |
+| `SITI`, `TEST`, `LANCI` | Rows for each tab: a short title and summary (`breve`), longer text for the "dettagli" expander (`note`/`ultimo`), `data`, `src` = source link |
+| `VEICOLI` | Prototipi tab: one card per existing Ship or Super Heavy (see format below). Destroyed/expended vehicles and test articles are omitted |
 | `NON_CONFERMATI`, `NC_SRC`, `NORMATIVO` | Unconfirmed items and regulatory notes (Siti tab) |
 | `VOLI_FUTURI` | Flight 16 / Flight 15 cards in the Lanci tab: `{titolo, aperto, proprieta[{label,value,badge?}], fonti[], dettagli?}` |
 | `LEGENDE`, `NOTA_PROTOTIPI` | Status legends and the note for the Prototipi tab |
@@ -28,7 +29,40 @@ It works on any static host as is (GitHub Pages, Netlify, …). The only externa
 - **Dates:** short Italian format (`"23 ott"`, `"9-10 set"`). Times are always Rome time.
 - **Unconfirmed:** `"nc": true` on an item shows it greyed out with a "non confermato" badge.
 - **Sources (`src`):** `{ "label": "NSF, 18 ott", "url": "https://..." }`.
-- Status colours (`stato`, `esito`) are mapped in `app.js`: Pronto/Completato = green, Test/In corso = blue, Anomalia = amber, Distrutto = red.
+- Status colours (`stato`, `esito`) are mapped in `app.js`: Pronto/Completato = green, In test/In attesa/In corso = blue, Anomalia = amber, In costruzione/Ritirato = grey.
+
+### `VEICOLI` (sezione Prototipi)
+
+Solo i veicoli **ancora esistenti**: Ship e Super Heavy (Booster). Niente test article (es. S43.1) e niente prototipi distrutti, spesi o persi in mare. La chiave resta `VEICOLI`; ogni scheda è un oggetto:
+
+    {
+      "serial": "Booster 23",          // nome in scheda
+      "tipo": "Booster",               // "Ship" | "Booster" (filtro)
+      "versione": "V3",
+      "stato": "In test",              // In costruzione | In test | Pronto | In attesa | Ritirato
+      "luogo": "Mega Bay 1",
+      "luogoNc": true,                 // opzionale: il luogo è non confermato
+      "volo": "Flight 16",             // "" se non assegnato
+      "voloNc": true,                  // assegnazione non ufficiale (in scheda: «prob.»)
+      "volato": false,                 // true = ha già volato quel volo (es. Ship 42 / Flight 15)
+      "breve": "…",                    // riassunto sotto l'intestazione
+      "note": "…",                     // testo del pulsante «dettagli»
+      "data": "26 nov",                // ultimo aggiornamento della scheda (ora di Roma)
+      "src": { "label": "…", "url": "https://…" },
+      "prove": [                       // date dei test, ordine cronologico (dal più vecchio)
+        {
+          "data": "15-17 ott",         // data breve in ora di Roma
+          "tipo": "Prova crio estesa (12 h)",
+          "luogo": "Massey's",
+          "esito": "Completato",       // Completato | Esito non confermato | Esito non comunicato | Anomalia
+          "nota": "…",                 // opzionale
+          "nc": true,                  // opzionale: voce non confermata
+          "src": { "label": "…", "url": "https://…" }
+        }
+      ]
+    }
+
+Nella routine giornaliera: aggiorna `stato`, `luogo`/`luogoNc`, `volo`/`voloNc`, `breve`, `note`, `data` e `src` se cambia la situazione del veicolo; aggiungi una voce in `prove` (in coda, restando in ordine cronologico) per ogni nuovo test, static fire, spin prime o rollout/rollback rilevante, solo con data verificata. Non reinserire veicoli distrutti o test article. La chiave `TEST` resta il registro cronologico di tutte le prove a terra (anche Raptor e pad) e non viene letta dalle schede.
 
 ### `X_POSTS`
 `{ "siti": [post…], "prototipi": [...], "test": [...], "lanci": [...] }`, where each post is:

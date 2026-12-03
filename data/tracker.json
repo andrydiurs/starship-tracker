@@ -1,5 +1,5 @@
 {
-  "ULTIMO_AGGIORNAMENTO": "2 dic 2026, 08:35",
+  "ULTIMO_AGGIORNAMENTO": "3 dic 2026, 11:20",
   "PROSSIMO_VOLO": {
     "volo": "Flight 16",
     "veicoli": "Super Heavy B23 + Ship 43 (probabili, non confermato)",
@@ -1454,7 +1454,7 @@
   ],
   "IN_BREVE": {
     "siti": "2 dic: supporto di trasporto per Ship rientrato dalla Florida al sito di produzione (nc). 1 dic: Pad 1 in avanzamento, OLM e flame diverter ancora a Sanchez; sito «444» in rapida crescita (nc); wobble del LOX BQD in retrazione (nc); NSF sull'aumento della cadenza produttiva. 30 nov: flyover di Starbase in diretta alle 16:44, senza dettagli sui lavori (nc). 30 nov: settimana tranquilla per le festività, niente «Starbase This Week» di TrackingTheSB (nc); nuovo Starbase Weekly di RGV online (29 nov). 29 nov: launch mount del Pad 1 ancora a Sanchez, lavori in corso al pad (28 nov); per RGV primo booster in ~1 settimana e ship a metà dicembre (nc). 26 nov: banchi cryo/thrust simulator riportati a Massey's dopo i test di B24 e S44 (nc); B24 in Mega Bay 1; common dome di S46 in Mega Bay 2 (nc). 25 nov: sostituiti entrambi i puntoni dei chopstick al Pad 2 (nc). Florida: nessuna novità verificata.",
-    "prototipi": "2 dic: test article S43.1 tagliato e in demolizione a Massey's (nc). 27 nov: rinforzo dei supporti dell'header LOX visto su Booster 25, dai booster 24 in poi (nc). Booster 24 in Mega Bay 1 dopo i cryo proof, B23 si prepara al passo successivo (26 nov, nc). Common dome di Ship 46 in Mega Bay 2. Per il Flight 16 probabili B23/S43 (nc).",
+    "prototipi": "Booster 24 in Mega Bay 1 dopo i cryo proof, B23 si prepara al passo successivo (26 nov, nc). Common dome di Ship 46 in Mega Bay 2 (26 nov, nc). 27 nov: rinforzo dei supporti dell'header LOX visto su Booster 25, dai booster 24 in poi (nc). Per il Flight 16 probabili B23/S43 (nc).",
     "test": "1 dic: un Raptor 3 SL e un RVAC visti al sito di McGregor, nuovi motori in arrivo (nc). 25 nov: due probabili RUD di Raptor a McGregor, primi dopo 5 mesi (nc). 24 nov: Ship 44 ha completato il terzo cryo proof (nc).",
     "lanci": "1 dic: per @planet4589 alcuni Starlink V3 del Flight 15 (31-2) hanno problemi, S-40133 rientrerà presto; quelli del Flight 14 (31-1) sono stabili a ~345 km (nc). 28 nov: RGV pubblica «Flight 16 🔜» senza data (nc). Flight 16: nessuna data annunciata da SpaceX; NET 10 dic solo da fonti non ufficiali (nc). Piano FAA del 26 nov: nessuna voce Starship; nessuna nuova licenza."
   },
@@ -1935,217 +1935,493 @@
   ],
   "VEICOLI": [
     {
-      "serial": "Booster 22",
+      "serial": "Booster 23",
       "tipo": "Booster",
       "versione": "V3",
-      "volo": "Flight 15",
-      "stato": "Lanciato",
-      "breve": "Volato il 13 nov, ammaraggio nel Golfo (cattura non tentata)",
-      "note": "Prove crio 9-10 set; rollout al Pad 2 il 24 ott; static fire completo a 33 motori il 25 ott (circa 16 s), confermato da SpaceX. Nella notte tra 25 e 26 ott sollevato ad altezza di cattura e rientrato in Mega Bay 1 per i preparativi finali. @mcrs987 (28 ott): raceway aperto, sta per ricevere il sistema di terminazione del volo (FTS). NSF (6 nov): in controlli finali per il Flight 15 con NET 13 nov NSF (7 nov): sistemi del sito di lancio testati; B22 e S42 stanno per essere portati al Pad 2 per l'impilamento. Rollout al Pad 2 la sera del 9 nov e installazione sul launch mount verso le 04:34 del 10 nov (NSF). SpaceX (10 nov): primo Super Heavy V3 destinato al ritorno e alla cattura; test finali di cattura all'arrivo, compreso uno squeeze test sospeso all'altezza di cattura 11 nov: rilasciato e poi ripreso dai chopsticks, lavori sulle grid fin conclusi (@VickiCocks15, non confermato). Nella notte del 13 nov Ship 42 è stata impilata su B22 (LabPadre, NSF). Flight 15 (13 nov, 23:47 ora di Roma): dopo il boostback SpaceX ha deviato B22 su un ammaraggio nel Golfo invece della cattura; per @mcrs987 è esploso all'impatto a circa un miglio dalla costa (non confermato). SpaceX (pagina Flight 15): boostback con 32 motori su 33, concluso in anticipo per poca massa di carburante (causa in indagine); abort automatico, landing burn in mare con spegnimento in hover e FTS attivato allo spegnimento. SpaceX (19 nov): abort sicuro corretto al ritorno per la cattura, ammaraggio davanti a Starbase.",
-      "data": "15 nov",
+      "stato": "In test",
+      "luogo": "Mega Bay 1",
+      "luogoNc": true,
+      "volo": "Flight 16",
+      "voloNc": true,
+      "volato": false,
+      "breve": "Rientrato in Mega Bay 1 dopo la sosta a Massey's; si prepara al passo successivo (26 nov, nc).",
+      "note": "Prova crio completata il 15-17 ott; rientro in Mega Bay 1 il 18 ott. Stime NSF: pronto per lo static fire a fine novembre, possibile static fire al 39A a metà dicembre. Il 28 ott è arrivato a Massey's per nuove prove criogeniche; @mcrs987 segnala diverse modifiche strutturali rispetto ai booster precedenti. Per NSF andrà al KSC con S43 per il primo volo dal 39A (non confermato). Nella notte tra 29 e 30 ott è tornato al sito di produzione via Highway 4; SpaceX non ha comunicato l'esito delle prove. Per NSF è rimasto oltre due giorni allo stand crio senza test visibili (forse una prova di pressione a temperatura ambiente, non confermato); rientrato in Mega Bay 1 la mattina presto del 30 ott. Video NSF del 31 ott: al rientro non passava dalla porta della Mega Bay 1 ed è stata abbassata un'antenna in cima al booster; scopo della sosta a Massey's non confermato. 26 nov: in Mega Bay 1, si prepara al passo successivo (@RGVaerialphotos, non confermato).",
+      "data": "26 nov",
       "src": {
-        "label": "SpaceX, Flight 15",
-        "url": "https://www.spacex.com/launches/starship-flight-15"
-      }
-    },
-    {
-      "serial": "Ship 42",
-      "tipo": "Ship",
-      "versione": "V3",
-      "volo": "Flight 15",
-      "stato": "Lanciato",
-      "breve": "In Mega Bay 2 dal 18 nov dopo la cattura del 14 nov (nc)",
-      "note": "Test chopsticks al Pad 2 (11-12 set); ulteriore prova crio a Massey's (9 ott). Partita per Massey's il 26 ott; nella notte tra 26 e 27 ott static fire a un solo motore e il 27 ott verso le 22:46 ora di Roma static fire a sei motori a piena durata. Il 28 ott SpaceX ha confermato la fine degli static fire, compresa un'accensione di un solo Raptor che simula la manovra di deorbit. Nella notte tra 28 e 29 ott è tornata in produzione per gli ultimi preparativi (Mega Bay 2 e carico Starlink V3 attesi, non confermato). Il 29 ott è entrata in Mega Bay 2. Il 30 ott NSF: in Mega Bay 2 per ispezioni finali e cariche del sistema di terminazione del volo, poi caricamento dei satelliti Starlink per il Flight 15. NSF (6 nov): ancora nei controlli finali; prossimi passi cariche FTS e carico Starlink. Piano di missione di circa 24 ore (non confermato) NSF (7 nov): sistemi del sito di lancio testati; B22 e S42 stanno per essere portati al Pad 2 per l'impilamento La sera dell'11 nov lo Starlink Speed Loader è uscito dalla Starfactory per caricare 26 Starlink V3 (NSF). Al 12 nov non ancora trasferita al Pad 2. Il 12 nov portata al Pad 2 (SpaceX) e nella notte del 13 nov impilata su B22; collegato il braccio SQD e aggiunti quelli che sembrano marker di allineamento (TrackingTheSB, non confermato). Flight 15 (13 nov, 23:47 ora di Roma): in orbita a ~276 km, rilasciati i 26 Starlink V3; alle 06:44 del 14 nov in buone condizioni, cattura a Starbase prevista verso le 22:15 (SpaceX). Il 14 nov: GO per il ritorno alle 20:18, deorbit burn alle 21:25, rientro alle 21:58; cattura alle 22:20 ora di Roma (21:20:02 UTC, @planet4589) dopo 22 h 32 min 26 s di volo, la prima cattura di una Ship (SpaceX). Il 15 nov verso le 19:56 ora di Roma è stata calata dalla torre e trasportata al Production Site, dove è arrivata verso le 00:07 del 16 nov (NSF). Dalle foto ravvicinate: una tegola staccata, flap anteriore integro (@mcrs987, non confermato). SpaceX non ha ancora comunicato lo stato della nave. Musk (15 nov): scudo termico e motori in ottimo stato, potrebbe rivolare con poche settimane di ricondizionamento. SpaceX (16 nov) ha pubblicato video di bordo e dalla torre della cattura. 18 nov: in Mega Bay 2 è stata sollevata e riabbassata più volte e spostata su un supporto di lavoro non identificato; portato dentro anche un singolo RVac (@VickiCocks15, non confermato). Foto del 15 nov: possibile patch di prova in lana d'acciaio inox su un flap posteriore, per proteggere l'ablativo sotto i punti di cattura (@StarshipGazer, nc). 19 nov: nuove foto ravvicinate di disco di rottura e sfiato ossigeno (@mcrs987). 20 nov: foto delle piastrelle TPS di sviluppo (@mcrs987). 22 nov: nuova foto delle tegole TPS di sviluppo: una tegola persa in salita sui pin più alti e lana d'acciaio come sostituto ablativo (@mcrs987).",
-      "data": "16 nov",
-      "src": {
-        "label": "@NASASpaceflight, 16 nov",
-        "url": "https://x.com/NASASpaceflight/status/2122104257923137604"
-      }
+        "label": "@RGVaerialphotos, 26 nov",
+        "url": "https://x.com/RGVaerialphotos/status/2125798344182075667"
+      },
+      "prove": [
+        {
+          "data": "15-17 ott",
+          "tipo": "Prova crio estesa (12 h)",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Rientro in Mega Bay 1 il 18 ott.",
+          "src": {
+            "label": "NSF",
+            "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/"
+          }
+        },
+        {
+          "data": "28-30 ott",
+          "tipo": "Sosta a Massey's",
+          "luogo": "Massey's",
+          "esito": "Esito non comunicato",
+          "nota": "Arrivato il 28 ott; rientrato al sito di produzione nella notte tra 29 e 30 ott. Per NSF nessuna attività visibile allo stand crio (forse una prova di pressione a temperatura ambiente). SpaceX non ha comunicato l'esito.",
+          "nc": true,
+          "src": {
+            "label": "@TrackingTheSB, 30 ott",
+            "url": "https://x.com/TrackingTheSB/status/2116033100098752617"
+          }
+        }
+      ]
     },
     {
       "serial": "Ship 43",
       "tipo": "Ship",
       "versione": "V3",
-      "volo": "Flight 16 (prob.)",
+      "stato": "In test",
+      "luogo": "Mega Bay 2",
+      "luogoNc": false,
+      "volo": "Flight 16",
       "voloNc": true,
-      "stato": "Test",
-      "breve": "In Mega Bay 2 per l'installazione dei motori",
-      "note": "Prove crio a Massey's concluse il 23 ott; rientrata in produzione nella notte tra 25 e 26 ott e nel pomeriggio texano del 26 ott portata al Pad 2; sollevata dai chopsticks nella notte tra 26 e 27 ott per prove di cattura in vista del Flight 15 (NSF: «TPS superbo»). Stime NSF: static fire a metà dicembre, spedizione al KSC tra inizio e metà gennaio. Il 28 ott è tornata al sito di produzione; per NSF andrà via mare al KSC con B23 per il primo volo dal 39A (non confermato da SpaceX). NSF (30 ott): nelle prove del 27 ott al Pad 2 è stato collegato anche l'SQD per provare la messa in sicurezza e i pusher l'hanno allineata; ora in Mega Bay 2 per ricevere i motori, static fire atteso a dicembre (non confermato). NSF (6 nov): sta ricevendo i motori, static fire atteso a metà dicembre",
+      "volato": false,
+      "breve": "In Mega Bay 2 per l'installazione dei motori. Static fire atteso a metà dicembre (stima NSF, nc).",
+      "note": "Prove crio a Massey's concluse il 23 ott; rientrata in produzione nella notte tra 25 e 26 ott e nel pomeriggio texano del 26 ott portata al Pad 2; sollevata dai chopsticks nella notte tra 26 e 27 ott per prove di cattura in vista del Flight 15 (NSF: «TPS superbo»). Il 28 ott è tornata al sito di produzione. NSF (30 ott): nelle prove del 27 ott al Pad 2 è stato collegato anche l'SQD per provare la messa in sicurezza e i pusher l'hanno allineata; ora in Mega Bay 2 per ricevere i motori. NSF (6 nov): sta ricevendo i motori, static fire atteso a metà dicembre (non confermato). Stime NSF precedenti: spedizione al KSC tra inizio e metà gennaio con B23 per il primo volo dal 39A (non confermato da SpaceX).",
       "data": "6 nov",
       "src": {
         "label": "NSF, 6 nov",
         "url": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-awaits-faa/"
-      }
-    },
-    {
-      "serial": "Booster 23",
-      "tipo": "Booster",
-      "versione": "V3",
-      "volo": "Flight 16 (prob.)",
-      "voloNc": true,
-      "stato": "Test",
-      "breve": "Rientrato in Mega Bay 1 dopo la sosta a Massey's",
-      "note": "Prova crio completata il 15 ott; in Mega Bay 1 per i motori. Stime NSF: pronto per lo static fire a fine novembre, possibile static fire al 39A a metà dicembre. Il 28 ott è arrivato a Massey's per nuove prove criogeniche (nessun esito pubblico al 29 ott); @mcrs987 segnala diverse modifiche strutturali rispetto ai booster precedenti; SpaceX porta avanti in parallelo Flight 15 e 16. Per NSF andrà al KSC con S43 per il primo volo dal 39A (non confermato). Nella notte tra 29 e 30 ott è tornato al sito di produzione via Highway 4; SpaceX non ha comunicato l'esito delle prove. Per NSF è rimasto oltre due giorni allo stand crio senza test visibili (forse una prova di pressione a temperatura ambiente, non confermato); rientrato in Mega Bay 1 la mattina presto del 30 ott. Video NSF del 31 ott: al rientro non passava dalla porta della Mega Bay 1 ed è stata abbassata un'antenna in cima al booster; scopo della sosta a Massey's non confermato (forse un fit check o uno spostamento logistico) 26 nov: in Mega Bay 1, si prepara al passo successivo (@RGVaerialphotos, non confermato).",
-      "data": "30 ott",
-      "src": {
-        "label": "@NASASpaceflight, 31 ott",
-        "url": "https://x.com/NASASpaceflight/status/2116651530208313722"
-      }
-    },
-    {
-      "serial": "Ship 44",
-      "tipo": "Ship",
-      "versione": "V3",
-      "volo": "Flight 17 (prob.)",
-      "voloNc": true,
-      "stato": "Test",
-      "breve": "Terzo cryo proof completato; rientrata al Production Site con B24 (24 nov, nc)",
-      "note": "18 nov: secondo @RGVaerialphotos la Ship Thrust Sim rientra al Production Site e S44 potrebbe uscire presto per la crio (non confermato). Il 25 ott spostata sul supporto centrale di Mega Bay 2; tubi di trasferimento e flap in installazione. Pronta forse a febbraio 2027 (stima NSF). Al 30 ott ha ricevuto i raceway dopo l'impilamento finale del 20 ott (NSF). NSF (6 nov): avanza in Mega Bay 2 insieme a S45 19 nov: uscita da Mega Bay 2 e arrivata alla stazione crio di Massey's verso le 22:24 per prove di pressione, crio e thrust simulator (NSF, LabPadre). 20 nov: NSF la indica per il Flight 17 con B24; la sera prova criogenica in corso (@TrackingTheSB), esito non noto. 20 nov: primo cryo proof test completato (@RGVaerialphotos). Nella notte tra 20 e 21 nov doppio round di prove crio secondo @VickiCocks15 (non confermato). 22-23 nov: NSF (Starbase Summary) la conferma in coppia con B24 per il Flight 17, possibile debutto dal Pad 39A (non confermato). Notte tra 23 e 24 nov: terzo carico criogenico, non è chiaro se fosse un test della ship o della tank farm (@VickiCocks15, non confermato). 24 nov: terzo cryo proof completato (RGV, nc), poi rientro al Production Site insieme a Booster 24, primo doppio roll del programma (@VickiCocks15, RGV).",
-      "data": "24 nov",
-      "src": {
-        "label": "@RGVaerialphotos, 24 nov",
-        "url": "https://x.com/RGVaerialphotos/status/2125126401380741500"
-      }
-    },
-    {
-      "serial": "Ship 45",
-      "tipo": "Ship",
-      "versione": "V3",
-      "volo": "n.d.",
-      "stato": "In costruzione",
-      "breve": "Sul work stand centrale di Mega Bay 2 (20 nov, nc)",
-      "note": "Prua in Mega Bay 2 dal 23 ott; A2:3 dalla Starfactory il 3 nov. La sera del 5 nov la sezione A3:4 è stata spostata in Mega Bay 2 (solo @VickiCocks15, non confermato). NSF (6 nov): S44 e S45 avanzano in Mega Bay 2. 8 nov: tubi di trasferimento passati dalla Gigabay verso Mega Bay 2 (solo @VickiCocks15, non confermato). Notte 7-8 nov: sollevata in Mega Bay 2 con transfer tubes e un singolo Raptor (solo @VickiCocks15, non confermato). 10 nov: rivestita sui transfer tubes, jig rimosso, arrivata l'ultima sezione (non confermato, @VickiCocks15) 20 nov: sul work stand centrale di Mega Bay 2 con le due raceway sul retro (@VickiCocks15, non confermato).",
-      "data": "10 nov",
-      "src": {
-        "label": "@VickiCocks15, 8 nov",
-        "url": "https://x.com/VickiCocks15/status/2119393358741217589"
-      }
+      },
+      "prove": [
+        {
+          "data": "22 ott",
+          "tipo": "Arrivo e test dei flap",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Arrivo a Massey's per la campagna crio; prova dei movimenti dei flap.",
+          "src": {
+            "label": "@RGVaerialphotos",
+            "url": "https://x.com/RGVaerialphotos/status/2113136772989456877"
+          }
+        },
+        {
+          "data": "23 ott",
+          "tipo": "Prova crio (1ª)",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Più cicli criogenici per circa 10 ore, dal pomeriggio alla notte texana.",
+          "src": {
+            "label": "@ENNEPS",
+            "url": "https://x.com/ENNEPS/status/2113884113765646669"
+          }
+        },
+        {
+          "data": "23-24 ott",
+          "tipo": "Prova crio (2ª)",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Seconda prova della campagna; NSF indica la campagna conclusa il 23 ott.",
+          "src": {
+            "label": "Next Spaceflight",
+            "url": "https://nextspaceflight.com/starship/hardware/84/"
+          }
+        },
+        {
+          "data": "26-27 ott",
+          "tipo": "Prove di cattura con i chopsticks",
+          "luogo": "Pad 2",
+          "esito": "Completato",
+          "nota": "Arrivata al Pad 2 il 26 ott e sollevata dai chopsticks nella notte tra 26 e 27 ott; collegato anche l'SQD (NSF). Il 28 ott è tornata in produzione. Esito non comunicato da SpaceX.",
+          "src": {
+            "label": "@NASASpaceflight",
+            "url": "https://x.com/NASASpaceflight/status/2115298718035370428"
+          }
+        }
+      ]
     },
     {
       "serial": "Booster 24",
       "tipo": "Booster",
       "versione": "V3",
-      "volo": "Flight 17 (prob.)",
-      "stato": "Test",
-      "breve": "Cryo proof completati; in Mega Bay 1 sul work stand centrale (26 nov, nc)",
-      "note": "In Mega Bay 1; il 24 ott è entrata la sezione F3:4 che completa il corpo del booster. Pronto forse a inizio febbraio 2027 (stima NSF). La sera del 30 ott (ora del Texas) la sezione del serbatoio del metano è stata sollevata per l'impilamento in Mega Bay 1. NSF (6 nov): Booster 24 completamente impilato. 7 nov: sezione A4 trasferita in Mega Bay 1 (solo @VickiCocks15, non confermato) 20 nov: lasciata Mega Bay 1 e portato a Massey's per i primi proof test, insieme a Ship 44 (NSF, @VickiCocks15). 21 nov: a Massey's insieme a Ship 44 per i proof test (@StarshipGazer). 22 nov (sera, ora di Roma): primo cryo proof test a Massey's, riempito di LOX e LN2 con brina sui serbatoi LOX e CH4 (RGV, @TrackingTheSB); NSF: piena prova criogenica con frequenti sfiati. Esito non comunicato. NSF (22-23 nov): con Ship 44 per il Flight 17, possibile debutto dal Pad 39A (non confermato). 23 nov: primo cryo proof completato (@VickiCocks15, RGV). 24 nov: rientrato da Massey's al Production Site insieme a Ship 44, primo doppio roll del programma (RGV, @VickiCocks15, @TrackingTheSB). 26 nov: visto in Mega Bay 1 sul work stand centrale dopo i cryo proof (@RGVaerialphotos, non confermato).",
+      "stato": "In test",
+      "luogo": "Mega Bay 1",
+      "luogoNc": true,
+      "volo": "Flight 17",
+      "voloNc": true,
+      "volato": false,
+      "breve": "Cryo proof completati; in Mega Bay 1 sul work stand centrale (26 nov, nc).",
+      "note": "In Mega Bay 1; il 24 ott è entrata la sezione F3:4 che completa il corpo del booster. NSF (6 nov): Booster 24 completamente impilato. 20 nov: lasciata Mega Bay 1 e portato a Massey's per i primi proof test, insieme a Ship 44 (NSF). 22 nov (sera, ora di Roma): primo cryo proof test a Massey's, riempito di LOX e LN2 con brina sui serbatoi LOX e CH4 (RGV, @TrackingTheSB); NSF: piena prova criogenica con frequenti sfiati. 23 nov: primo cryo proof completato (@VickiCocks15, LabPadre). 24 nov: rientrato da Massey's al Production Site insieme a Ship 44, primo doppio roll del programma (RGV, @VickiCocks15, @TrackingTheSB, non confermato). 26 nov: visto in Mega Bay 1 sul work stand centrale dopo i cryo proof (@RGVaerialphotos, non confermato). NSF (22-23 nov): con Ship 44 per il Flight 17, possibile debutto dal Pad 39A (non confermato).",
+      "data": "26 nov",
+      "src": {
+        "label": "@RGVaerialphotos, 26 nov",
+        "url": "https://x.com/RGVaerialphotos/status/2125798344182075667"
+      },
+      "prove": [
+        {
+          "data": "20 nov",
+          "tipo": "Rollout a Massey's",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Ha lasciato Mega Bay 1 per i primi proof test, insieme a Ship 44 (NSF).",
+          "src": {
+            "label": "@NASASpaceflight, 20 nov",
+            "url": "https://x.com/NASASpaceflight/status/2123774597967540724"
+          }
+        },
+        {
+          "data": "22-23 nov",
+          "tipo": "Prova crio (1ª)",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "La sera del 22 nov (ora di Roma) è stato riempito di LOX e LN2, con brina sui serbatoi (RGV, @TrackingTheSB). Il 23 nov @VickiCocks15 e LabPadre hanno indicato il primo cryo completato.",
+          "src": {
+            "label": "@RGVaerialphotos, 22 nov",
+            "url": "https://x.com/RGVaerialphotos/status/2124613056231817244"
+          }
+        },
+        {
+          "data": "24 nov",
+          "tipo": "Rollback al sito di produzione",
+          "luogo": "Production Site",
+          "esito": "Completato",
+          "nota": "Rientro insieme a Ship 44, primo doppio roll del programma.",
+          "nc": true,
+          "src": {
+            "label": "@RGVaerialphotos, 24 nov",
+            "url": "https://x.com/RGVaerialphotos/status/2125126401380741500"
+          }
+        }
+      ]
+    },
+    {
+      "serial": "Ship 44",
+      "tipo": "Ship",
+      "versione": "V3",
+      "stato": "In test",
+      "luogo": "Sito di produzione",
+      "luogoNc": true,
+      "volo": "Flight 17",
+      "voloNc": true,
+      "volato": false,
+      "breve": "Terzo cryo proof completato; rientrata al Production Site con B24 (24 nov, nc).",
+      "note": "Il 25 ott spostata sul supporto centrale di Mega Bay 2. Al 30 ott ha ricevuto i raceway dopo l'impilamento finale del 20 ott (NSF). 19 nov: uscita da Mega Bay 2 e arrivata alla stazione crio di Massey's verso le 22:24 per prove di pressione, crio e thrust simulator (NSF). 20 nov: primo cryo proof completato (@RGVaerialphotos). Nella notte tra 20 e 21 nov doppio round di prove crio secondo @VickiCocks15 (non confermato); Next Spaceflight indica il cryo proof #2 il 21 nov. Notte tra 23 e 24 nov: terzo carico criogenico, non è chiaro se fosse un test della ship o della tank farm (@VickiCocks15, non confermato). 24 nov: terzo cryo proof completato (RGV, nc), poi rientro al Production Site insieme a Booster 24, primo doppio roll del programma (@VickiCocks15, RGV, non confermato). NSF (22-23 nov) la indica in coppia con B24 per il Flight 17, possibile debutto dal Pad 39A (non confermato).",
       "data": "24 nov",
       "src": {
         "label": "@RGVaerialphotos, 24 nov",
         "url": "https://x.com/RGVaerialphotos/status/2125126401380741500"
-      }
+      },
+      "prove": [
+        {
+          "data": "19 nov",
+          "tipo": "Rollout a Massey's",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Uscita da Mega Bay 2, arrivo alla stazione crio verso le 22:24 (NSF).",
+          "src": {
+            "label": "@NASASpaceflight, 19 nov",
+            "url": "https://x.com/NASASpaceflight/status/2123504795092975747"
+          }
+        },
+        {
+          "data": "20 nov",
+          "tipo": "Prova crio (1ª)",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Primo cryo proof test completato (@RGVaerialphotos, 21 nov).",
+          "src": {
+            "label": "@RGVaerialphotos, 21 nov",
+            "url": "https://x.com/RGVaerialphotos/status/2124265745681117187"
+          }
+        },
+        {
+          "data": "20-21 nov",
+          "tipo": "Prova crio (2ª)",
+          "luogo": "Massey's",
+          "esito": "Esito non confermato",
+          "nota": "Per @VickiCocks15 un doppio round di prove crio nella notte tra 20 e 21 nov; Next Spaceflight indica il cryo proof #2 il 21 nov.",
+          "nc": true,
+          "src": {
+            "label": "@VickiCocks15, 21 nov",
+            "url": "https://x.com/VickiCocks15/status/2124133341829980506"
+          }
+        },
+        {
+          "data": "24 nov",
+          "tipo": "Prova crio (3ª)",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Terzo cryo proof secondo @RGVaerialphotos. Nella notte tra 23 e 24 nov c'era stato un terzo carico criogenico; per @VickiCocks15 non è chiaro se il test riguardasse la ship o la tank farm.",
+          "nc": true,
+          "src": {
+            "label": "@RGVaerialphotos, 24 nov",
+            "url": "https://x.com/RGVaerialphotos/status/2125122247467663651"
+          }
+        },
+        {
+          "data": "24 nov",
+          "tipo": "Rollback al sito di produzione",
+          "luogo": "Production Site",
+          "esito": "Completato",
+          "nota": "Rientro insieme a Booster 24, primo doppio roll del programma.",
+          "nc": true,
+          "src": {
+            "label": "@RGVaerialphotos, 24 nov",
+            "url": "https://x.com/RGVaerialphotos/status/2125126401380741500"
+          }
+        }
+      ]
     },
     {
       "serial": "Booster 25",
       "tipo": "Booster",
       "versione": "V3",
-      "volo": "n.d.",
       "stato": "In costruzione",
-      "breve": "Sezione A2:4 vista in Gigabay, forse in Mega Bay 1 (23 nov, nc)",
-      "note": "Il 4 nov la sezione A3:4 è stata spostata dalla Starfactory in Mega Bay 1, riportato il 5 nov (solo @VickiCocks15, non confermato). NSF (6 nov) conferma: impilamento di Booster 25 iniziato verso il 2 nov. 17 nov: transfer tube sollevato in Mega Bay 1 per l'installazione (@VickiCocks15, non confermato, https://x.com/VickiCocks15/status/2122516079738056938). 20 nov: il serbatoio LOX di atterraggio è stato spostato in Mega Bay 1 (@RGVaerialphotos, @VickiCocks15). 23 nov: sezione A2:4 vista nella Gigabay, probabilmente poi entrata in Mega Bay 1; il jig del serbatoio LOX di atterraggio è comparso fuori dalla Starfactory (@VickiCocks15, non confermato).",
+      "luogo": "Mega Bay 1 (probabile)",
+      "luogoNc": true,
+      "volo": "",
+      "voloNc": false,
+      "volato": false,
+      "breve": "Impilamento iniziato verso il 2 nov (NSF). Sezione A2:4 vista in Gigabay, forse poi in Mega Bay 1 (23 nov, nc).",
+      "note": "NSF (6 nov): impilamento di Booster 25 iniziato verso il 2 nov. Il 4 nov la sezione A3:4 è stata spostata dalla Starfactory in Mega Bay 1, riportato il 5 nov (solo @VickiCocks15, non confermato). 17 nov: transfer tube sollevato in Mega Bay 1 per l'installazione (@VickiCocks15, non confermato). 20 nov: il serbatoio LOX di atterraggio è stato spostato in Mega Bay 1 (@RGVaerialphotos, @VickiCocks15). 23 nov: sezione A2:4 vista nella Gigabay, probabilmente poi entrata in Mega Bay 1; il jig del serbatoio LOX di atterraggio è comparso fuori dalla Starfactory (@VickiCocks15, non confermato). 27 nov: secondo @mcrs987 una foto di @LabPadre dell'header LOX mostra supporti rinforzati con nervature, presenti almeno dal Booster 24 in poi (non confermato).",
       "data": "23 nov",
       "src": {
         "label": "@VickiCocks15, 23 nov",
         "url": "https://x.com/VickiCocks15/status/2124987683084870060"
-      }
+      },
+      "prove": []
+    },
+    {
+      "serial": "Ship 45",
+      "tipo": "Ship",
+      "versione": "V3",
+      "stato": "In costruzione",
+      "luogo": "Mega Bay 2",
+      "luogoNc": true,
+      "volo": "",
+      "voloNc": false,
+      "volato": false,
+      "breve": "Sul work stand centrale di Mega Bay 2 (20 nov, nc).",
+      "note": "Prua in Mega Bay 2 dal 23 ott; A2:3 dalla Starfactory il 3 nov. La sera del 5 nov la sezione A3:4 è stata spostata in Mega Bay 2 (solo @VickiCocks15, non confermato). NSF (6 nov): S44 e S45 avanzano in Mega Bay 2. 8 nov: tubi di trasferimento passati dalla Gigabay verso Mega Bay 2 (solo @VickiCocks15, non confermato). Notte 7-8 nov: sollevata in Mega Bay 2 con transfer tubes e un singolo Raptor (solo @VickiCocks15, non confermato). 10 nov: rivestita sui transfer tubes, jig rimosso, arrivata l'ultima sezione (non confermato, @VickiCocks15). 20 nov: sul work stand centrale di Mega Bay 2 con le due raceway sul retro (@VickiCocks15, non confermato).",
+      "data": "20 nov",
+      "src": {
+        "label": "@VickiCocks15, 8 nov",
+        "url": "https://x.com/VickiCocks15/status/2119393358741217589"
+      },
+      "prove": []
+    },
+    {
+      "serial": "Ship 46",
+      "tipo": "Ship",
+      "versione": "V3",
+      "stato": "In costruzione",
+      "luogo": "Mega Bay 2",
+      "luogoNc": true,
+      "volo": "",
+      "voloNc": false,
+      "volato": false,
+      "breve": "La sezione common dome è stata spostata in Mega Bay 2 (26 nov, nc).",
+      "note": "Al 26 nov risulta solo lo spostamento della sezione common dome in Mega Bay 2, segnalato da @RGVaerialphotos (non confermato). Non risultano ancora prove a terra.",
+      "data": "26 nov",
+      "src": {
+        "label": "@RGVaerialphotos, 26 nov",
+        "url": "https://x.com/RGVaerialphotos/status/2125802021290996169"
+      },
+      "prove": []
+    },
+    {
+      "serial": "Ship 42",
+      "tipo": "Ship",
+      "versione": "V3",
+      "stato": "In attesa",
+      "luogo": "Mega Bay 2",
+      "luogoNc": true,
+      "volo": "Flight 15",
+      "voloNc": false,
+      "volato": true,
+      "breve": "Catturata dalla torre del Pad 2 il 14 nov (SpaceX), prima Ship recuperata dopo una missione orbitale. In Mega Bay 2 (18 nov, nc).",
+      "note": "Test chopsticks al Pad 2 (11-12 set); prove crio a Massey's il 3-4 set (Next Spaceflight) e il 9 ott. Partita per Massey's il 26 ott; nella notte tra 26 e 27 ott static fire a un solo motore e il 27 ott verso le 22:46 ora di Roma static fire a sei motori a piena durata. Il 28 ott SpaceX ha confermato la fine degli static fire, compresa un'accensione di un solo Raptor che simula la manovra di deorbit. Nella notte tra 28 e 29 ott è tornata in produzione; il 29 ott è entrata in Mega Bay 2. Il 12 nov portata al Pad 2 (SpaceX) e nella notte del 13 nov impilata su B22. Flight 15 (13 nov, 23:47 ora di Roma): in orbita a ~276 km, rilasciati i 26 Starlink V3. Il 14 nov cattura alle 22:20 ora di Roma (21:20:02 UTC) dopo 22 h 32 min 26 s di volo, la prima cattura di una Ship (SpaceX). Il 15 nov verso le 19:56 è stata calata dalla torre e trasportata al Production Site, dove è arrivata verso le 00:07 del 16 nov (NSF). 18 nov: in Mega Bay 2 è stata sollevata e riabbassata più volte e spostata su un supporto di lavoro non identificato (@VickiCocks15, non confermato). SpaceX non ha ancora comunicato lo stato della nave dopo l'ispezione. Musk (15 nov): scudo termico e motori in ottimo stato, potrebbe rivolare con poche settimane di ricondizionamento.",
+      "data": "18 nov",
+      "src": {
+        "label": "@VickiCocks15, 18 nov",
+        "url": "https://x.com/VickiCocks15/status/2123032794586927199"
+      },
+      "prove": [
+        {
+          "data": "3 set",
+          "tipo": "Prova crio (1ª)",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Prima di una coppia di prove criogeniche nello stesso periodo, secondo Next Spaceflight.",
+          "src": {
+            "label": "Next Spaceflight",
+            "url": "https://nextspaceflight.com/starship/hardware/80/"
+          }
+        },
+        {
+          "data": "4 set",
+          "tipo": "Prova crio (2ª)",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Seconda prova della coppia, secondo Next Spaceflight.",
+          "src": {
+            "label": "Next Spaceflight",
+            "url": "https://nextspaceflight.com/starship/hardware/80/"
+          }
+        },
+        {
+          "data": "11-12 set",
+          "tipo": "Test con i chopsticks",
+          "luogo": "Pad 2",
+          "esito": "Completato",
+          "nota": "Sollevata in posizione di cattura simulata, collegamento del braccio SQD.",
+          "src": {
+            "label": "Teslarati",
+            "url": "https://www.teslarati.com/spacex-starship-tower-catch-flight-15/"
+          }
+        },
+        {
+          "data": "9 ott",
+          "tipo": "Prova crio / thrust ram (3ª)",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Dopo la rimozione dei 6 motori; rientro in produzione il 10 ott (non confermato).",
+          "src": {
+            "label": "NSF",
+            "url": "https://www.nasaspaceflight.com/2026/10/ship-40-returns-ship-42-more-testing/"
+          }
+        },
+        {
+          "data": "26 ott",
+          "tipo": "Rollout a Massey's",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Trasferita al sito di test per gli static fire, mentre Ship 43 rientrava in produzione.",
+          "src": {
+            "label": "@RGVaerialphotos",
+            "url": "https://x.com/RGVaerialphotos/status/2114609355538714943"
+          }
+        },
+        {
+          "data": "27 ott",
+          "tipo": "Static fire (1 motore)",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Nella notte tra 26 e 27 ott (poco dopo le 03:00 ora di Roma). SpaceX ha poi confermato l'accensione, che simula la manovra di deorbit.",
+          "src": {
+            "label": "@NASASpaceflight",
+            "url": "https://x.com/NASASpaceflight/status/2114904512217694216"
+          }
+        },
+        {
+          "data": "27 ott",
+          "tipo": "Static fire (6 motori)",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Verso le 22:46 ora di Roma, a piena durata. Confermato da SpaceX il 28 ott.",
+          "src": {
+            "label": "@NASASpaceflight",
+            "url": "https://x.com/NASASpaceflight/status/2115198496521195971"
+          }
+        },
+        {
+          "data": "28-29 ott",
+          "tipo": "Rollback al sito di produzione",
+          "luogo": "Mega Bay 2",
+          "esito": "Completato",
+          "nota": "Tornata in produzione nella notte; il 29 ott è entrata in Mega Bay 2.",
+          "src": {
+            "label": "@SpaceX, 28 ott",
+            "url": "https://x.com/SpaceX/status/2115476295169814978"
+          }
+        },
+        {
+          "data": "12 nov",
+          "tipo": "Rollout al Pad 2",
+          "luogo": "Pad 2",
+          "esito": "Completato",
+          "nota": "Trasferimento al pad confermato da SpaceX; nella notte del 13 nov è stata impilata su Booster 22.",
+          "src": {
+            "label": "@SpaceX, 13 nov",
+            "url": "https://x.com/SpaceX/status/2121044579470233638"
+          }
+        }
+      ]
     },
     {
       "serial": "Ship 40",
       "tipo": "Ship",
       "versione": "V3",
-      "volo": "Flight 13",
       "stato": "Ritirato",
-      "breve": "Prima a entrare nella Gigabay (7 nov)",
-      "note": "Sopravvissuta all'ammaraggio, recuperata; rientrata a Starbase il 7 ott, in Mega Bay 2 per le analisi. Al 30 ott ancora in ispezione in Mega Bay 2 (NSF). La sera del 7 nov spostata da Mega Bay 2 nella Gigabay, primo veicolo a entrarvi (NSF, LabPadre)",
+      "luogo": "Gigabay",
+      "luogoNc": false,
+      "volo": "Flight 13",
+      "voloNc": false,
+      "volato": true,
+      "breve": "Recuperata dopo l'ammaraggio del Flight 13; dal 7 nov è in Gigabay, primo veicolo a entrarvi (NSF).",
+      "note": "Sopravvissuta all'ammaraggio, recuperata; rientrata a Starbase il 7 ott, in Mega Bay 2 per le analisi. Al 30 ott ancora in ispezione in Mega Bay 2 (NSF). La sera del 7 nov spostata da Mega Bay 2 nella Gigabay, primo veicolo a entrarvi (NSF, LabPadre). Le date delle prove a terra precedenti al volo sono quelle pubblicate da Next Spaceflight.",
       "data": "7 nov",
       "src": {
         "label": "@NASASpaceflight, 7 nov",
         "url": "https://x.com/NASASpaceflight/status/2119185308646305839"
-      }
-    },
-    {
-      "serial": "Ship 41",
-      "tipo": "Ship",
-      "versione": "V3",
-      "volo": "Flight 14",
-      "stato": "Lanciato",
-      "breve": "Prima Ship in orbita, non recuperata",
-      "note": "Prima Ship in orbita, 26 Starlink V3; ammaraggio nel Pacifico, non recuperata",
-      "data": "28 set",
-      "src": {
-        "label": "NSF",
-        "url": "https://www.nasaspaceflight.com/2026/09/starship-14-orbit-flight-15/"
-      }
-    },
-    {
-      "serial": "Booster 21",
-      "tipo": "Booster",
-      "versione": "V3",
-      "volo": "Flight 14",
-      "stato": "Distrutto",
-      "breve": "Ammaraggio morbido, poi FTS",
-      "note": "Ammaraggio morbido nel Golfo, poi FTS attivato di proposito",
-      "data": "28 set",
-      "src": {
-        "label": "NSF",
-        "url": "https://www.nasaspaceflight.com/2026/09/starship-14-orbit-flight-15/"
-      }
-    },
-    {
-      "serial": "Booster 20",
-      "tipo": "Booster",
-      "versione": "V3",
-      "volo": "Flight 13",
-      "stato": "Distrutto",
-      "breve": "Impatto duro nel Golfo",
-      "note": "Accensione per l'atterraggio incompleta, impatto duro nel Golfo",
-      "data": "25 lug",
-      "src": {
-        "label": "SpaceX",
-        "url": "https://www.spacex.com/launches/starship-flight-13"
-      }
-    },
-    {
-      "serial": "Ship 39",
-      "tipo": "Ship",
-      "versione": "V3",
-      "volo": "Flight 12",
-      "stato": "Lanciato",
-      "breve": "Prima Ship V3, non recuperata",
-      "note": "Prima Ship V3; ammaraggio nell'Oceano Indiano, non recuperata",
-      "data": "23 mag",
-      "src": {
-        "label": "SpaceX",
-        "url": "https://www.spacex.com/launches/starship-flight-12"
-      }
-    },
-    {
-      "serial": "Booster 19",
-      "tipo": "Booster",
-      "versione": "V3",
-      "volo": "Flight 12",
-      "stato": "Distrutto",
-      "breve": "Impatto duro; indagine FAA",
-      "note": "Boostback parziale e impatto duro nel Golfo; indagine FAA sull'incidente",
-      "data": "23 mag",
-      "src": {
-        "label": "NBC/Reuters",
-        "url": "https://www.nbcnews.com/science/space/faa-spacex-investigate-mishap-starship-booster-crash-rcna347168"
-      }
-    },
-    {
-      "serial": "Booster 18",
-      "tipo": "Booster",
-      "versione": "V3",
-      "volo": "(Flight 12 previsto)",
-      "stato": "Distrutto",
-      "breve": "Distrutto a terra prima della crio",
-      "note": "Distrutto a terra poco prima delle prove crio (fine 2025); sostituito da B19",
-      "data": "2025",
-      "src": {
-        "label": "Wikipedia",
-        "url": "https://en.wikipedia.org/wiki/Starship_flight_test_12"
-      }
+      },
+      "prove": [
+        {
+          "data": "4 mag",
+          "tipo": "Prova crio (1ª)",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "src": {
+            "label": "Next Spaceflight",
+            "url": "https://nextspaceflight.com/starship/hardware/65/"
+          }
+        },
+        {
+          "data": "5 mag",
+          "tipo": "Prova crio (2ª)",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "src": {
+            "label": "Next Spaceflight",
+            "url": "https://nextspaceflight.com/starship/hardware/65/"
+          }
+        },
+        {
+          "data": "24 giu",
+          "tipo": "Test degli igniter",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Next Spaceflight lo indica come un presunto test degli igniter.",
+          "nc": true,
+          "src": {
+            "label": "Next Spaceflight",
+            "url": "https://nextspaceflight.com/starship/hardware/65/"
+          }
+        },
+        {
+          "data": "25 giu",
+          "tipo": "Static fire (1 motore)",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Static fire a piena durata con un solo motore, secondo Next Spaceflight.",
+          "src": {
+            "label": "Next Spaceflight",
+            "url": "https://nextspaceflight.com/starship/hardware/65/"
+          }
+        },
+        {
+          "data": "1 lug",
+          "tipo": "Static fire (6 motori)",
+          "luogo": "Massey's",
+          "esito": "Completato",
+          "nota": "Static fire di circa 60 s a sei motori, secondo Next Spaceflight.",
+          "src": {
+            "label": "Next Spaceflight",
+            "url": "https://nextspaceflight.com/starship/hardware/65/"
+          }
+        }
+      ]
     }
   ],
   "TEST": [
@@ -3315,9 +3591,14 @@
     ],
     "prototipi": [
       {
-        "label": "Test",
+        "label": "In costruzione",
+        "tone": "neutral",
+        "spiega": "in allestimento"
+      },
+      {
+        "label": "In test",
         "tone": "accent",
-        "spiega": "in prova"
+        "spiega": "prove a terra in corso o concluse"
       },
       {
         "label": "Pronto",
@@ -3325,14 +3606,14 @@
         "spiega": "pronto al volo"
       },
       {
-        "label": "Distrutto",
-        "tone": "danger",
-        "spiega": "perso"
+        "label": "In attesa",
+        "tone": "accent",
+        "spiega": "in attesa di una decisione o di un nuovo incarico"
       },
       {
-        "label": "Lanciato",
+        "label": "Ritirato",
         "tone": "neutral",
-        "spiega": "volato, non recuperato"
+        "spiega": "recuperato e non più in campagna di volo"
       }
     ],
     "test": [
@@ -3358,7 +3639,7 @@
       }
     ]
   },
-  "NOTA_PROTOTIPI": "V3 equivale a Block 3. Data a sinistra: ultimo aggiornamento del veicolo.",
+  "NOTA_PROTOTIPI": "V3 equivale a Block 3. Solo Ship e Super Heavy ancora esistenti: non compaiono i veicoli distrutti, spesi o i test article. Nelle schede le date a sinistra sono i test (e i rollout rilevanti), in ora di Roma. Le voci «non confermato» arrivano da fonti non ufficiali.",
   "VOLI_FUTURI": [
     {
       "titolo": "Flight 16 (successivo)",
