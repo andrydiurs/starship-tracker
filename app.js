@@ -169,7 +169,27 @@
     return "neutral";
   }
 
+  // V3: Super Heavy N vola con Ship N+20 (B23/S43, B24/S44…). Serve per tenere
+  // vicine le coppie nell'ordine decrescente; a parità di chiave, Ship prima.
+  var OFFSET_COPPIA_BOOSTER = 20;
+  function numeroSerie(serial) {
+    var m = String(serial || "").match(/(\d+(?:\.\d+)?)/);
+    return m ? parseFloat(m[1], 10) : -1;
+  }
+  function chiaveSerie(v) {
+    var n = numeroSerie(v.serial);
+    return (v.tipo === "Booster") ? n + OFFSET_COPPIA_BOOSTER : n;
+  }
+  function ordinaVeicoli(vs) {
+    return vs.slice().sort(function (a, b) {
+      var na = chiaveSerie(a), nb = chiaveSerie(b);
+      if (nb !== na) return nb - na;
+      if (a.tipo !== b.tipo) return a.tipo === "Ship" ? -1 : b.tipo === "Ship" ? 1 : String(a.tipo).localeCompare(String(b.tipo), "it");
+      return String(a.serial || "").localeCompare(String(b.serial || ""), "it");
+    });
+  }
   function renderVeicoli(vs) {
+    vs = ordinaVeicoli(vs);
     if (!vs.length) return '<p class="note">Nessun veicolo con questi filtri.</p>';
     return '<div class="vgrid">' + vs.map(function (v) {
       var id = "vn" + (++rowSeq);

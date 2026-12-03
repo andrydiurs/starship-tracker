@@ -35,6 +35,8 @@ It works on any static host as is (GitHub Pages, Netlify, …). The only externa
 
 Solo i veicoli **ancora esistenti**: Ship e Super Heavy (Booster). Niente test article (es. S43.1) e niente prototipi distrutti, spesi o persi in mare. La chiave resta `VEICOLI`; ogni scheda è un oggetto:
 
+L'ordine in pagina lo calcola `app.js` (`ordinaVeicoli`), così resta corretto anche se la routine aggiunge schede in fondo all'array: numero di serie decrescente, con i Booster allineati alla Ship della stessa generazione (numero del booster + 20, es. B25 accanto a S45, B24 accanto a S44). A parità di chiave viene prima la Ship, poi il Booster. L'ordine nel JSON non conta. I filtri Ship/Booster usano lo stesso criterio (solo decrescente sul proprio numero).
+
     {
       "serial": "Booster 23",          // nome in scheda
       "tipo": "Booster",               // "Ship" | "Booster" (filtro)
