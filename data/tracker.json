@@ -1,10 +1,10 @@
 {
-  "ULTIMO_AGGIORNAMENTO": "3 dic 2026, 11:20",
+  "ULTIMO_AGGIORNAMENTO": "4 dic 2026, 08:40",
   "PROSSIMO_VOLO": {
     "volo": "Flight 16",
     "veicoli": "Super Heavy B23 + Ship 43 (probabili, non confermato)",
-    "netBreve": "Non annunciato",
-    "net": "SpaceX non ha ancora indicato una data per il Flight 16. Non confermato: NET 10 dic 2026 (slide CADENA, non ufficiale); NSF (6 nov) ritiene più probabile l'inizio del 2027. NSF (19 nov, ipotesi): il Flight 16 potrebbe ripetere il Flight 15 da Starbase e il Flight 17 partire dal 39A a gennaio. Nessun annuncio verificato. 28 nov: @RGVaerialphotos pubblica «Flight 16 🔜» senza data (non confermato).",
+    "netBreve": "NET 16 dic (CADENA, non SpaceX)",
+    "net": "3 dic: Flight 16 aggiunto alla slide CADENA dei voli ad alto profilo con NET 16 dic 2026 (data di pianificazione del traffico aereo, non annuncio SpaceX; non confermato). NSF: con Booster 23 e Ship 43; B23 probabilmente al Pad 2 per static fire nei prossimi giorni; il volo potrebbe slittare a inizio 2027. SpaceX non ha indicato alcuna data. Nessuna licenza FAA né NOTAM Starship verificati.",
     "sito": "KSC LC-39A o Starbase (non confermato: NSF il 19 nov ipotizza il Flight 16 da Starbase)",
     "obiettivo": "Non ancora annunciato da SpaceX (missione Starlink 30-1 indicata da fonti non ufficiali, non confermato)",
     "licenzaBreve": "Non disponibile",
@@ -14,8 +14,8 @@
       "url": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-awaits-faa/"
     },
     "netSrc": {
-      "label": "NSF, 6 nov",
-      "url": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-awaits-faa/"
+      "label": "@NASASpaceflight, 3 dic",
+      "url": "https://x.com/i/status/2128511630166327534"
     },
     "ship": {
       "titolo": "Ship 43 (prob.)",
@@ -109,6 +109,24 @@
     }
   },
   "NEWS": [
+    {
+      "data": "3 dic",
+      "sez": "Lanci",
+      "testo": "Flight 16 compare nella slide CADENA con NET 16 dic (data di pianificazione, non ufficiale SpaceX); NSF: B23 + S43, static fire di B23 al Pad 2 probabile nei prossimi giorni, B24 diretto in Florida (non confermato)",
+      "src": {
+        "label": "@NASASpaceflight, 3 dic",
+        "url": "https://x.com/i/status/2128511630166327534"
+      }
+    },
+    {
+      "data": "3 dic",
+      "sez": "Prototipi",
+      "testo": "B24 ha concluso la campagna cryo; trasporto in Florida previsto, senza data (non confermato)",
+      "src": {
+        "label": "Starshipdesk, 3 dic",
+        "url": "https://starshipdesk.com/week/2026-W49/"
+      }
+    },
     {
       "data": "2 dic",
       "sez": "Prototipi",
@@ -1454,9 +1472,9 @@
   ],
   "IN_BREVE": {
     "siti": "2 dic: supporto di trasporto per Ship rientrato dalla Florida al sito di produzione (nc). 1 dic: Pad 1 in avanzamento, OLM e flame diverter ancora a Sanchez; sito «444» in rapida crescita (nc); wobble del LOX BQD in retrazione (nc); NSF sull'aumento della cadenza produttiva. 30 nov: flyover di Starbase in diretta alle 16:44, senza dettagli sui lavori (nc). 30 nov: settimana tranquilla per le festività, niente «Starbase This Week» di TrackingTheSB (nc); nuovo Starbase Weekly di RGV online (29 nov). 29 nov: launch mount del Pad 1 ancora a Sanchez, lavori in corso al pad (28 nov); per RGV primo booster in ~1 settimana e ship a metà dicembre (nc). 26 nov: banchi cryo/thrust simulator riportati a Massey's dopo i test di B24 e S44 (nc); B24 in Mega Bay 1; common dome di S46 in Mega Bay 2 (nc). 25 nov: sostituiti entrambi i puntoni dei chopstick al Pad 2 (nc). Florida: nessuna novità verificata.",
-    "prototipi": "Booster 24 in Mega Bay 1 dopo i cryo proof, B23 si prepara al passo successivo (26 nov, nc). Common dome di Ship 46 in Mega Bay 2 (26 nov, nc). 27 nov: rinforzo dei supporti dell'header LOX visto su Booster 25, dai booster 24 in poi (nc). Per il Flight 16 probabili B23/S43 (nc).",
-    "test": "1 dic: un Raptor 3 SL e un RVAC visti al sito di McGregor, nuovi motori in arrivo (nc). 25 nov: due probabili RUD di Raptor a McGregor, primi dopo 5 mesi (nc). 24 nov: Ship 44 ha completato il terzo cryo proof (nc).",
-    "lanci": "1 dic: per @planet4589 alcuni Starlink V3 del Flight 15 (31-2) hanno problemi, S-40133 rientrerà presto; quelli del Flight 14 (31-1) sono stabili a ~345 km (nc). 28 nov: RGV pubblica «Flight 16 🔜» senza data (nc). Flight 16: nessuna data annunciata da SpaceX; NET 10 dic solo da fonti non ufficiali (nc). Piano FAA del 26 nov: nessuna voce Starship; nessuna nuova licenza."
+    "prototipi": "3 dic: B24 finita la campagna cryo, verso la Florida (nc); B23 in attesa di static fire al Pad 2 (nc). Booster 24 in Mega Bay 1 dopo i cryo proof, B23 si prepara al passo successivo (26 nov, nc). Common dome di Ship 46 in Mega Bay 2 (26 nov, nc). 27 nov: rinforzo dei supporti dell'header LOX visto su Booster 25, dai booster 24 in poi (nc). Per il Flight 16 probabili B23/S43 (nc).",
+    "test": "3 dic: static fire di B23 al Pad 2 attesa nei prossimi giorni (nc); NSF: due anomalie Raptor a McGregor (nc). 1 dic: un Raptor 3 SL e un RVAC visti al sito di McGregor, nuovi motori in arrivo (nc). 25 nov: due probabili RUD di Raptor a McGregor, primi dopo 5 mesi (nc). 24 nov: Ship 44 ha completato il terzo cryo proof (nc).",
+    "lanci": "3 dic: Flight 16 in CADENA con NET 16 dic, solo data di pianificazione (nc); NSF: possibile slittamento a inizio 2027. 1 dic: per @planet4589 alcuni Starlink V3 del Flight 15 (31-2) hanno problemi, S-40133 rientrerà presto; quelli del Flight 14 (31-1) sono stabili a ~345 km (nc). 28 nov: RGV pubblica «Flight 16 🔜» senza data (nc). Flight 16: nessuna data annunciata da SpaceX; NET 10 dic solo da fonti non ufficiali (nc). Piano FAA del 26 nov: nessuna voce Starship; nessuna nuova licenza."
   },
   "SITI": [
     {
