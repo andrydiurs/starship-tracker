@@ -212,11 +212,13 @@
       if (v.voloNc) h += '<span class="badge nc">non confermato</span>';
       h += "</div>";
       if (v.breve) h += '<p class="vcard-breve">' + esc(v.breve) + "</p>";
-      var prove = v.prove || [];
+      // JSON resta cronologico (routine aggiunge in coda); in scheda il più recente sta in alto.
+      var prove = (v.prove || []).slice().reverse();
       h += '<div class="vprove"><h4>Date dei test</h4>';
       if (!prove.length) {
         h += '<p class="vempty">Nessuna data di test nota.</p>';
       } else {
+        h += '<div class="vprove-scroll" tabindex="0" role="region" aria-label="Date dei test, dalla più recente">';
         h += '<ol class="vtl">';
         prove.forEach(function (pr) {
           h += "<li" + (pr.nc ? ' class="nc"' : "") + '>';
@@ -230,7 +232,7 @@
           if (pr.src) h += fonte(pr.src);
           h += "</div></li>";
         });
-        h += "</ol>";
+        h += "</ol></div>";
       }
       h += "</div>";
       h += '<div class="row-foot">';

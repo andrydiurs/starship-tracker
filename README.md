@@ -35,7 +35,7 @@ It works on any static host as is (GitHub Pages, Netlify, …). The only externa
 
 Solo i veicoli **ancora esistenti**: Ship e Super Heavy (Booster). Niente test article (es. S43.1) e niente prototipi distrutti, spesi o persi in mare. La chiave resta `VEICOLI`; ogni scheda è un oggetto:
 
-L'ordine in pagina lo calcola `app.js` (`ordinaVeicoli`), così resta corretto anche se la routine aggiunge schede in fondo all'array: numero di serie decrescente, con i Booster allineati alla Ship della stessa generazione (numero del booster + 20, es. B25 accanto a S45, B24 accanto a S44). A parità di chiave viene prima la Ship, poi il Booster. L'ordine nel JSON non conta. I filtri Ship/Booster usano lo stesso criterio (solo decrescente sul proprio numero).
+L'ordine in pagina lo calcola `app.js` (`ordinaVeicoli`), così resta corretto anche se la routine aggiunge schede in fondo all'array: numero di serie decrescente, con i Booster allineati alla Ship della stessa generazione (numero del booster + 20, es. B25 accanto a S45, B24 accanto a S44). A parità di chiave viene prima la Ship, poi il Booster. L'ordine nel JSON non conta. I filtri Ship/Booster usano lo stesso criterio (solo decrescente sul proprio numero). Le date dei test (`prove`) restano cronologiche nel JSON (la routine le aggiunge in coda); `app.js` le mostra in scheda dalla più recente alla più vecchia.
 
     {
       "serial": "Booster 23",          // nome in scheda
@@ -51,7 +51,7 @@ L'ordine in pagina lo calcola `app.js` (`ordinaVeicoli`), così resta corretto a
       "note": "…",                     // testo del pulsante «dettagli»
       "data": "26 nov",                // ultimo aggiornamento della scheda (ora di Roma)
       "src": { "label": "…", "url": "https://…" },
-      "prove": [                       // date dei test, ordine cronologico (dal più vecchio)
+      "prove": [                       // in JSON: ordine cronologico (dal più vecchio); in scheda app.js le inverte (più recente in alto)
         {
           "data": "15-17 ott",         // data breve in ora di Roma
           "tipo": "Prova crio estesa (12 h)",
@@ -64,7 +64,7 @@ L'ordine in pagina lo calcola `app.js` (`ordinaVeicoli`), così resta corretto a
       ]
     }
 
-Nella routine giornaliera: aggiorna `stato`, `luogo`/`luogoNc`, `volo`/`voloNc`, `breve`, `note`, `data` e `src` se cambia la situazione del veicolo; aggiungi una voce in `prove` (in coda, restando in ordine cronologico) per ogni nuovo test, static fire, spin prime o rollout/rollback rilevante, solo con data verificata. Non reinserire veicoli distrutti o test article. La chiave `TEST` resta il registro cronologico di tutte le prove a terra (anche Raptor e pad) e non viene letta dalle schede.
+Nella routine giornaliera: aggiorna `stato`, `luogo`/`luogoNc`, `volo`/`voloNc`, `breve`, `note`, `data` e `src` se cambia la situazione del veicolo; aggiungi una voce in `prove` (in coda, restando in ordine cronologico) per ogni nuovo test, static fire, spin prime o rollout/rollback rilevante, solo con data verificata. Non invertire `prove` nel JSON: in pagina `app.js` mostra le date dalla più recente alla più vecchia al momento del render. Non reinserire veicoli distrutti o test article. La chiave `TEST` resta il registro cronologico di tutte le prove a terra (anche Raptor e pad) e non viene letta dalle schede.
 
 ### `X_POSTS`
 `{ "siti": [post…], "prototipi": [...], "test": [...], "lanci": [...] }`, where each post is:

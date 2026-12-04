@@ -234,6 +234,7 @@ details.more[open] > summary svg { transform: rotate(90deg); }
 /* Prototipi: schede veicolo */
 .vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; margin: 12px 0 4px; }
 .vcard {
+  --vcard-h: 520px;
   background: rgba(255,255,255,0.03);
   border: 1px solid var(--line);
   border-radius: 16px;
@@ -242,9 +243,16 @@ details.more[open] > summary svg { transform: rotate(90deg); }
   flex-direction: column;
   gap: 10px;
   min-width: 0;
-  height: 100%;
+  height: var(--vcard-h);
+  overflow: hidden;
   transition: border-color .15s;
 }
+.vcard:has(.detail:not([hidden])) {
+  height: auto;
+  min-height: var(--vcard-h);
+  overflow: visible;
+}
+.vcard-top, .vcard-meta, .vcard-breve, .vcard .row-foot { flex-shrink: 0; }
 .vcard:hover { border-color: color-mix(in srgb, var(--c-prototipi) 45%, transparent); }
 .vcard-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
 .vcard-name { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-width: 0; }
@@ -252,21 +260,56 @@ details.more[open] > summary svg { transform: rotate(90deg); }
 .vcard-meta { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; }
 .vluogo { color: var(--text2); font-size: 13.5px; }
 .vcard-breve { margin: 0; color: var(--text2); font-size: 14.5px; }
+.vprove {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
 .vprove h4 {
   margin: 2px 0 8px;
   font: 650 12px/1.2 var(--font-head);
   letter-spacing: .8px;
   text-transform: uppercase;
   color: var(--c-prototipi);
+  flex-shrink: 0;
 }
-.vtl { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
-.vtl li { display: grid; grid-template-columns: 5.7rem 1fr; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+.vprove-scroll {
+  flex: 1 1 auto;
+  min-height: 8rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding-right: 2px;
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--c-prototipi) 55%, transparent) transparent;
+  -webkit-mask-image: linear-gradient(#000 0%, #000 calc(100% - 1.4rem), transparent 100%);
+  mask-image: linear-gradient(#000 0%, #000 calc(100% - 1.4rem), transparent 100%);
+}
+.vprove-scroll::-webkit-scrollbar { width: 6px; }
+.vprove-scroll::-webkit-scrollbar-track { background: rgba(255,255,255,0.06); border-radius: 99px; }
+.vprove-scroll::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--c-prototipi) 45%, transparent);
+  border-radius: 99px;
+}
+.vtl { list-style: none; margin: 0; padding: 0 2px 0 0; display: flex; flex-direction: column; }
+.vtl li { display: grid; grid-template-columns: 5.2rem 1fr; gap: 8px; padding: 6px 0; border-top: 1px solid var(--line); }
 .vtl li:first-child { border-top: 0; padding-top: 0; }
-.vtl .vd { font: 700 14px/1.3 var(--font-head); color: var(--c-prototipi); font-variant-numeric: tabular-nums; padding-top: 1px; }
-.vtl .vt { font-weight: 600; font-size: 14.5px; }
-.vtl .vm { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; margin-top: 3px; color: var(--text3); font-size: 13px; }
-.vtl .vn { margin: 4px 0 0; color: var(--text3); font-size: 13px; }
-.vtl .fonte { padding: 2px 0 0; font-size: 12px; }
+.vtl .vd { font: 700 13.5px/1.3 var(--font-head); color: var(--c-prototipi); font-variant-numeric: tabular-nums; padding-top: 1px; }
+.vtl .vt { font-weight: 600; font-size: 14px; line-height: 1.3; }
+.vtl .vm { display: flex; flex-wrap: wrap; gap: 3px 6px; align-items: center; margin-top: 2px; color: var(--text3); font-size: 12.5px; }
+.vtl .vn {
+  margin: 3px 0 0;
+  color: var(--text3);
+  font-size: 12.5px;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.vtl .fonte { padding: 1px 0 0; font-size: 11.5px; }
 .vtl li.nc .vd, .vtl li.nc .vt { opacity: .9; }
 .vempty { color: var(--text3); font-size: 13.5px; margin: 0; font-style: italic; }
 .vcard .row-foot { margin-top: auto; }
