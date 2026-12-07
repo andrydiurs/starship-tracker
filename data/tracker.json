@@ -1,5 +1,5 @@
 {
-  "ULTIMO_AGGIORNAMENTO": "6 dic 2026",
+  "ULTIMO_AGGIORNAMENTO": "7 dic 2026",
   "PROSSIMO_VOLO": {
     "volo": "Flight 16",
     "veicoli": "Super Heavy B23 + Ship 43 (probabili, non confermato)",
@@ -109,6 +109,24 @@
     }
   },
   "NEWS": [
+    {
+      "data": "7 dic",
+      "sez": "Prototipi",
+      "testo": "Ship 43 è tornata al Production Site dopo i test a Massey's, pre-flight testing completato in vista del Flight 16 (non confermato da SpaceX)",
+      "src": {
+        "label": "@TrackingTheSB, 7 dic",
+        "url": "https://x.com/TrackingTheSB/status/2129787876011311410"
+      }
+    },
+    {
+      "data": "6 dic",
+      "sez": "Prototipi",
+      "testo": "Booster 24 è uscito dalla Gigabay verso il Porto di Brownsville per la chiatta diretta in Florida (KSC, 39A) per il Flight 17; il carico sulla nave non è ancora confermato",
+      "src": {
+        "label": "@NASASpaceflight, 6 dic",
+        "url": "https://x.com/NASASpaceflight/status/2129703403655737779"
+      }
+    },
     {
       "data": "5 dic",
       "sez": "Test",
@@ -2077,12 +2095,12 @@
       "volo": "Flight 16",
       "voloNc": true,
       "volato": false,
-      "breve": "Static fire a sei motori completato a Massey's il 5 dic, passo verso Flight 16 (nc).",
-      "note": "Prove crio a Massey's concluse il 23 ott; rientrata in produzione nella notte tra 25 e 26 ott e nel pomeriggio texano del 26 ott portata al Pad 2; sollevata dai chopsticks nella notte tra 26 e 27 ott per prove di cattura in vista del Flight 15 (NSF: «TPS superbo»). Il 28 ott è tornata al sito di produzione. NSF (30 ott): nelle prove del 27 ott al Pad 2 è stato collegato anche l'SQD per provare la messa in sicurezza e i pusher l'hanno allineata; ora in Mega Bay 2 per ricevere i motori. NSF (6 nov): sta ricevendo i motori, static fire atteso a metà dicembre (non confermato). Stime NSF precedenti: spedizione al KSC tra inizio e metà gennaio con B23 per il primo volo dal 39A (non confermato da SpaceX). 4 dic: trasportata a Massey's per i test motori (Starshipdesk, nc). 5 dic: primo static fire a un motore completato (circa 01:09 ora di Roma, stream NSF, nc).",
-      "data": "5 dic",
+      "breve": "Tornata al Production Site il 7 dic dopo i test a Massey's, pre-flight testing completato (nc).",
+      "note": "Prove crio a Massey's concluse il 23 ott; rientrata in produzione nella notte tra 25 e 26 ott e nel pomeriggio texano del 26 ott portata al Pad 2; sollevata dai chopsticks nella notte tra 26 e 27 ott per prove di cattura in vista del Flight 15 (NSF: «TPS superbo»). Il 28 ott è tornata al sito di produzione. NSF (30 ott): nelle prove del 27 ott al Pad 2 è stato collegato anche l'SQD per provare la messa in sicurezza e i pusher l'hanno allineata; ora in Mega Bay 2 per ricevere i motori. NSF (6 nov): sta ricevendo i motori, static fire atteso a metà dicembre (non confermato). Stime NSF precedenti: spedizione al KSC tra inizio e metà gennaio con B23 per il primo volo dal 39A (non confermato da SpaceX). 4 dic: trasportata a Massey's per i test motori (Starshipdesk, nc). 5 dic: primo static fire a un motore completato (circa 01:09 ora di Roma, stream NSF, nc). 7 dic: tornata al Production Site, pre-flight testing completato (NSF, TrackingTheSB, nc).",
+      "data": "7 dic",
       "src": {
-        "label": "@NASASpaceflight, 5 dic",
-        "url": "https://x.com/NASASpaceflight/status/2129278621407981867"
+        "label": "@TrackingTheSB, 7 dic",
+        "url": "https://x.com/TrackingTheSB/status/2129787876011311410"
       },
       "prove": [
         {
@@ -2152,6 +2170,18 @@
             "label": "@NASASpaceflight, 5 dic",
             "url": "https://x.com/NASASpaceflight/status/2129278621407981867"
           }
+        },
+        {
+          "data": "7 dic",
+          "tipo": "Rientro da Massey's",
+          "luogo": "Starbase",
+          "esito": "Completato",
+          "nota": "Tornata al Production Site a test completati.",
+          "nc": true,
+          "src": {
+            "label": "@TrackingTheSB, 7 dic",
+            "url": "https://x.com/TrackingTheSB/status/2129787876011311410"
+          }
         }
       ]
     },
@@ -2165,12 +2195,12 @@
       "volo": "Flight 17",
       "voloNc": true,
       "volato": false,
-      "breve": "Spostato nella Gigabay; trasporto via chiatta verso la Florida atteso nella notte 4-5 dic (nc).",
-      "note": "In Mega Bay 1; il 24 ott è entrata la sezione F3:4 che completa il corpo del booster. NSF (6 nov): Booster 24 completamente impilato. 20 nov: lasciata Mega Bay 1 e portato a Massey's per i primi proof test, insieme a Ship 44 (NSF). 22 nov (sera, ora di Roma): primo cryo proof test a Massey's, riempito di LOX e LN2 con brina sui serbatoi LOX e CH4 (RGV, @TrackingTheSB); NSF: piena prova criogenica con frequenti sfiati. 23 nov: primo cryo proof completato (@VickiCocks15, LabPadre). 24 nov: rientrato da Massey's al Production Site insieme a Ship 44, primo doppio roll del programma (RGV, @VickiCocks15, @TrackingTheSB, non confermato). 26 nov: visto in Mega Bay 1 sul work stand centrale dopo i cryo proof (@RGVaerialphotos, non confermato). NSF (22-23 nov): con Ship 44 per il Flight 17, possibile debutto dal Pad 39A (non confermato). 4 dic: dal ring yard alla seconda navata della Gigabay, breakover in serata; trasporto via chiatta a Brownsville e poi KSC previsto nella notte 4-5 dic (NSF via Starshipdesk, nc).",
-      "data": "5 dic",
+      "breve": "Uscito dalla Gigabay il 6 dic verso Brownsville per la chiatta diretta in Florida (nc).",
+      "note": "In Mega Bay 1; il 24 ott è entrata la sezione F3:4 che completa il corpo del booster. NSF (6 nov): Booster 24 completamente impilato. 20 nov: lasciata Mega Bay 1 e portato a Massey's per i primi proof test, insieme a Ship 44 (NSF). 22 nov (sera, ora di Roma): primo cryo proof test a Massey's, riempito di LOX e LN2 con brina sui serbatoi LOX e CH4 (RGV, @TrackingTheSB); NSF: piena prova criogenica con frequenti sfiati. 23 nov: primo cryo proof completato (@VickiCocks15, LabPadre). 24 nov: rientrato da Massey's al Production Site insieme a Ship 44, primo doppio roll del programma (RGV, @VickiCocks15, @TrackingTheSB, non confermato). 26 nov: visto in Mega Bay 1 sul work stand centrale dopo i cryo proof (@RGVaerialphotos, non confermato). NSF (22-23 nov): con Ship 44 per il Flight 17, possibile debutto dal Pad 39A (non confermato). 4 dic: dal ring yard alla seconda navata della Gigabay, breakover in serata; trasporto via chiatta a Brownsville e poi KSC previsto nella notte 4-5 dic (NSF via Starshipdesk, nc). 6 dic (sera): uscito dalla Gigabay verso il Porto di Brownsville per il carico sulla chiatta per KSC; carico non ancora confermato (NSF, VickiCocks15, StarshipGazer).",
+      "data": "6 dic",
       "src": {
-        "label": "Starshipdesk, settimana 49",
-        "url": "https://starshipdesk.com/week/2026-W49/"
+        "label": "@NASASpaceflight, 6 dic",
+        "url": "https://x.com/NASASpaceflight/status/2129703403655737779"
       },
       "prove": [
         {
@@ -2228,6 +2258,18 @@
           "src": {
             "label": "@SpaceX, 5 dic",
             "url": "https://x.com/SpaceX/status/2129243969599254697"
+          }
+        },
+        {
+          "data": "6 dic",
+          "tipo": "Rollout verso Brownsville",
+          "luogo": "Starbase",
+          "esito": "Completato",
+          "nota": "Uscito dalla Gigabay per il trasporto in Florida; carico sulla chiatta non confermato.",
+          "nc": true,
+          "src": {
+            "label": "@NASASpaceflight, 6 dic",
+            "url": "https://x.com/NASASpaceflight/status/2129703403655737779"
           }
         }
       ]
