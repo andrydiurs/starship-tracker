@@ -1,10 +1,10 @@
 {
-  "ULTIMO_AGGIORNAMENTO": "8 dic 2026",
+  "ULTIMO_AGGIORNAMENTO": "9 dic 2026",
   "PROSSIMO_VOLO": {
     "volo": "Flight 16",
     "veicoli": "Super Heavy B23 + Ship 43 (probabili, non confermato)",
-    "netBreve": "NET 16 dic (CADENA, non SpaceX)",
-    "net": "3 dic: Flight 16 aggiunto alla slide CADENA dei voli ad alto profilo con NET 16 dic 2026 (data di pianificazione del traffico aereo, non annuncio SpaceX; non confermato). NSF: con Booster 23 e Ship 43; B23 probabilmente al Pad 2 per static fire nei prossimi giorni; il volo potrebbe slittare a inizio 2027. SpaceX non ha indicato alcuna data. Nessuna licenza FAA né NOTAM Starship verificati.",
+    "netBreve": "NET 16 dic (CADENA + NOTAM, non SpaceX)",
+    "net": "3 dic: Flight 16 aggiunto alla slide CADENA dei voli ad alto profilo con NET 16 dic 2026 (data di pianificazione del traffico aereo, non annuncio SpaceX; non confermato). NSF: con Booster 23 e Ship 43; B23 probabilmente al Pad 2 per static fire nei prossimi giorni; il volo potrebbe slittare a inizio 2027. SpaceX non ha indicato alcuna data. Nessuna licenza FAA né NOTAM Starship verificati. Aggiornamento 9 dic: NOTAM FAA A4529/26 (emesso l'8 dic) per il 16-22 dic dalle 22:00 alle 23:55 ora di Roma da Boca Chica, quindi lancio da Starbase; licenza FAA ancora non emessa; static fire di B23 atteso il 10-11 dic (nc).",
     "sito": "KSC LC-39A o Starbase (non confermato: NSF il 19 nov ipotizza il Flight 16 da Starbase)",
     "obiettivo": "Non ancora annunciato da SpaceX (missione Starlink 30-1 indicata da fonti non ufficiali, non confermato)",
     "licenzaBreve": "Non disponibile",
@@ -109,6 +109,42 @@
     }
   },
   "NEWS": [
+    {
+      "data": "9 dic",
+      "sez": "Lanci",
+      "testo": "NOTAM FAA A4529/26 (Havana FIR), emesso l'8 dic: zona pericolosa per lancio da Boca Chica, 16-22 dic, ogni giorno 22:00-23:55 ora di Roma. È un'area di pericolo, non un orario di lancio annunciato. Il Flight 16 resta NET 16 dic (date CADENA/FAA, non annuncio SpaceX; non confermato). Licenza FAA necessaria non ancora emessa",
+      "src": {
+        "label": "Starship Desk",
+        "url": "https://starshipdesk.com/flights/F16/"
+      }
+    },
+    {
+      "data": "9 dic",
+      "sez": "Cantieri",
+      "testo": "Starbase: nuova chiusura della spiaggia di Boca Chica giovedì 10 dic 12:00-22:00 CST (primaria) e venerdì 11 dic 06:00-18:00 CST (riserva)",
+      "src": {
+        "label": "Post X, 9 dic",
+        "url": "https://x.com/i/status/2130455289895768152"
+      }
+    },
+    {
+      "data": "9 dic",
+      "sez": "Prototipi",
+      "testo": "Booster 23 (Flight 16) si prepara al rollout verso il Pad 2 per lo static fire pre-lancio; chiusura strada dal mezzogiorno dell'8 dic. Chiusure per static fire previste il 10 e/o l'11 dic (non confermato quale booster)",
+      "src": {
+        "label": "@NASASpaceflight, 8 dic",
+        "url": "https://x.com/NASASpaceflight/status/2130291028787957961"
+      }
+    },
+    {
+      "data": "9 dic",
+      "sez": "Prototipi",
+      "testo": "Ship 46 completa lo stacking in Mega Bay 2 (sezione aft sollevata sullo stand). Non confermato, un solo account",
+      "src": {
+        "label": "@VickiCocks15, 8 dic",
+        "url": "https://x.com/VickiCocks15/status/2130309633978085596"
+      }
+    },
     {
       "data": "8 dic",
       "sez": "Prototipi",
@@ -2084,12 +2120,12 @@
       "volo": "Flight 16",
       "voloNc": true,
       "volato": false,
-      "breve": "Rientrato in Mega Bay 1 dopo la sosta a Massey's; si prepara al passo successivo (26 nov, nc).",
+      "breve": "Verso il Pad 2 per lo static fire pre-lancio; rollout atteso 8-10 dic (nc).",
       "note": "Prova crio completata il 15-17 ott; rientro in Mega Bay 1 il 18 ott. Stime NSF: pronto per lo static fire a fine novembre, possibile static fire al 39A a metà dicembre. Il 28 ott è arrivato a Massey's per nuove prove criogeniche; @mcrs987 segnala diverse modifiche strutturali rispetto ai booster precedenti. Per NSF andrà al KSC con S43 per il primo volo dal 39A (non confermato). Nella notte tra 29 e 30 ott è tornato al sito di produzione via Highway 4; SpaceX non ha comunicato l'esito delle prove. Per NSF è rimasto oltre due giorni allo stand crio senza test visibili (forse una prova di pressione a temperatura ambiente, non confermato); rientrato in Mega Bay 1 la mattina presto del 30 ott. Video NSF del 31 ott: al rientro non passava dalla porta della Mega Bay 1 ed è stata abbassata un'antenna in cima al booster; scopo della sosta a Massey's non confermato. 26 nov: in Mega Bay 1, si prepara al passo successivo (@RGVaerialphotos, non confermato).",
-      "data": "26 nov",
+      "data": "9 dic",
       "src": {
-        "label": "@RGVaerialphotos, 26 nov",
-        "url": "https://x.com/RGVaerialphotos/status/2125798344182075667"
+        "label": "@NASASpaceflight, 8 dic",
+        "url": "https://x.com/NASASpaceflight/status/2130291028787957961"
       },
       "prove": [
         {
@@ -2465,12 +2501,12 @@
       "volo": "",
       "voloNc": false,
       "volato": false,
-      "breve": "La sezione common dome è stata spostata in Mega Bay 2 (26 nov, nc).",
+      "breve": "Stacking completato in Mega Bay 2 (8 dic, nc).",
       "note": "Al 26 nov risulta solo lo spostamento della sezione common dome in Mega Bay 2, segnalato da @RGVaerialphotos (non confermato). Non risultano ancora prove a terra.",
-      "data": "26 nov",
+      "data": "9 dic",
       "src": {
-        "label": "@RGVaerialphotos, 26 nov",
-        "url": "https://x.com/RGVaerialphotos/status/2125802021290996169"
+        "label": "@VickiCocks15, 8 dic",
+        "url": "https://x.com/VickiCocks15/status/2130309633978085596"
       },
       "prove": []
     },
