@@ -1,5 +1,5 @@
 {
-  "ULTIMO_AGGIORNAMENTO": "9 dic 2026",
+  "ULTIMO_AGGIORNAMENTO": "10 dic 2026",
   "PROSSIMO_VOLO": {
     "volo": "Flight 16",
     "veicoli": "Super Heavy B23 + Ship 43 (probabili, non confermato)",
@@ -71,7 +71,7 @@
       "titolo": "Super Heavy B23 (prob.)",
       "versione": "V3",
       "stato": {
-        "label": "In Mega Bay 1 dopo Massey's (non confermato)",
+        "label": "Sul Pad 2, in attesa dello static fire",
         "tone": "neutral"
       },
       "milestones": [
@@ -96,10 +96,20 @@
           }
         },
         {
+          "nome": "Rollout al Pad 2",
+          "fatto": true,
+          "data": "9 dic",
+          "nota": "montato sull'OLM e rilasciato dai chopstick",
+          "src": {
+            "label": "@TrackingTheSB, 9 dic",
+            "url": "https://x.com/TrackingTheSB/status/2130777430373830692"
+          }
+        },
+        {
           "nome": "Static fire",
           "fatto": false,
-          "data": "fine nov - metà dic (stima NSF)",
-          "nota": "possibile al 39A; non confermato",
+          "data": "attesa 10-11 dic (nc)",
+          "nota": "al Pad 2; non confermato",
           "src": {
             "label": "NSF, 6 nov",
             "url": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-awaits-faa/"
@@ -109,6 +119,15 @@
     }
   },
   "NEWS": [
+    {
+      "data": "10 dic",
+      "sez": "Prototipi",
+      "testo": "Booster 23 (Flight 16) uscito dal Production Site nella notte del 9 dic e montato sull'OLM del Pad 2; rilasciato dai chopstick, ora attende lo static fire",
+      "src": {
+        "label": "@TrackingTheSB, 9 dic",
+        "url": "https://x.com/TrackingTheSB/status/2130777430373830692"
+      }
+    },
     {
       "data": "9 dic",
       "sez": "Lanci",
@@ -2114,18 +2133,18 @@
       "serial": "Booster 23",
       "tipo": "Booster",
       "versione": "V3",
-      "stato": "In test",
-      "luogo": "Mega Bay 1",
-      "luogoNc": true,
+      "stato": "In attesa",
+      "luogo": "Pad 2 (Starbase)",
+      "luogoNc": false,
       "volo": "Flight 16",
       "voloNc": true,
       "volato": false,
-      "breve": "Verso il Pad 2 per lo static fire pre-lancio; rollout atteso 8-10 dic (nc).",
-      "note": "Prova crio completata il 15-17 ott; rientro in Mega Bay 1 il 18 ott. Stime NSF: pronto per lo static fire a fine novembre, possibile static fire al 39A a metà dicembre. Il 28 ott è arrivato a Massey's per nuove prove criogeniche; @mcrs987 segnala diverse modifiche strutturali rispetto ai booster precedenti. Per NSF andrà al KSC con S43 per il primo volo dal 39A (non confermato). Nella notte tra 29 e 30 ott è tornato al sito di produzione via Highway 4; SpaceX non ha comunicato l'esito delle prove. Per NSF è rimasto oltre due giorni allo stand crio senza test visibili (forse una prova di pressione a temperatura ambiente, non confermato); rientrato in Mega Bay 1 la mattina presto del 30 ott. Video NSF del 31 ott: al rientro non passava dalla porta della Mega Bay 1 ed è stata abbassata un'antenna in cima al booster; scopo della sosta a Massey's non confermato. 26 nov: in Mega Bay 1, si prepara al passo successivo (@RGVaerialphotos, non confermato).",
+      "breve": "9 dic: portato al Pad 2 e montato sull'OLM, in attesa dello static fire pre-lancio.",
+      "note": "Prova crio completata il 15-17 ott; rientro in Mega Bay 1 il 18 ott. Stime NSF: pronto per lo static fire a fine novembre, possibile static fire al 39A a metà dicembre. Il 28 ott è arrivato a Massey's per nuove prove criogeniche; @mcrs987 segnala diverse modifiche strutturali rispetto ai booster precedenti. Per NSF andrà al KSC con S43 per il primo volo dal 39A (non confermato). Nella notte tra 29 e 30 ott è tornato al sito di produzione via Highway 4; SpaceX non ha comunicato l'esito delle prove. Per NSF è rimasto oltre due giorni allo stand crio senza test visibili (forse una prova di pressione a temperatura ambiente, non confermato); rientrato in Mega Bay 1 la mattina presto del 30 ott. Video NSF del 31 ott: al rientro non passava dalla porta della Mega Bay 1 ed è stata abbassata un'antenna in cima al booster; scopo della sosta a Massey's non confermato. 26 nov: in Mega Bay 1, si prepara al passo successivo (@RGVaerialphotos, non confermato). 9 dic: uscito dal Production Site verso il Pad 2, sollevato e montato sull'OLM, poi rilasciato dai chopstick; attende lo static fire (@VickiCocks15, @TrackingTheSB).",
       "data": "9 dic",
       "src": {
-        "label": "@NASASpaceflight, 8 dic",
-        "url": "https://x.com/NASASpaceflight/status/2130291028787957961"
+        "label": "@TrackingTheSB, 9 dic",
+        "url": "https://x.com/TrackingTheSB/status/2130777430373830692"
       },
       "prove": [
         {
@@ -2149,6 +2168,17 @@
           "src": {
             "label": "@TrackingTheSB, 30 ott",
             "url": "https://x.com/TrackingTheSB/status/2116033100098752617"
+          }
+        },
+        {
+          "data": "9 dic",
+          "tipo": "Rollout e montaggio sull'OLM",
+          "luogo": "Pad 2",
+          "esito": "Completato",
+          "nota": "Sollevato dai chopstick e posato sull'OLM, poi rilasciato; in attesa dello static fire.",
+          "src": {
+            "label": "@VickiCocks15",
+            "url": "https://x.com/VickiCocks15/status/2130652573166157877"
           }
         }
       ]
