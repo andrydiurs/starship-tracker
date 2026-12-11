@@ -1,10 +1,10 @@
 {
-  "ULTIMO_AGGIORNAMENTO": "10 dic 2026",
+  "ULTIMO_AGGIORNAMENTO": "11 dic 2026",
   "PROSSIMO_VOLO": {
     "volo": "Flight 16",
     "veicoli": "Super Heavy B23 + Ship 43 (probabili, non confermato)",
-    "netBreve": "NET 16 dic (CADENA + NOTAM, non SpaceX)",
-    "net": "3 dic: Flight 16 aggiunto alla slide CADENA dei voli ad alto profilo con NET 16 dic 2026 (data di pianificazione del traffico aereo, non annuncio SpaceX; non confermato). NSF: con Booster 23 e Ship 43; B23 probabilmente al Pad 2 per static fire nei prossimi giorni; il volo potrebbe slittare a inizio 2027. SpaceX non ha indicato alcuna data. Nessuna licenza FAA né NOTAM Starship verificati. Aggiornamento 9 dic: NOTAM FAA A4529/26 (emesso l'8 dic) per il 16-22 dic dalle 22:00 alle 23:55 ora di Roma da Boca Chica, quindi lancio da Starbase; licenza FAA ancora non emessa; static fire di B23 atteso il 10-11 dic (nc).",
+    "netBreve": "NET 16 dic in dubbio (static fire B23 slittato, non confermato)",
+    "net": "3 dic: Flight 16 aggiunto alla slide CADENA dei voli ad alto profilo con NET 16 dic 2026 (data di pianificazione del traffico aereo, non annuncio SpaceX; non confermato). NSF: con Booster 23 e Ship 43; B23 probabilmente al Pad 2 per static fire nei prossimi giorni; il volo potrebbe slittare a inizio 2027. SpaceX non ha indicato alcuna data. Nessuna licenza FAA né NOTAM Starship verificati. Aggiornamento 9 dic: NOTAM FAA A4529/26 (emesso l'8 dic) per il 16-22 dic dalle 22:00 alle 23:55 ora di Roma da Boca Chica, quindi lancio da Starbase; licenza FAA ancora non emessa; static fire di B23 atteso il 10-11 dic (nc). Aggiornamento 11 dic: un host NSF (chat Starbase Live) ha detto il 10 dic che il volo non partirà il 16 dic perché lo static fire di B23 è slittato; nessuna nuova data pubblicata (fonte indiretta, non confermato da SpaceX). Il B23 è sul Pad 2 in attesa dello static fire, non prima dell'11 dic (NSF).",
     "sito": "KSC LC-39A o Starbase (non confermato: NSF il 19 nov ipotizza il Flight 16 da Starbase)",
     "obiettivo": "Non ancora annunciato da SpaceX (missione Starlink 30-1 indicata da fonti non ufficiali, non confermato)",
     "licenzaBreve": "Non disponibile",
@@ -14,8 +14,8 @@
       "url": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-awaits-faa/"
     },
     "netSrc": {
-      "label": "@NASASpaceflight, 3 dic",
-      "url": "https://x.com/i/status/2128511630166327534"
+      "label": "Starship Desk, 10 dic (non confermato)",
+      "url": "https://starshipdesk.com/flights/F16/"
     },
     "ship": {
       "titolo": "Ship 43 (prob.)",
@@ -119,6 +119,24 @@
     }
   },
   "NEWS": [
+    {
+      "data": "11 dic",
+      "sez": "Lanci",
+      "testo": "Flight 16: un host NSF dice che il volo non partirà il 16 dic perché lo static fire di B23 è slittato; nessuna nuova data. Fonte indiretta, non confermato da SpaceX. NOTAM A4529/26 (16-22 dic) ancora segnalato",
+      "src": {
+        "label": "Starship Desk, 10 dic",
+        "url": "https://starshipdesk.com/flights/F16/"
+      }
+    },
+    {
+      "data": "11 dic",
+      "sez": "Prototipi",
+      "testo": "Booster 23 sul Pad 2 in attesa dello static fire, non prima dell'11 dic (NSF). Una Ship vista il 10 dic sera sul transport stand in Mega Bay 2: quale sia non è confermato",
+      "src": {
+        "label": "@NASASpaceflight, 11 dic",
+        "url": "https://x.com/NASASpaceflight/status/2131243899498705207"
+      }
+    },
     {
       "data": "10 dic",
       "sez": "Prototipi",
