@@ -1,10 +1,10 @@
 {
-  "ULTIMO_AGGIORNAMENTO": "11 dic 2026",
+  "ULTIMO_AGGIORNAMENTO": "12 dic 2026",
   "PROSSIMO_VOLO": {
     "volo": "Flight 16",
     "veicoli": "Super Heavy B23 + Ship 43 (probabili, non confermato)",
-    "netBreve": "NET 16 dic in dubbio (static fire B23 slittato, non confermato)",
-    "net": "3 dic: Flight 16 aggiunto alla slide CADENA dei voli ad alto profilo con NET 16 dic 2026 (data di pianificazione del traffico aereo, non annuncio SpaceX; non confermato). NSF: con Booster 23 e Ship 43; B23 probabilmente al Pad 2 per static fire nei prossimi giorni; il volo potrebbe slittare a inizio 2027. SpaceX non ha indicato alcuna data. Nessuna licenza FAA né NOTAM Starship verificati. Aggiornamento 9 dic: NOTAM FAA A4529/26 (emesso l'8 dic) per il 16-22 dic dalle 22:00 alle 23:55 ora di Roma da Boca Chica, quindi lancio da Starbase; licenza FAA ancora non emessa; static fire di B23 atteso il 10-11 dic (nc). Aggiornamento 11 dic: un host NSF (chat Starbase Live) ha detto il 10 dic che il volo non partirà il 16 dic perché lo static fire di B23 è slittato; nessuna nuova data pubblicata (fonte indiretta, non confermato da SpaceX). Il B23 è sul Pad 2 in attesa dello static fire, non prima dell'11 dic (NSF).",
+    "netBreve": "NET 20 dic (non confermato, fonti aggregatrici); NOTAM 16-22 dic",
+    "net": "3 dic: Flight 16 aggiunto alla slide CADENA dei voli ad alto profilo con NET 16 dic 2026 (data di pianificazione del traffico aereo, non annuncio SpaceX; non confermato). NSF: con Booster 23 e Ship 43; B23 probabilmente al Pad 2 per static fire nei prossimi giorni; il volo potrebbe slittare a inizio 2027. SpaceX non ha indicato alcuna data. Nessuna licenza FAA né NOTAM Starship verificati. Aggiornamento 9 dic: NOTAM FAA A4529/26 (emesso l'8 dic) per il 16-22 dic dalle 22:00 alle 23:55 ora di Roma da Boca Chica, quindi lancio da Starbase; licenza FAA ancora non emessa; static fire di B23 atteso il 10-11 dic (nc). Aggiornamento 11 dic: un host NSF (chat Starbase Live) ha detto il 10 dic che il volo non partirà il 16 dic perché lo static fire di B23 è slittato; nessuna nuova data pubblicata (fonte indiretta, non confermato da SpaceX). Il B23 è sul Pad 2 in attesa dello static fire, non prima dell'11 dic (NSF). Aggiornamento 12 dic: Starship Desk riporta NET 20 dic (segnalato l'11 dic da NSF, @FelixSchlang e @SpaceNotices; non confermato da SpaceX, nessuna finestra annunciata). Booster 23 avrebbe completato lo static fire a 33 motori al Pad 2 l'11 dic (fonte secondaria, non confermato). NOTAM A4529/26 invariato: 16-22 dic, 22:00-23:55 ora di Roma; non è un orario di lancio annunciato.",
     "sito": "KSC LC-39A o Starbase (non confermato: NSF il 19 nov ipotizza il Flight 16 da Starbase)",
     "obiettivo": "Non ancora annunciato da SpaceX (missione Starlink 30-1 indicata da fonti non ufficiali, non confermato)",
     "licenzaBreve": "Non disponibile",
@@ -14,7 +14,7 @@
       "url": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-awaits-faa/"
     },
     "netSrc": {
-      "label": "Starship Desk, 10 dic (non confermato)",
+      "label": "Starship Desk, 12 dic (non confermato)",
       "url": "https://starshipdesk.com/flights/F16/"
     },
     "ship": {
@@ -119,6 +119,24 @@
     }
   },
   "NEWS": [
+    {
+      "data": "12 dic",
+      "sez": "Lanci",
+      "testo": "Flight 16: Starship Desk riporta NET 20 dic (segnalato l'11 dic da NSF, @FelixSchlang, @SpaceNotices); nessuna conferma SpaceX né finestra. NOTAM A4529/26 16-22 dic, 22:00-23:55 ora di Roma. Non confermato",
+      "src": {
+        "label": "Starship Desk, 12 dic (non confermato)",
+        "url": "https://starshipdesk.com/flights/F16/"
+      }
+    },
+    {
+      "data": "12 dic",
+      "sez": "Test",
+      "testo": "Booster 23: static fire a 33 motori al Pad 2 l'11 dic, secondo fonti secondarie; esito non dettagliato, in attesa di conferma SpaceX/NSF. Non confermato",
+      "src": {
+        "label": "@LaunchHeavenX, 11 dic (non confermato)",
+        "url": "https://x.com/LaunchHeavenX/status/2131519704510738847"
+      }
+    },
     {
       "data": "11 dic",
       "sez": "Lanci",
@@ -2157,12 +2175,12 @@
       "volo": "Flight 16",
       "voloNc": true,
       "volato": false,
-      "breve": "9 dic: portato al Pad 2 e montato sull'OLM, in attesa dello static fire pre-lancio.",
-      "note": "Prova crio completata il 15-17 ott; rientro in Mega Bay 1 il 18 ott. Stime NSF: pronto per lo static fire a fine novembre, possibile static fire al 39A a metà dicembre. Il 28 ott è arrivato a Massey's per nuove prove criogeniche; @mcrs987 segnala diverse modifiche strutturali rispetto ai booster precedenti. Per NSF andrà al KSC con S43 per il primo volo dal 39A (non confermato). Nella notte tra 29 e 30 ott è tornato al sito di produzione via Highway 4; SpaceX non ha comunicato l'esito delle prove. Per NSF è rimasto oltre due giorni allo stand crio senza test visibili (forse una prova di pressione a temperatura ambiente, non confermato); rientrato in Mega Bay 1 la mattina presto del 30 ott. Video NSF del 31 ott: al rientro non passava dalla porta della Mega Bay 1 ed è stata abbassata un'antenna in cima al booster; scopo della sosta a Massey's non confermato. 26 nov: in Mega Bay 1, si prepara al passo successivo (@RGVaerialphotos, non confermato). 9 dic: uscito dal Production Site verso il Pad 2, sollevato e montato sull'OLM, poi rilasciato dai chopstick; attende lo static fire (@VickiCocks15, @TrackingTheSB).",
-      "data": "9 dic",
+      "breve": "11 dic: static fire a 33 motori al Pad 2 (non confermato, fonte secondaria).",
+      "note": "Prova crio completata il 15-17 ott; rientro in Mega Bay 1 il 18 ott. Stime NSF: pronto per lo static fire a fine novembre, possibile static fire al 39A a metà dicembre. Il 28 ott è arrivato a Massey's per nuove prove criogeniche; @mcrs987 segnala diverse modifiche strutturali rispetto ai booster precedenti. Per NSF andrà al KSC con S43 per il primo volo dal 39A (non confermato). Nella notte tra 29 e 30 ott è tornato al sito di produzione via Highway 4; SpaceX non ha comunicato l'esito delle prove. Per NSF è rimasto oltre due giorni allo stand crio senza test visibili (forse una prova di pressione a temperatura ambiente, non confermato); rientrato in Mega Bay 1 la mattina presto del 30 ott. Video NSF del 31 ott: al rientro non passava dalla porta della Mega Bay 1 ed è stata abbassata un'antenna in cima al booster; scopo della sosta a Massey's non confermato. 26 nov: in Mega Bay 1, si prepara al passo successivo (@RGVaerialphotos, non confermato). 9 dic: uscito dal Production Site verso il Pad 2, sollevato e montato sull'OLM, poi rilasciato dai chopstick; attende lo static fire (@VickiCocks15, @TrackingTheSB). 11 dic: static fire a 33 motori al Pad 2 segnalato da fonti secondarie, in attesa di conferma SpaceX/NSF (nc).",
+      "data": "11 dic",
       "src": {
-        "label": "@TrackingTheSB, 9 dic",
-        "url": "https://x.com/TrackingTheSB/status/2130777430373830692"
+        "label": "@LaunchHeavenX, 11 dic (non confermato)",
+        "url": "https://x.com/LaunchHeavenX/status/2131519704510738847"
       },
       "prove": [
         {
@@ -2197,6 +2215,18 @@
           "src": {
             "label": "@VickiCocks15",
             "url": "https://x.com/VickiCocks15/status/2130652573166157877"
+          }
+        },
+        {
+          "data": "11 dic",
+          "tipo": "Static fire a 33 motori",
+          "luogo": "Pad 2 (Starbase)",
+          "esito": "Completato (non confermato)",
+          "nota": "Fonte secondaria; esito non dettagliato.",
+          "nc": true,
+          "src": {
+            "label": "@LaunchHeavenX, 11 dic (non confermato)",
+            "url": "https://x.com/LaunchHeavenX/status/2131519704510738847"
           }
         }
       ]
