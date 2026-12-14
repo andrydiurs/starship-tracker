@@ -23,6 +23,7 @@
   }
   function tLabel(t) { return (t < 0 ? "T−" : "T+") + hms(Math.abs(t)); }
   function day(d) { return fmtDay.format(d).replace(/\./g, ""); }
+  function shipNome() { return "Ship " + String(D.ship || "").replace(/^S/, ""); }
   function sameDay(a, b) { return fmtYMD.format(a) === fmtYMD.format(b); }
   function dur(sec) {
     sec = Math.max(0, Math.floor(sec));
@@ -93,12 +94,30 @@
       '<div class="vbody">' +
         '<div class="vtitle"><h2>' + (isB ? "Super Heavy" : "Starship") + ' <small>' + (isB ? esc(D.booster) + " · V3" : esc(D.ship) + " · V3") + '</small></h2>' +
         '<p class="vsub">' + (isB
-          ? (D.booster_esito === "ammaraggio" ? "Salita, separazione e boostback; la cattura prevista è stata annullata e il booster è stato deviato su un ammaraggio nel Golfo." : "Salita, separazione, boostback e ritorno alla torre per la cattura: il primo tentativo con un booster V3.")
-          : "Orbita a ~275 km, rilascio di 26 Starlink V3, circa 14 orbite e ritorno a Starbase per la cattura.") + '</p></div>' +
+          ? (D.booster_esito === "ammaraggio" ? "Salita, separazione e boostback; la cattura prevista è stata annullata e il booster è stato deviato su un ammaraggio nel Golfo." : (D.booster_desc || "Salita, separazione, boostback e ritorno alla torre per la cattura: il primo tentativo con un booster V3."))
+          : (D.ship_desc || "Orbita a ~275 km, rilascio di 26 Starlink V3, circa 14 orbite e ritorno a Starbase per la cattura.")) + '</p></div>' +
         '<div class="vprog"><div class="vbar"><i id="b-' + kind + '"></i>' + ticks(list, end) + '</div>' +
           '<div class="vprog-txt"><span id="p-' + kind + '">0%</span><span id="n-' + kind + '"></span></div></div>' +
         '<ol class="tl" id="tl-' + kind + '">' + list.map(function (e) { return evItem(e, kind); }).join("") + '</ol>' +
       '</div></article>';
+  }
+
+  function prepSection() {
+    var P = D.preparazione;
+    if (!P || !P.tappe || !P.tappe.length) return "";
+    var lab = { fatto: "Fatto", "in corso": "In corso", prossimo: "Da fare" };
+    var cls = { fatto: "done", "in corso": "cur", prossimo: "next" };
+    return '<section class="card pre-card acc-pv" id="preparazione"><div class="sec-head"><h3>' + esc(P.titolo || "Preparazione al volo") + '</h3>' +
+      (P.sub ? '<p class="sub">' + esc(P.sub) + '</p>' : '') + '</div>' +
+      '<ol class="pre-list prep-list">' + P.tappe.map(function (m) {
+        var st = m.stato || "prossimo";
+        return '<li class="ev ' + (cls[st] || "next") + '"><span class="ev-dot" aria-hidden="true"></span><div>' +
+          '<span class="ev-t">' + esc(m.veicolo || "") + '</span> <span class="ev-rome">' + esc(m.data || "") + '</span> ' +
+          '<span class="badge t-' + (st === "fatto" ? "success" : st === "in corso" ? "accent" : "neutral") + '">' + esc(lab[st] || st) + '</span>' +
+          (m.nc ? ' <span class="badge nc">non confermato</span>' : '') +
+          '<p class="ev-name">' + esc(m.nome) + '</p>' + (m.nota ? '<p class="ev-desc">' + esc(m.nota) + (m.src && m.src.url ? ' <a href="' + esc(m.src.url) + '" target="_blank" rel="noopener">' + esc(m.src.label || "fonte") + '</a>' : '') + '</p>' : '') +
+          '</div></li>';
+      }).join("") + '</ol></section>';
   }
 
   function cdPanel(id, label, cls) {
@@ -111,27 +130,30 @@
   function render() {
     var t0 = new Date(T0), tEnd = new Date(T0 + D.finestra_min * 60000), faa = D.faa_fine_utc ? new Date(D.faa_fine_utc) : null;
     var bk = D.riserva_utc ? new Date(D.riserva_utc) : null;
+    var riserve = (D.riserve || []).map(function (r) { return "<b>" + esc(r.testo || day(new Date(r.utc))) + "</b>"; });
     var sim = simActive ? '<p class="sim">Simulazione attiva: orologio spostato (' + esc(simSpec || "") + (speed !== 1 ? " · velocità ×" + speed : "") + '). <a href="./">Torna all\'ora reale</a></p>' : "";
     app.innerHTML =
       '<section class="pv-hero acc-pv">' + sim +
         '<p class="kicker"><span class="live-dot" aria-hidden="true"></span>Prossimo volo · Starbase</p>' +
         '<h1>' + esc(D.volo) + ' <span class="h1-veh">' + esc(D.booster) + ' + ' + esc(D.ship) + '</span></h1>' +
         '<p class="vp-lead">' + esc(D.obiettivo) + '</p>' +
-        '<p class="pv-status"><span class="badge t-accent">' + esc(D.stato) + ' ' + esc(day(t0)) + '</span><span>' + esc(D.stato_testo) + '</span></p>' +
+        '<p class="pv-status"><span class="badge t-accent">' + esc(D.stato) + (D.stato === "Concluso" ? ' ' + esc(day(t0)) : '') + '</span><span>' + esc(D.stato_testo) + '</span></p>' +
       '</section>' +
       '<section class="cd-grid" aria-label="Conti alla rovescia">' +
-        cdPanel("launch", "Decollo tra", "cd-launch") + cdPanel("catch", "Cattura di Ship 42 tra", "cd-catch") +
+        cdPanel("launch", "Decollo tra", "cd-launch") + cdPanel("catch", "Cattura di " + shipNome() + " tra", "cd-catch") +
       '</section>' +
       '<p class="pv-note"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg><span>' +
         'Gli orari presuppongono il decollo all\'apertura della finestra: <b>' + esc(day(t0)) + ', ' + fmtHM.format(t0) + '–' + fmtHM.format(tEnd) + '</b> (' + D.finestra_min + ' minuti, SpaceX)' +
         (faa ? '; l\'avviso FAA arriva fino alle ' + fmtHM.format(faa) : '') +
         (bk ? '. Data di riserva: <b>' + esc(day(bk)) + ', ' + fmtHM.format(bk) + '</b>' : '') +
+        (riserve.length ? '. Prossime opportunità: ' + riserve.join(', ') + ' (stesso orario, salvo modifiche)' : '') +
         '. Diretta su X di @SpaceX circa ' + D.diretta_min_prima + ' minuti prima (' + fmtHM.format(new Date(T0 - D.diretta_min_prima * 60000)) + ').</span></p>' +
       '<section class="veh-grid">' + vehicleCard("booster") + vehicleCard("ship") + '</section>' +
       '<section class="card pre-card acc-pv"><div class="sec-head"><h3>Conto alla rovescia a terra</h3><p class="sub">Le operazioni prima del decollo, dalla timeline ufficiale.</p></div>' +
         '<ol class="pre-list" id="tl-pre">' + PRE.map(function (e) {
           return '<li class="ev" data-t="' + e.t + '"><span class="ev-dot" aria-hidden="true"></span><div><span class="ev-t">' + tLabel(e.t) + '</span> <span class="ev-rome">' + when(e.t, false) + '</span><p class="ev-name">' + esc(e.nome) + '</p><p class="ev-desc">' + esc(e.desc) + '</p></div></li>';
         }).join("") + '</ol></section>' +
+      prepSection() +
       '<section class="pv-src"><span>Fonti:</span>' + (D.fonti || []).map(function (f) { return '<a href="' + esc(f.url) + '" target="_blank" rel="noopener">' + esc(f.nome) + '</a>'; }).join("") + '<span>Immagini: <a href="https://www.spacex.com/vehicles/starship" target="_blank" rel="noopener">SpaceX</a></span></section>';
 
     var mini = document.createElement("div");
@@ -139,7 +161,7 @@
     mini.id = "cd-mini";
     mini.innerHTML = '<div class="wrap cd-mini-in">' +
       '<div class="cdm cdm-launch"><span class="cdm-l" id="cdml-launch">Decollo tra</span><span class="cdm-d" id="cdmd-launch"></span><span class="cdm-w" id="cdmw-launch"></span></div>' +
-      '<div class="cdm cdm-catch"><span class="cdm-l" id="cdml-catch">Cattura di Ship 42 tra</span><span class="cdm-d" id="cdmd-catch"></span><span class="cdm-w" id="cdmw-catch"></span></div></div>';
+      '<div class="cdm cdm-catch"><span class="cdm-l" id="cdml-catch">Cattura di ' + esc(shipNome()) + ' tra</span><span class="cdm-d" id="cdmd-catch"></span><span class="cdm-w" id="cdmw-catch"></span></div></div>';
     document.body.appendChild(mini);
     els.mini = { box: mini, ll: document.getElementById("cdml-launch"), ld: document.getElementById("cdmd-launch"), lw: document.getElementById("cdmw-launch"),
       cl: document.getElementById("cdml-catch"), cd: document.getElementById("cdmd-catch"), cw: document.getElementById("cdmw-catch") };
@@ -299,10 +321,10 @@
     // Cattura della Ship
     var C = els.catch, ct = CATCH_T - t, cd = rome(CATCH_T);
     if (ct > 0) {
-      C.l.textContent = "Cattura di Ship 42 tra";
+      C.l.textContent = "Cattura di " + shipNome() + " tra";
       setOnce(C.d, "cd", digits(ct, "T−"));
     } else {
-      C.l.textContent = "Cattura di Ship 42";
+      C.l.textContent = "Cattura di " + shipNome();
       setOnce(C.d, "cd", '<span class="cd-done">Orario previsto raggiunto</span>');
     }
     C.w.textContent = day(cd) + " · " + fmtHMS.format(cd) + " ora di Roma (" + tLabel(CATCH_T) + ")";
@@ -311,8 +333,8 @@
     if (t < 0) { M.ll.textContent = "Decollo tra"; M.ld.textContent = compact(-t, "T−"); M.lw.textContent = day(new Date(T0)) + " · " + fmtHM.format(new Date(T0)); }
     else if (t < CATCH_T) { M.ll.textContent = "Tempo di volo"; M.ld.textContent = compact(t, "T+"); M.lw.textContent = "Decollo " + fmtHM.format(new Date(T0)); }
     else { M.ll.textContent = "Durata prevista"; M.ld.textContent = compact(CATCH_T, "T+"); M.lw.textContent = "Decollo → cattura"; }
-    if (ct > 0) { M.cl.textContent = "Cattura di Ship 42 tra"; M.cd.textContent = compact(ct, "T−"); }
-    else { M.cl.textContent = "Cattura di Ship 42"; M.cd.textContent = "Orario raggiunto"; }
+    if (ct > 0) { M.cl.textContent = "Cattura di " + shipNome() + " tra"; M.cd.textContent = compact(ct, "T−"); }
+    else { M.cl.textContent = "Cattura di " + shipNome(); M.cd.textContent = "Orario raggiunto"; }
     M.cw.textContent = day(cd) + " · " + fmtHM.format(cd);
     M.box.classList.toggle("is-live", t >= 0 && t < CATCH_T);
 
