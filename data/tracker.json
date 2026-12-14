@@ -1,5 +1,5 @@
 {
-  "ULTIMO_AGGIORNAMENTO": "13 dic 2026",
+  "ULTIMO_AGGIORNAMENTO": "14 dic 2026",
   "PROSSIMO_VOLO": {
     "volo": "Flight 16",
     "veicoli": "Super Heavy B23 + Ship 43 (probabili, non confermato)",
@@ -119,6 +119,24 @@
     }
   },
   "NEWS": [
+    {
+      "data": "13 dic",
+      "sez": "Prototipi",
+      "testo": "Booster 24, primo Super Heavy destinato a un lancio dalla Florida, è sbarcato dalla chiatta al Kennedy Space Center ed è in trasferimento al Gigabay, senza i 33 Raptor. La Ship per la Florida è attesa a gennaio.",
+      "src": {
+        "label": "Spaceflight Now, 13 dic",
+        "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/"
+      }
+    },
+    {
+      "data": "13 dic",
+      "sez": "Test",
+      "testo": "Ship 45: rollout a Massey's per la campagna di prove criogeniche, secondo il riepilogo settimanale di TrackingTheSB; esito non ancora disponibile. Non confermato",
+      "src": {
+        "label": "@TrackingTheSB, 13 dic (non confermato)",
+        "url": "https://x.com/TrackingTheSB/status/2132219263335166180"
+      }
+    },
     {
       "data": "12 dic",
       "sez": "Lanci",
@@ -2345,17 +2363,17 @@
       "tipo": "Booster",
       "versione": "V3",
       "stato": "In attesa",
-      "luogo": "Chiatta You'll Thank Me Later, verso Cape Canaveral",
-      "luogoNc": true,
+      "luogo": "Kennedy Space Center (sbarcato dalla chiatta), verso il Gigabay",
+      "luogoNc": false,
       "volo": "Flight 17",
       "voloNc": true,
       "volato": false,
-      "breve": "Partito da Brownsville nella notte dell'8 dic sulla chiatta You'll Thank Me Later, diretto al KSC (TrackingTheSB; SpaceX conferma il trasporto verso la Florida).",
-      "note": "In Mega Bay 1; il 24 ott è entrata la sezione F3:4 che completa il corpo del booster. NSF (6 nov): Booster 24 completamente impilato. 20 nov: lasciata Mega Bay 1 e portato a Massey's per i primi proof test, insieme a Ship 44 (NSF). 22 nov (sera, ora di Roma): primo cryo proof test a Massey's, riempito di LOX e LN2 con brina sui serbatoi LOX e CH4 (RGV, @TrackingTheSB); NSF: piena prova criogenica con frequenti sfiati. 23 nov: primo cryo proof completato (@VickiCocks15, LabPadre). 24 nov: rientrato da Massey's al Production Site insieme a Ship 44, primo doppio roll del programma (RGV, @VickiCocks15, @TrackingTheSB, non confermato). 26 nov: visto in Mega Bay 1 sul work stand centrale dopo i cryo proof (@RGVaerialphotos, non confermato). NSF (22-23 nov): con Ship 44 per il Flight 17, possibile debutto dal Pad 39A (non confermato). 4 dic: dal ring yard alla seconda navata della Gigabay, breakover in serata; trasporto via chiatta a Brownsville e poi KSC previsto nella notte 4-5 dic (NSF via Starshipdesk, nc). 6 dic (sera): uscito dalla Gigabay verso il Porto di Brownsville per il carico sulla chiatta per KSC; carico non ancora confermato (NSF, VickiCocks15, StarshipGazer). 7 dic: arrivato al Porto di Brownsville dopo il viaggio notturno dal Production Site (ENNEPS/NSF) e caricato dentro la chiatta «You'll Thank Me Later» (RGV). 7 dic: SpaceX conferma ufficialmente che il primo Super Heavy destinato al primo lancio Starship dalla Florida è in preparazione alla partenza verso il KSC; traversata prevista in meno di una settimana; il booster viaggia senza i 33 Raptor 3 e farà una prima serie di test in Florida prima dell'installazione dei motori. La Ship del primo volo dalla Florida completerà i test a Starbase e partirà a gennaio. 8 dic (notte): la chiatta è partita da Brownsville, diretta al turn basin di Cape Canaveral (TrackingTheSB, ripreso da NSF).",
-      "data": "8 dic",
+      "breve": "13 dic: sbarcato al KSC dalla chiatta You'll Thank Me Later (arrivata il 12 dic), trasferimento al Gigabay senza i 33 Raptor (Spaceflight Now).",
+      "note": "In Mega Bay 1; il 24 ott è entrata la sezione F3:4 che completa il corpo del booster. NSF (6 nov): Booster 24 completamente impilato. 20 nov: lasciata Mega Bay 1 e portato a Massey's per i primi proof test, insieme a Ship 44 (NSF). 22 nov (sera, ora di Roma): primo cryo proof test a Massey's, riempito di LOX e LN2 con brina sui serbatoi LOX e CH4 (RGV, @TrackingTheSB); NSF: piena prova criogenica con frequenti sfiati. 23 nov: primo cryo proof completato (@VickiCocks15, LabPadre). 24 nov: rientrato da Massey's al Production Site insieme a Ship 44, primo doppio roll del programma (RGV, @VickiCocks15, @TrackingTheSB, non confermato). 26 nov: visto in Mega Bay 1 sul work stand centrale dopo i cryo proof (@RGVaerialphotos, non confermato). NSF (22-23 nov): con Ship 44 per il Flight 17, possibile debutto dal Pad 39A (non confermato). 4 dic: dal ring yard alla seconda navata della Gigabay, breakover in serata; trasporto via chiatta a Brownsville e poi KSC previsto nella notte 4-5 dic (NSF via Starshipdesk, nc). 6 dic (sera): uscito dalla Gigabay verso il Porto di Brownsville per il carico sulla chiatta per KSC; carico non ancora confermato (NSF, VickiCocks15, StarshipGazer). 7 dic: arrivato al Porto di Brownsville dopo il viaggio notturno dal Production Site (ENNEPS/NSF) e caricato dentro la chiatta «You'll Thank Me Later» (RGV). 7 dic: SpaceX conferma ufficialmente che il primo Super Heavy destinato al primo lancio Starship dalla Florida è in preparazione alla partenza verso il KSC; traversata prevista in meno di una settimana; il booster viaggia senza i 33 Raptor 3 e farà una prima serie di test in Florida prima dell'installazione dei motori. La Ship del primo volo dalla Florida completerà i test a Starbase e partirà a gennaio. 8 dic (notte): la chiatta è partita da Brownsville, diretta al turn basin di Cape Canaveral (TrackingTheSB, ripreso da NSF). 13 dic: primo Super Heavy destinato a un lancio dalla Florida, sbarcato al Kennedy Space Center e avviato al Gigabay senza Raptor; la Ship per la Florida è attesa a gennaio (Spaceflight Now).",
+      "data": "13 dic",
       "src": {
-        "label": "@TrackingTheSB, 8 dic",
-        "url": "https://x.com/TrackingTheSB/status/2130129548343656536"
+        "label": "Spaceflight Now, 13 dic",
+        "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/"
       },
       "prove": [
         {
