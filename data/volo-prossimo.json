@@ -1,11 +1,11 @@
 {
   "_nota": "Per uno slittamento basta cambiare decollo_utc (ora UTC, apertura finestra). Tutti gli eventi sono secondi rispetto al decollo (T-0), dalla timeline ufficiale SpaceX del Flight 16. La versione Flight 15 (conclusa) resta nella cronologia git.",
-  "aggiornato": "14 dic 2026, 20:32",
+  "aggiornato": "16 dic 2026, 08:35",
   "volo": "Flight 16",
   "booster": "B23",
   "ship": "S43",
   "stato": "Programmato",
-  "stato_testo": "SpaceX punta al lancio già domenica 20 dicembre, in attesa dell'approvazione degli enti regolatori: finestra di 75 minuti dalle 22:00 alle 23:15 ora di Roma. Tentativi previsti il 20, 21 e 22 dicembre; in caso di rinvio oltre, si riprenderebbe dal 4 gennaio. Booster 23 ha completato lo static fire a piena durata l'11 dicembre al Pad 2 (confermato da SpaceX il 12 dicembre) ed è rientrato in Mega Bay 1 il 12 dicembre; Ship 43 è in Mega Bay 2 per i controlli finali (NSF, non confermato).",
+  "stato_testo": "SpaceX punta al lancio già domenica 20 dicembre: finestra di 75 minuti dalle 22:00 alle 23:15 ora di Roma. Tentativi previsti il 20, 21 e 22 dicembre; in caso di rinvio oltre, si riprenderebbe dal 4 gennaio. Il 15 dicembre (verso le 19:35 ora di Roma) è stata segnalata la modifica della licenza FAA di lancio e rientro Starship-Super Heavy (VOL 23-129 Rev. 11.0), emessa e in vigore dal 14 dicembre e indicata come approvazione regolatoria per il Flight 16; la pagina SpaceX, riletta il 16 dicembre, riporta ancora «pending regulatory approval». Booster 23 ha completato lo static fire a piena durata l'11 dicembre al Pad 2 (confermato da SpaceX il 12 dicembre) ed è rientrato in Mega Bay 1 il 12 dicembre; il 15 dicembre un transport stand per booster è stato spostato nel ring yard, possibile nuovo rollout (non confermato). Ship 43 è in Mega Bay 2 per i controlli finali (NSF, non confermato).",
   "decollo_utc": "2026-12-20T21:00:00Z",
   "finestra_min": 75,
   "riserve": [
@@ -130,16 +130,20 @@
       {
         "veicolo": "Entrambi",
         "nome": "Licenza FAA",
-        "stato": "in corso",
-        "data": "in attesa",
-        "nota": "SpaceX: lancio «in attesa dell'approvazione degli enti regolatori». Nessuna licenza per il Flight 16 risulta pubblicata."
+        "stato": "fatto",
+        "data": "14 dic",
+        "nota": "Modifica della licenza FAA VOL 23-129 Rev. 11.0 emessa e in vigore dal 14 dic, segnalata il 15 dic (NSF, Spaceflight Now, SpaceNotices). La pagina SpaceX, riletta il 16 dic, dice ancora «pending regulatory approval».",
+        "src": {
+          "label": "@NASASpaceflight, 15 dic",
+          "url": "https://x.com/NASASpaceflight/status/2132907746559164575"
+        }
       },
       {
         "veicolo": "Entrambi",
         "nome": "Lancio",
         "stato": "prossimo",
         "data": "20 dic, 22:00",
-        "nota": "Finestra di 75 minuti, in attesa dell'approvazione; tentativi anche il 21 e 22 dic.",
+        "nota": "Finestra di 75 minuti; tentativi anche il 21 e 22 dic. Licenza FAA modificata (in vigore dal 14 dic).",
         "src": {
           "label": "SpaceX, Flight 16",
           "url": "https://www.spacex.com/launches/starship-flight-16"
@@ -151,6 +155,14 @@
     {
       "nome": "SpaceX · Starship Flight 16",
       "url": "https://www.spacex.com/launches/starship-flight-16"
+    },
+    {
+      "nome": "NSF su X · Flight 16, approvazione regolatoria FAA",
+      "url": "https://x.com/NASASpaceflight/status/2132907746559164575"
+    },
+    {
+      "nome": "SpaceNotices su X · avvisi ai naviganti e NOTAM Trinidad e Tobago",
+      "url": "https://x.com/SpaceNotices/status/2132828705122566159"
     },
     {
       "nome": "SpaceX su X · Flight 16 già domenica 20 dicembre",
