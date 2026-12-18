@@ -18,6 +18,7 @@
     calendar: '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/>',
     target: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
     info: '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',
+    timer: '<line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/>',
     table: '<path d="M12 3v18"/><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/>'
   };
   function svg(name, size) {
@@ -354,6 +355,51 @@
   ];
   function D_ANNI_SAT() { return [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019].map(function (y) { return { key: String(y), label: String(y), type: "num" }; }); }
 
+  // ---------- Record intervallo Starship (da ../data/voli.json) ----------
+  // Orari di voli.json in ora di Roma: convertiti in UTC con il fuso Europe/Rome
+  // (cambio ora legale) prima di calcolare gli intervalli.
+  var VOLI = null;
+  function romaOffsetMs(ms) {
+    var p = {}, f = new Intl.DateTimeFormat("en-US", { timeZone: "Europe/Rome", hourCycle: "h23", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit" });
+    f.formatToParts(new Date(ms)).forEach(function (x) { p[x.type] = x.value; });
+    return Date.UTC(+p.year, +p.month - 1, +p.day, +p.hour % 24, +p.minute, +p.second) - Math.floor(ms / 1000) * 1000;
+  }
+  function romaToUtc(y, mo, d, h, mi) {
+    var guess = Date.UTC(y, mo - 1, d, h, mi);
+    var t = guess - romaOffsetMs(guess);
+    return guess - romaOffsetMs(t);
+  }
+  function voloIstante(v) {
+    var moI = 0;
+    var dm = /^(\d{1,2})\s+([a-zà]{3})\w*\.?\s+(\d{4})$/i.exec(String(v.data || "").trim());
+    if (!dm) {
+      var iso = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(v.data || ""));
+      if (!iso) return null;
+      dm = [null, iso[3], null, iso[1]];
+      moI = +iso[2];
+    }
+    var mo = moI || (MESI_B.indexOf(dm[2].toLowerCase()) + 1);
+    if (!mo) return null;
+    var om = /(\d{1,2})[:.](\d{2})/.exec(String(v.ora || ""));
+    if (!om) om = /T(\d{2}):(\d{2})/.exec(String(v.data || ""));
+    if (!om) return null; // senza orario l'intervallo non è calcolabile al minuto
+    return { utc: romaToUtc(+dm[3], mo, +dm[1], +om[1], +om[2]), nome: v.nome || ("Flight " + v.n), n: v.n,
+      quando: (+dm[1]) + " " + MESI_B[mo - 1] + " " + dm[3] };
+  }
+  function recordIntervalloStarship() {
+    var list = VOLI && (VOLI.voli || VOLI);
+    if (!Array.isArray(list)) return null;
+    var xs = list.map(voloIstante).filter(function (x) { return x && isFinite(x.utc); });
+    xs.sort(function (a, b) { return a.utc - b.utc; });
+    var best = null;
+    for (var i = 1; i < xs.length; i++) {
+      var sec = (xs[i].utc - xs[i - 1].utc) / 1000;
+      if (sec > 0 && (!best || sec < best.sec)) best = { sec: sec, a: xs[i - 1], b: xs[i] };
+    }
+    if (best) best.n = xs.length;
+    return best;
+  }
+
   // ---------- Numeri chiave ----------
   function kpis() {
     var y = "2026", r = riep(y), L = D.lanci[y] || [];
@@ -373,7 +419,11 @@
       { acc: "test", icon: "target", l: "Recuperi booster 2026", v: nf(at["Tot recuperi"] != null ? at["Tot recuperi"] : at["Tot recuperi F9"]) + "<small> / " + nf(at["Tot tentativi"]) + "</small>", d: "tentativi di recupero riusciti" },
       { acc: "test", icon: "booster", l: "Booster più usato", v: esc(b.booster || "—") + "<small> · " + nf(b.voli) + " voli</small>", d: b.ultimoM ? "ultimo: " + esc(b.ultimoM) + " (" + fData(b.ultimo) + ")" : "" },
       { acc: "test", icon: "recycle", l: "Riutilizzo più rapido", v: esc(rec ? rec.valore : "—"), d: rec ? "record assoluto · " + esc(rec.booster) + " (" + esc(rec.a.missione) + ", " + fData((rec.a.partenza || "").slice(0, 10)) + ")" : "" },
-      { acc: "prototipi", icon: "dragon", l: "Missioni Dragon 2026", v: nf(tip.Dragon), d: nf(dm.length) + " voli Dragon in archivio, " + D.dragon.capsule.length + " capsule" }
+      (function () {
+      var rs = recordIntervalloStarship();
+      return { acc: "prototipi", icon: "timer", l: "Record intervallo Starship", v: rs ? fmtGiorno(rs.sec) : "—",
+        d: rs ? "Tra " + esc(rs.a.nome) + " e " + esc(rs.b.nome) + " · " + rs.a.quando + " – " + rs.b.quando : "minor tempo tra due lanci consecutivi" };
+    })()
     ];
     return '<div class="kpis">' + K.map(function (k) {
       return '<div class="kpi acc-' + k.acc + '"><div class="l">' + svg(k.icon, 15) + esc(k.l) + '</div><div class="v">' + k.v + '</div><div class="d">' + k.d + "</div></div>";
@@ -695,9 +745,17 @@
   }
 
   function init() {
-    fetch("../data/spacex.json", { cache: "no-cache" })
-      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
-      .then(function (data) {
+    var cb = "?v=" + Date.now();
+    Promise.all([
+      fetch("../data/spacex.json" + cb, { cache: "no-cache" })
+        .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); }),
+      fetch("../data/voli.json" + cb, { cache: "no-cache" })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; })
+    ])
+      .then(function (res) {
+        var data = res[0];
+        VOLI = res[1];
         D = data;
         // le colonne dei satelliti per mese seguono gli anni presenti nel file
         var tsm = tableById("t-satmese");
