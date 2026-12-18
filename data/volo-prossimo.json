@@ -1,11 +1,11 @@
 {
   "_nota": "Per uno slittamento basta cambiare decollo_utc (ora UTC, apertura finestra). Tutti gli eventi sono secondi rispetto al decollo (T-0), dalla timeline ufficiale SpaceX del Flight 16. La versione Flight 15 (conclusa) resta nella cronologia git.",
-  "aggiornato": "17 dic 2026, 08:32",
+  "aggiornato": "18 dic 2026, 08:27",
   "volo": "Flight 16",
   "booster": "B23",
   "ship": "S43",
   "stato": "Programmato",
-  "stato_testo": "SpaceX punta al lancio già domenica 20 dicembre: finestra di 75 minuti dalle 22:00 alle 23:15 ora di Roma. Tentativi previsti il 20, 21 e 22 dicembre; in caso di rinvio oltre, si riprenderebbe dal 4 gennaio. Il 15 dicembre (verso le 19:35 ora di Roma) è stata segnalata la modifica della licenza FAA di lancio e rientro Starship-Super Heavy (VOL 23-129 Rev. 11.0), emessa e in vigore dal 14 dicembre e indicata come approvazione regolatoria per il Flight 16; la pagina SpaceX, riletta il 17 dicembre, riporta ancora «pending regulatory approval». Il 16 dicembre (22:05 ora di Roma) il Flight 16 è comparso nel piano operativo FAA: primario 20 dicembre 22:00–23:55 ora di Roma, backup 21 dicembre nella stessa finestra (finestra operativa, non orario di lancio). Booster 23 ha completato lo static fire a piena durata l'11 dicembre al Pad 2 (confermato da SpaceX il 12 dicembre) ed è rientrato in Mega Bay 1 il 12 dicembre. Il 16 dicembre è uscito nel ring yard, primo Super Heavy con decal, ma il 17 dicembre alle 00:44 ora di Roma è rientrato in Mega Bay 1 e la chiusura stradale produzione-pad del 17 dicembre è stata tolta: rollout al pad rinviato, motivo non comunicato. Ship 43 è in Mega Bay 2 per i controlli finali (NSF, non confermato).",
+  "stato_testo": "SpaceX punta al lancio già domenica 20 dicembre: finestra di 75 minuti dalle 22:00 alle 23:15 ora di Roma. Tentativi previsti il 20, 21 e 22 dicembre; in caso di rinvio oltre, si riprenderebbe dal 4 gennaio. Il 15 dicembre (verso le 19:35 ora di Roma) è stata segnalata la modifica della licenza FAA di lancio e rientro Starship-Super Heavy (VOL 23-129 Rev. 11.0), emessa e in vigore dal 14 dicembre e indicata come approvazione regolatoria per il Flight 16; la pagina SpaceX, riletta il 17 dicembre, riporta ancora «pending regulatory approval». Il 16 dicembre (22:05 ora di Roma) il Flight 16 è comparso nel piano operativo FAA: primario 20 dicembre 22:00–23:55 ora di Roma, backup 21 dicembre nella stessa finestra (finestra operativa, non orario di lancio). Booster 23 ha completato lo static fire a piena durata l'11 dicembre al Pad 2 (confermato da SpaceX il 12 dicembre) ed è rientrato in Mega Bay 1 il 12 dicembre. Il 16 dicembre è uscito nel ring yard, primo Super Heavy con decal, ma il 17 dicembre alle 00:44 ora di Roma è rientrato in Mega Bay 1 e la chiusura stradale produzione-pad del 17 dicembre è stata tolta: rollout al pad rinviato, motivo non comunicato. Ship 43 è in Mega Bay 2 per i controlli finali (NSF, non confermato). 18 dicembre (verso le 08:15 ora di Roma): Booster 23 ha iniziato il rollout verso il sito di lancio (LabPadre). Il piano operativo FAA del 18 dicembre aggiunge il rientro di Ship 43: primario 21 dicembre 20:11–23:29 ora di Roma, backup 22 dicembre.",
   "decollo_utc": "2026-12-20T21:00:00Z",
   "finestra_min": 75,
   "riserve": [
@@ -122,17 +122,17 @@
         "nome": "Carico degli Starlink V3",
         "stato": "prossimo",
         "data": "da fare",
-        "nota": "Dopo lo spostamento nel ring yard per far entrare lo Starlink Speed Loader (NSF). SpaceX indica 24 satelliti per questo volo."
+        "nota": "Dopo lo spostamento nel ring yard per far entrare lo Starlink Speed Loader (NSF). SpaceX indica 24 satelliti per questo volo. 17 dic (sera): il PEZ loader, carico di satelliti Starlink, verso Mega Bay 2 e Ship 43 (VickiCocks15, non confermato)."
       },
       {
         "veicolo": "Booster 23",
         "nome": "Nuovo rollout di B23 al Pad 2",
-        "stato": "prossimo",
-        "data": "rinviato",
-        "nota": "Diverso dal previsto: previsto per il 17 dic (chiusura produzione-pad 17:00–21:00 ora di Roma), poi rinviato dopo il rientro di B23 in Mega Bay 1. Nuova data non comunicata.",
+        "stato": "in corso",
+        "data": "18 dic",
+        "nota": "Diverso dal previsto: previsto per il 17 dic, poi rinviato dopo il rientro di B23 in Mega Bay 1. 18 dic (verso le 08:15 ora di Roma): rollout verso il sito di lancio iniziato (LabPadre); arrivo al pad non ancora segnalato.",
         "src": {
-          "label": "@StarbaseInfos, 17 dic",
-          "url": "https://x.com/StarbaseInfos/status/2133337399673364532"
+          "label": "@LabPadre, 18 dic",
+          "url": "https://x.com/LabPadre/status/2133824464697618463"
         }
       },
       {
@@ -177,6 +177,10 @@
     {
       "nome": "SpaceX · Starship Flight 16",
       "url": "https://www.spacex.com/launches/starship-flight-16"
+    },
+    {
+      "nome": "LabPadre su X · rollout di Booster 23 verso il sito di lancio",
+      "url": "https://x.com/LabPadre/status/2133824464697618463"
     },
     {
       "nome": "SpaceNotices su X · Flight 16 nel piano operativo FAA",
