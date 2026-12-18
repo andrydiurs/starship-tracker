@@ -113,10 +113,10 @@ main.wrap { padding-top: 28px; padding-bottom: 24px; display: flex; flex-directi
 .card.accented { border-top: 3px solid var(--accent); }
 
 /* Prossimo volo */
-.pv-lead { color: var(--text2); margin: 0 0 16px; }
-.metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; }
-.metric { background: rgba(255,255,255,0.03); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 14px 16px; min-width: 0; }
-.metric .v { font: 700 26px/1.15 var(--font-head); }
+.pv-lead { color: var(--text2); margin: 0 0 12px; }
+.metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
+.metric { background: rgba(255,255,255,0.03); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 10px 14px 12px; min-width: 0; }
+.metric .v { font: 700 22px/1.2 var(--font-head); }
 .metric .l { color: var(--text2); font-size: 13px; text-transform: uppercase; letter-spacing: .6px; margin-top: 2px; }
 .metric .d { color: var(--text3); font-size: 13px; margin-top: 6px; }
 .metric.warn .v { color: var(--warn); }
@@ -139,6 +139,9 @@ main.wrap { padding-top: 28px; padding-bottom: 24px; display: flex; flex-directi
 .checklist .m { display: block; color: var(--text3); font-size: 13px; }
 .checklist .m a { font-size: 12px; }
 .pv-fonti { display: flex; gap: 4px 16px; flex-wrap: wrap; margin-top: 14px; }
+.pv-storico { color: var(--text3); font-size: 13px; line-height: 1.5; margin: 6px 0 4px; }
+.pv-storico b { color: var(--text2); }
+.acc-prossimo details.more { margin-top: 6px; }
 
 /* Badges */
 .badge { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border-radius: 99px; font-size: 12px; font-weight: 600; line-height: 1.6; white-space: nowrap;

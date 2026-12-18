@@ -107,7 +107,12 @@
           return '<li class="' + (m.fatto ? "done" : "todo") + '"><span class="box">' + (m.fatto ? svg("check") : "") + '</span><span><span class="t">' + esc(m.nome) + ": " + (m.fatto ? "fatto" : "da fare") + '</span><span class="m">' + esc(m.data) + (m.nota ? " · " + esc(m.nota) : "") + " " + fonte(m.src) + "</span></span></li>";
         }).join("") + "</ul></div>";
     }).join("") + "</div>";
-    h += '<div class="pv-fonti">' + fonte(pv.netSrc) + fonte(pv.licenzaSrc) + "</div></div>";
+    h += '<div class="pv-fonti">' + fonte(pv.netSrc) + fonte(pv.licenzaSrc) + "</div>";
+    var storico = "";
+    if (pv.netStorico) storico += '<p class="pv-storico"><b>Data NET</b> · ' + esc(pv.netStorico) + "</p>";
+    if (pv.licenzaStorico) storico += '<p class="pv-storico"><b>Licenza FAA</b> · ' + esc(pv.licenzaStorico) + "</p>";
+    if (storico) h += more("Storico data e licenza", storico);
+    h += "</div>";
     $("prossimo").innerHTML = h;
   }
 
@@ -357,7 +362,7 @@
 
   // ---------- Avvio ----------
   var DATA = null;
-  fetch("data/tracker.json", { cache: "no-cache" })
+  fetch("data/tracker.json?v=" + Date.now(), { cache: "no-store" })
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (D) {
       DATA = D;

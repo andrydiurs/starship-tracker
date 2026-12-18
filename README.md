@@ -14,7 +14,7 @@ It works on any static host as is (GitHub Pages, Netlify, …). The only externa
 | Key | Contents |
 |---|---|
 | `ULTIMO_AGGIORNAMENTO` | Text shown in the header, e.g. `"23 ott 2026, 09:10"` (Rome time) |
-| `PROSSIMO_VOLO` | Top panel: `volo`, `net`/`netBreve`, `licenzaFaa`/`licenzaBreve`, `sito`, `obiettivo`, plus `ship` and `booster` = `{titolo, versione, stato{label,tone}, milestones[{nome, fatto, data, nota, src}]}` (progress bar = completed milestones) |
+| `PROSSIMO_VOLO` | Top panel: `volo`, `net`/`netBreve`, `licenzaFaa`/`licenzaBreve`, `netStorico`/`licenzaStorico` (facoltativi), `sito`, `obiettivo`, plus `ship` and `booster` = `{titolo, versione, stato{label,tone}, milestones[{nome, fatto, data, nota, src}]}` (progress bar = completed milestones) |
 | `NEWS` | `{data, sez, testo, src, nc?}`, newest first. The first 6 are visible and the rest go under "Notizie precedenti". `sez` = section tag (siti/prototipi/test/lanci) |
 | `IN_BREVE` | One summary sentence per section `{siti, prototipi, test, lanci}` |
 | `SITI`, `TEST`, `LANCI` | Rows for each tab: a short title and summary (`breve`), longer text for the "dettagli" expander (`note`/`ultimo`), `data`, `src` = source link |
@@ -30,6 +30,14 @@ It works on any static host as is (GitHub Pages, Netlify, …). The only externa
 - **Unconfirmed:** `"nc": true` on an item shows it greyed out with a "non confermato" badge.
 - **Sources (`src`):** `{ "label": "NSF, 18 ott", "url": "https://..." }`.
 - Status colours (`stato`, `esito`) are mapped in `app.js`: Pronto/Completato = green, In test/In attesa/In corso = blue, Anomalia = amber, In costruzione/Ritirato = grey.
+
+### `PROSSIMO_VOLO`: riquadri compatti (dal 18 dic 2026)
+
+I tre riquadri in cima alla home (Data NET, Licenza FAA, Tappe pre-volo) devono mostrare solo lo stato attuale, leggibile a colpo d'occhio:
+
+- `netBreve` e `licenzaBreve`: valore breve (es. `"20 dic, 22:00–23:15"`, `"Modifica Rev. 11.0"`), senza parentesi lunghe.
+- `net` e `licenzaFaa`: al massimo 1-2 righe brevi con lo stato di oggi. **Non aggiungere mai** «Aggiornamento GG mmm: …» in coda al testo esistente: sostituire il testo con lo stato aggiornato. La cronologia dei giorni precedenti va, se utile, in `netStorico` / `licenzaStorico`, che `app.js` mostra in un `<details>` «Storico data e licenza» chiuso di default sotto le tappe. Evitare anche nelle note delle `milestones` di accodare aggiornamenti giorno per giorno.
+- `data/tracker.json` viene caricato con `?v=<timestamp>` e `cache: "no-store"`, quindi il browser prende sempre i dati nuovi.
 
 ### `VEICOLI` (sezione Prototipi)
 
