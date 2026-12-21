@@ -1,11 +1,11 @@
 {
   "_nota": "Per uno slittamento basta cambiare decollo_utc (ora UTC, apertura finestra). Tutti gli eventi sono secondi rispetto al decollo (T-0), dalla timeline ufficiale SpaceX del Flight 16. La versione Flight 15 (conclusa) resta nella cronologia git.",
-  "aggiornato": "21 dic 2026, 22:24",
+  "aggiornato": "21 dic 2026, 22:45",
   "volo": "Flight 16",
   "booster": "B23",
   "ship": "S43",
   "stato": "Decollato",
-  "stato_testo": "Decollo il 21 dicembre alle 22:14 circa ora di Roma (15:14 in Texas), dal Pad 2 di Starbase; il secondo al secondo non è ancora confermato (planet4589: circa 21:14 UTC). Hot-staging confermato da SpaceX. Super Heavy B23 catturato dalle chopsticks della torre alle 22:21 circa: per NSF è la prima cattura di un booster V3 e la prima al Pad 2, con un motore fuori uso (non confermato da SpaceX). Ship 43 ha completato l'accensione di salita (SECO) ed è in volo verso l'orbita: rilascio di 24 Starlink V3 e ritorno a Starbase previsti nelle prossime ore. Gli orari delle tappe di Ship 43 non ancora raggiunte sono previsti, calcolati dal decollo sulla timeline SpaceX. Cattura della Ship prevista il 22 dicembre verso le 20:46 ora di Roma.",
+  "stato_testo": "Decollo il 21 dicembre alle 22:14 circa ora di Roma (15:14 in Texas), dal Pad 2 di Starbase; il secondo al secondo non è ancora confermato (planet4589: circa 21:14 UTC). Hot-staging confermato da SpaceX. Super Heavy B23 catturato dalle chopsticks della torre alle 22:21 circa: per NSF è la prima cattura di un booster V3 e la prima al Pad 2, con un motore fuori uso (non confermato da SpaceX). Ship 43 ha completato l'accensione di salita (SECO) ha completato l'accensione di inserimento ed è in orbita (SpaceX, 22:41 ora di Roma): rilascio di 24 Starlink V3 e ritorno a Starbase previsti nelle prossime ore. Gli orari delle tappe di Ship 43 non ancora raggiunte sono previsti, calcolati dal decollo sulla timeline SpaceX. Cattura della Ship prevista il 22 dicembre verso le 20:46 ora di Roma.",
   "decollo_utc": "2026-12-21T21:14:25Z",
   "finestra_min": 75,
   "riserve": [
@@ -433,14 +433,14 @@
       "t": 1556,
       "v": "ship",
       "nome": "Inizio accensione di inserimento in orbita",
-      "desc": "La Ship accende un Raptor per entrare in orbita."
+      "desc": "La Ship accende un Raptor per entrare in orbita. Avvenuta: SpaceX ha comunicato alle 22:41 ora di Roma che la Ship ha completato l'accensione ed è in orbita. Orario al secondo indicativo."
     },
     {
       "id": "oib_end",
       "t": 1576,
       "v": "ship",
       "nome": "Fine accensione di inserimento in orbita",
-      "desc": "La Ship è in orbita e inizia la fase di volo orbitale."
+      "desc": "Avvenuta: la Ship è in orbita attorno alla Terra (SpaceX, 21 dic 22:41 ora di Roma). Inizia la fase di volo orbitale. Orario al secondo indicativo."
     },
     {
       "id": "pl_start",

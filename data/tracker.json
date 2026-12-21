@@ -238,7 +238,7 @@
     {
       "data": "21 dic",
       "sez": "Lanci",
-      "testo": "Flight 16 decollato dal Pad 2 di Starbase il 21 dic alle 22:14 circa ora di Roma (planet4589: circa 21:14 UTC; T-0 al secondo non confermato). Hot-staging confermato da SpaceX. Super Heavy B23 catturato dalla torre: primo booster V3 catturato, per NSF con un motore fuori uso (non confermato da SpaceX). Ship 43 ha completato il SECO e prosegue verso l'orbita; a bordo 24 Starlink V3. Orari previsti dalla timeline SpaceX, calcolati dal decollo: inserimento in orbita 22:40, rilascio Starlink 22:49–23:30, rientro e cattura della Ship il 22 dic verso le 20:46 (ora di Roma).",
+      "testo": "Flight 16 decollato dal Pad 2 di Starbase il 21 dic alle 22:14 circa ora di Roma (planet4589: circa 21:14 UTC; T-0 al secondo non confermato). Hot-staging confermato da SpaceX. Super Heavy B23 catturato dalla torre: primo booster V3 catturato, per NSF con un motore fuori uso (non confermato da SpaceX). Ship 43 ha completato il SECO e l'accensione di inserimento: è in orbita (SpaceX, 22:41 ora di Roma); a bordo 24 Starlink V3. Orari previsti dalla timeline SpaceX, calcolati dal decollo: rilascio Starlink 22:49–23:30, rientro e cattura della Ship il 22 dic verso le 20:46 (ora di Roma).",
       "breve": "Flight 16 decollato alle 22:14; B23 catturato, S43 in volo",
       "src": {
         "label": "@SpaceX, cattura del Super Heavy",
