@@ -1,29 +1,29 @@
 {
-  "ULTIMO_AGGIORNAMENTO": "21 dic 2026, 08:40",
+  "ULTIMO_AGGIORNAMENTO": "21 dic 2026, 22:24",
   "PROSSIMO_VOLO": {
     "volo": "Flight 16",
     "veicoli": "Super Heavy B23 + Ship 43",
-    "netBreve": "21 dic, 22:00–23:15",
-    "netStorico": "20 dic: il lancio non è partito; SpaceX conferma il nuovo tentativo per il 21 dic (22:00–23:15 ora di Roma). Piano FAA ADVZY 005 del 21 dic: opportunità di lancio nel pomeriggio (ora USA). NOTAM A4637/26: area di pericolo 20–22 dic e 4–7 gen, 22:00–23:55 ora di Roma. | 19 dic: SpaceX conferma il Flight 16 per il 20 dic; la dicitura «pending regulatory approval» non è più sulla pagina. Piano FAA ADVZY 033 invariato (primario 20/12 22:00–23:55 ora di Roma, backup 21/12; rientro primario 21/12 20:11–23:29, backup 22/12). 18 dic: il piano operativo FAA del 18 dic (ATCSCC ADVZY 031) conferma la voce di lancio «SPACEX STARSHIP FLIGHT-16, STARBASE, TX» (primario 20/12 21:00–22:55 UTC = 22:00–23:55 ora di Roma; backup 21/12, stesso orario) e aggiunge il rientro di Ship 43: primario 21/12 19:11–22:29 UTC (20:11–23:29 ora di Roma), backup 22/12. Una nuova presentazione CADENA del 17 dic conferma il Flight 16 puntato al 20 dic. Chiusure ufficiali di spiaggia e strade a Starbase il 20 e 21 dic (ordinanza n. 2026-29). 16 dic (22:05 ora di Roma): il Flight 16 compare nel piano operativo FAA (ATCSCC ADVZY 115, SpaceNotices); il piano del 17 dic (ADVZY 020) indica come primario il 20/12 21:00–22:55 UTC (22:00–23:55 ora di Roma) e come backup il 21/12 nella stessa finestra. È una finestra operativa, non l'orario di lancio. 14 dic (19:59 ora di Roma): SpaceX annuncia che il Flight 16 punta al lancio già domenica 20 dicembre; finestra di 75 minuti dalle 15:00 ora del Texas (22:00–23:15 ora di Roma); tentativi previsti il 20, 21 e 22 dicembre, poi dal 4 gennaio se necessario. 15 dic (verso le 19:35 ora di Roma): segnalata la modifica della licenza FAA VOL 23-129 Rev. 11.0, emessa e in vigore dal 14 dic; la pagina SpaceX, riletta il 17 dic, dice ancora «pending regulatory approval». Storico: 3 dic NET 16 dic nella slide CADENA (data di pianificazione); 11 dic i NOTAM di contingenza vengono spostati e indicano NET 20 dic.",
-    "net": "Lunedì 21 dic, finestra SpaceX di 75 min (ora di Roma). Riserva 22 dic, poi dal 4 gen. Piano FAA ADVZY 005 del 21 dic.",
+    "netBreve": "Decollato 21 dic, 22:14 circa",
+    "netStorico": "21 dic: decollo alle 22:14 circa ora di Roma dopo lo stop del 20 dic per una perdita nel sistema propellenti di terra; B23 catturato, S43 in volo. | 20 dic: il lancio non è partito; SpaceX conferma il nuovo tentativo per il 21 dic (22:00–23:15 ora di Roma). Piano FAA ADVZY 005 del 21 dic: opportunità di lancio nel pomeriggio (ora USA). NOTAM A4637/26: area di pericolo 20–22 dic e 4–7 gen, 22:00–23:55 ora di Roma. | 19 dic: SpaceX conferma il Flight 16 per il 20 dic; la dicitura «pending regulatory approval» non è più sulla pagina. Piano FAA ADVZY 033 invariato (primario 20/12 22:00–23:55 ora di Roma, backup 21/12; rientro primario 21/12 20:11–23:29, backup 22/12). 18 dic: il piano operativo FAA del 18 dic (ATCSCC ADVZY 031) conferma la voce di lancio «SPACEX STARSHIP FLIGHT-16, STARBASE, TX» (primario 20/12 21:00–22:55 UTC = 22:00–23:55 ora di Roma; backup 21/12, stesso orario) e aggiunge il rientro di Ship 43: primario 21/12 19:11–22:29 UTC (20:11–23:29 ora di Roma), backup 22/12. Una nuova presentazione CADENA del 17 dic conferma il Flight 16 puntato al 20 dic. Chiusure ufficiali di spiaggia e strade a Starbase il 20 e 21 dic (ordinanza n. 2026-29). 16 dic (22:05 ora di Roma): il Flight 16 compare nel piano operativo FAA (ATCSCC ADVZY 115, SpaceNotices); il piano del 17 dic (ADVZY 020) indica come primario il 20/12 21:00–22:55 UTC (22:00–23:55 ora di Roma) e come backup il 21/12 nella stessa finestra. È una finestra operativa, non l'orario di lancio. 14 dic (19:59 ora di Roma): SpaceX annuncia che il Flight 16 punta al lancio già domenica 20 dicembre; finestra di 75 minuti dalle 15:00 ora del Texas (22:00–23:15 ora di Roma); tentativi previsti il 20, 21 e 22 dicembre, poi dal 4 gennaio se necessario. 15 dic (verso le 19:35 ora di Roma): segnalata la modifica della licenza FAA VOL 23-129 Rev. 11.0, emessa e in vigore dal 14 dic; la pagina SpaceX, riletta il 17 dic, dice ancora «pending regulatory approval». Storico: 3 dic NET 16 dic nella slide CADENA (data di pianificazione); 11 dic i NOTAM di contingenza vengono spostati e indicano NET 20 dic.",
+    "net": "Decollo il 21 dic alle 22:14 circa (ora di Roma). B23 catturato dalla torre; Ship 43 in volo, cattura prevista il 22 dic verso le 20:46 (orario previsto).",
     "sito": "Starbase, Texas (Pad 2)",
     "obiettivo": "Ritorno e cattura alla torre sia della Ship sia del Super Heavy, con il rilascio di 24 Starlink V3",
     "licenzaBreve": "Efficace dal 14 dic",
     "licenzaStorico": "19 dic: licenza efficace dal 14 dic, nessun «pending» sulla pagina SpaceX. 15 dic (verso le 19:35 ora di Roma): NASASpaceflight, Spaceflight Now e SpaceNotices segnalano la modifica della licenza FAA di lancio e rientro Starship-Super Heavy, VOL 23-129 Rev. 11.0, emessa e in vigore dal 14 dic 2026, indicata come approvazione regolatoria per il Flight 16. La pagina SpaceX del Flight 16, riletta il 17 dic, riporta ancora «pending regulatory approval». 15 dic: pubblicati gli avvisi locali ai naviganti (USCG) per il lancio e per il tentativo di cattura di Ship 43, e un NOTAM sullo spazio aereo di Trinidad e Tobago (SpaceNotices). 16-17 dic: il Flight 16 è nel piano operativo FAA, primario 20/12 21:00–22:55 UTC (22:00–23:55 ora di Roma), backup 21/12.",
-    "licenzaFaa": "Modifica Rev. 11.0 in vigore dal 14 dic; la dicitura «pending regulatory approval» non è più sulla pagina SpaceX (19 dic).",
+    "licenzaFaa": "Rev. 11.0 in vigore dal 14 dic; il Flight 16 è partito il 21 dic con questa licenza.",
     "licenzaSrc": {
       "label": "@NASASpaceflight, 15 dic",
       "url": "https://x.com/NASASpaceflight/status/2132907746559164575"
     },
     "netSrc": {
-      "label": "SpaceX, Flight 16",
-      "url": "https://www.spacex.com/launches/starship-flight-16"
+      "label": "SpaceX, decollo",
+      "url": "https://x.com/SpaceX/status/2135121847352004900"
     },
     "ship": {
       "titolo": "Ship 43",
       "versione": "V3",
       "stato": {
-        "label": "Impilata su B23 al Pad 2 (19 dic)",
+        "label": "In volo (21 dic)",
         "tone": "accent"
       },
       "milestones": [
@@ -79,23 +79,61 @@
         },
         {
           "nome": "Carico degli Starlink V3",
-          "fatto": false,
-          "data": "da fare",
-          "nota": "dopo lo spostamento nel ring yard per far entrare lo Starlink Speed Loader (NSF); SpaceX indica 24 satelliti 17 dic (sera): il PEZ loader, carico di satelliti Starlink, verso Mega Bay 2 e Ship 43 (VickiCocks15, non confermato).",
+          "fatto": true,
+          "data": "prima del lancio",
+          "nota": "SpaceX: 24 Starlink V3 a bordo (21 dic).",
           "src": {
-            "label": "SpaceX, Flight 16",
-            "url": "https://www.spacex.com/launches/starship-flight-16"
+            "label": "@SpaceX, 21 dic",
+            "url": "https://x.com/SpaceX/status/2135119342614245502"
           }
         },
         {
           "nome": "Rollout al Pad 2 e impilamento",
-          "fatto": false,
-          "data": "19 dic, in corso",
-          "nota": "finestra «Production to Pad» dalle 06:59 ora di Roma del 19 dic; impilamento su B23 non ancora confermato",
+          "fatto": true,
+          "data": "19 dic",
+          "nota": "impilata su B23 al Pad 2 (NSF)",
           "src": {
             "label": "Starship Desk, S43 (non confermato)",
             "url": "https://starshipdesk.com/v/S43/"
           }
+        },
+        {
+          "nome": "Lancio",
+          "fatto": true,
+          "data": "21 dic, 22:14 circa",
+          "nota": "decollo dal Pad 2; hot-staging confermato da SpaceX",
+          "src": {
+            "label": "@SpaceX, decollo",
+            "url": "https://x.com/SpaceX/status/2135121847352004900"
+          }
+        },
+        {
+          "nome": "Spegnimento dei motori (SECO)",
+          "fatto": true,
+          "data": "21 dic, 22:22",
+          "nota": "salita completata, coast verso l'orbita",
+          "src": {
+            "label": "@LabPadre, SECO di Ship 43",
+            "url": "https://x.com/LabPadre/status/2135123803218817151"
+          }
+        },
+        {
+          "nome": "Inserimento in orbita",
+          "fatto": false,
+          "data": "previsto 21 dic, 22:40",
+          "nota": "orario previsto dalla timeline SpaceX"
+        },
+        {
+          "nome": "Rilascio di 24 Starlink V3",
+          "fatto": false,
+          "data": "previsto 21 dic, 22:49–23:30",
+          "nota": "orario previsto dalla timeline SpaceX"
+        },
+        {
+          "nome": "Rientro e cattura alla torre",
+          "fatto": false,
+          "data": "previsto 22 dic, circa 20:46",
+          "nota": "orario previsto; la Ship torna a Starbase solo se i sistemi critici sono in buone condizioni (SpaceX)"
         }
       ]
     },
@@ -103,7 +141,7 @@
       "titolo": "Super Heavy B23",
       "versione": "V3",
       "stato": {
-        "label": "Impilato con Ship 43 sul Pad 2 (19 dic)",
+        "label": "Catturato dalla torre (21 dic)",
         "tone": "accent"
       },
       "milestones": [
@@ -169,14 +207,44 @@
         },
         {
           "nome": "Impilamento con S43 al Pad 2",
-          "fatto": false,
-          "data": "da fare",
-          "nota": "non ancora avvenuto"
+          "fatto": true,
+          "data": "19 dic",
+          "nota": "stack completo al Pad 2 (NSF)"
+        },
+        {
+          "nome": "Lancio e hot-staging",
+          "fatto": true,
+          "data": "21 dic, 22:14 circa",
+          "nota": "hot-staging confermato da SpaceX",
+          "src": {
+            "label": "@SpaceX, hot-staging",
+            "url": "https://x.com/SpaceX/status/2135122586644189635"
+          }
+        },
+        {
+          "nome": "Boostback e cattura alla torre",
+          "fatto": true,
+          "data": "21 dic, 22:21 circa",
+          "nota": "B23 catturato dalle chopsticks del Pad 2, primo booster V3 catturato; per NSF con un motore fuori uso (non confermato da SpaceX). Diverso dal previsto: motore fuori uso secondo NSF.",
+          "src": {
+            "label": "@SpaceX, cattura del Super Heavy",
+            "url": "https://x.com/SpaceX/status/2135123539711697034"
+          }
         }
       ]
     }
   },
   "NEWS": [
+    {
+      "data": "21 dic",
+      "sez": "Lanci",
+      "testo": "Flight 16 decollato dal Pad 2 di Starbase il 21 dic alle 22:14 circa ora di Roma (planet4589: circa 21:14 UTC; T-0 al secondo non confermato). Hot-staging confermato da SpaceX. Super Heavy B23 catturato dalla torre: primo booster V3 catturato, per NSF con un motore fuori uso (non confermato da SpaceX). Ship 43 ha completato il SECO e prosegue verso l'orbita; a bordo 24 Starlink V3. Orari previsti dalla timeline SpaceX, calcolati dal decollo: inserimento in orbita 22:40, rilascio Starlink 22:49–23:30, rientro e cattura della Ship il 22 dic verso le 20:46 (ora di Roma).",
+      "breve": "Flight 16 decollato alle 22:14; B23 catturato, S43 in volo",
+      "src": {
+        "label": "@SpaceX, cattura del Super Heavy",
+        "url": "https://x.com/SpaceX/status/2135123539711697034"
+      }
+    },
     {
       "data": "21 dic",
       "sez": "Lanci",
@@ -2681,13 +2749,13 @@
       "serial": "Booster 23",
       "tipo": "Booster",
       "versione": "V3",
-      "stato": "In test",
-      "luogo": "Launch mount del Pad 2 (Starbase)",
+      "stato": "In attesa",
+      "luogo": "Launch mount del Pad 2 (Starbase), catturato dalle chopsticks",
       "luogoNc": false,
       "volo": "Flight 16",
       "voloNc": false,
-      "volato": false,
-      "breve": "19 dic: impilato con Ship 43 sul Pad 2 per il Flight 16 (NSF).",
+      "volato": true,
+      "breve": "21 dic: lanciato nel Flight 16 e catturato dalla torre del Pad 2 (SpaceX, NSF).",
       "note": "Prova crio completata il 15-17 ott; rientro in Mega Bay 1 il 18 ott. Stime NSF: pronto per lo static fire a fine novembre, possibile static fire al 39A a metà dicembre. Il 28 ott è arrivato a Massey's per nuove prove criogeniche; @mcrs987 segnala diverse modifiche strutturali rispetto ai booster precedenti. Per NSF andrà al KSC con S43 per il primo volo dal 39A (non confermato). Nella notte tra 29 e 30 ott è tornato al sito di produzione via Highway 4; SpaceX non ha comunicato l'esito delle prove. Per NSF è rimasto oltre due giorni allo stand crio senza test visibili (forse una prova di pressione a temperatura ambiente, non confermato); rientrato in Mega Bay 1 la mattina presto del 30 ott. Video NSF del 31 ott: al rientro non passava dalla porta della Mega Bay 1 ed è stata abbassata un'antenna in cima al booster; scopo della sosta a Massey's non confermato. 26 nov: in Mega Bay 1, si prepara al passo successivo (@RGVaerialphotos, non confermato). 9 dic: uscito dal Production Site verso il Pad 2, sollevato e montato sull'OLM, poi rilasciato dai chopstick; attende lo static fire (@VickiCocks15, @TrackingTheSB). 11 dic (~22:25 ora di Roma): static fire a 33 motori a piena durata al Pad 2 (NSF, LabPadre), confermato da SpaceX il 12 dic. 12 dic: sollevato dal mount del Pad 2, poi riportato in Mega Bay 1 per l'installazione del sistema di terminazione del volo e i controlli finali in vista del Flight 16 (NSF, LabPadre, TrackingTheSB). 15 dic: un transport stand per booster è stato spostato nel ring yard, in vista di un possibile nuovo rollout di B23 per il Flight 16 (solo account non ufficiali, non confermato). 16 dic: uscito da Mega Bay 1 e messo in attesa nel ring yard; è il primo Super Heavy con decal (@VickiCocks15, @colleenadastra/NSF). 17 dic (00:44 ora di Roma): rientrato in Mega Bay 1; poco dopo tolta la chiusura stradale produzione-pad del 17 dic (17:00–21:00 ora di Roma). Rollout al pad rinviato, motivo non comunicato. 17 dic: pubblicate due chiusure «Production to Pad» per il 18 dic, 08:00–11:00 e 19:00–23:00 ora di Roma (LabPadre). 18 dic (verso le 08:15 ora di Roma): iniziato il rollout di B23 verso il sito di lancio (LabPadre); alle 08:12 era sulla Highway 4 verso il Pad 2 (ENNEPS/NSF). 19 dic: Ship 43 sollevata sopra di lui dai chopstick, stack completo (NSF).",
       "data": "19 dic",
       "src": {
@@ -2802,12 +2870,12 @@
       "tipo": "Ship",
       "versione": "V3",
       "stato": "Pronto",
-      "luogo": "Pad 2 (Starbase), impilata su Booster 23",
-      "luogoNc": true,
+      "luogo": "In volo, orbita (lanciata il 21 dic)",
+      "luogoNc": false,
       "volo": "Flight 16",
       "voloNc": false,
       "volato": false,
-      "breve": "19 dic: uscita dalla Mega Bay 2 e sollevata dai chopstick su B23: stack completo del Flight 16 al Pad 2 (NSF).",
+      "breve": "21 dic: lanciata nel Flight 16 alle 22:14 circa ora di Roma; SECO completato, cattura a Starbase prevista il 22 dic (SpaceX, LabPadre).",
       "note": "Prove crio a Massey's concluse il 23 ott; rientrata in produzione nella notte tra 25 e 26 ott e nel pomeriggio texano del 26 ott portata al Pad 2; sollevata dai chopsticks nella notte tra 26 e 27 ott per prove di cattura in vista del Flight 15 (NSF: «TPS superbo»). Il 28 ott è tornata al sito di produzione. NSF (30 ott): nelle prove del 27 ott al Pad 2 è stato collegato anche l'SQD per provare la messa in sicurezza e i pusher l'hanno allineata; ora in Mega Bay 2 per ricevere i motori. NSF (6 nov): sta ricevendo i motori, static fire atteso a metà dicembre (non confermato). Stime NSF precedenti: spedizione al KSC tra inizio e metà gennaio con B23 per il primo volo dal 39A (non confermato da SpaceX). 4 dic: trasportata a Massey's per i test motori (Starshipdesk, nc). 5 dic: primo static fire a un motore completato (circa 01:09 ora di Roma, stream NSF, nc). 7 dic: tornata al Production Site, pre-flight testing completato (NSF, TrackingTheSB, nc). 13 dic: in Mega Bay 2 sul supporto posteriore sinistro per controlli finali e installazione del sistema di terminazione del volo; poi uscirà nel ring yard per far entrare lo Starlink Speed Loader e tornerà per il carico degli Starlink V3 (NSF, non confermato). 17 dic (sera): il PEZ loader, carico di satelliti Starlink, è uscito dalla Starfactory verso Mega Bay 2 e Ship 43, in vista del carico del payload del Flight 16 (VickiCocks15, non confermato). Pubblicata una chiusura «Production to Pad» per il 18 dic, 19:00–23:00 ora di Roma, forse per la Ship (non confermato). 19 dic (mattina presto): portata al Pad 2 e impilata su Booster 23 (NSF).",
       "data": "19 dic",
       "src": {
@@ -4895,7 +4963,7 @@
   "NOTA_PROTOTIPI": "V3 equivale a Block 3. Solo Ship e Super Heavy ancora esistenti: non compaiono i veicoli distrutti, spesi o i test article. Nelle schede le date a sinistra sono i test (e i rollout rilevanti), in ora di Roma. Le voci «non confermato» arrivano da fonti non ufficiali.",
   "VOLI_FUTURI": [
     {
-      "titolo": "Flight 16 (successivo)",
+      "titolo": "Flight 16 (in volo)",
       "aperto": true,
       "proprieta": [
         {
@@ -4908,7 +4976,7 @@
         },
         {
           "label": "Data",
-          "value": "20 dic 2026, finestra 22:00–23:15 ora di Roma; tentativi anche il 21 e 22 dic, poi dal 4 gen 2027 se necessario (SpaceX, 14 dic). Licenza FAA modificata (Rev. 11.0, in vigore dal 14 dic), segnalata il 15 dic. Nel piano operativo FAA del 16-17 dic: primario 20/12 22:00–23:55, backup 21/12 (ora di Roma). Piano FAA del 18 dic: rientro di Ship 43 primario 21/12 20:11–23:29 ora di Roma, backup 22/12. Chiusure di spiaggia e strade a Starbase il 20 e 21 dic"
+          "value": "Decollato il 21 dic 2026 alle 22:14 circa ora di Roma, dal Pad 2 di Starbase (finestra 22:00–23:15); il 20 dic il tentativo era stato fermato per una perdita nel sistema propellenti di terra. Super Heavy B23 catturato dalla torre; Ship 43 in volo, cattura prevista il 22 dic verso le 20:46 (orario previsto). Licenza FAA Rev. 11.0 in vigore dal 14 dic"
         },
         {
           "label": "Static fire",
@@ -4929,6 +4997,10 @@
         }
       ],
       "fonti": [
+        {
+          "label": "@SpaceX, 21 dic (decollo)",
+          "url": "https://x.com/SpaceX/status/2135121847352004900"
+        },
         {
           "label": "@SpaceNotices, 16 dic (piano operativo FAA)",
           "url": "https://x.com/SpaceNotices/status/2133307597788741811"

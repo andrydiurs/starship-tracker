@@ -1,12 +1,12 @@
 {
   "_nota": "Per uno slittamento basta cambiare decollo_utc (ora UTC, apertura finestra). Tutti gli eventi sono secondi rispetto al decollo (T-0), dalla timeline ufficiale SpaceX del Flight 16. La versione Flight 15 (conclusa) resta nella cronologia git.",
-  "aggiornato": "18 dic 2026, 08:27",
+  "aggiornato": "21 dic 2026, 22:24",
   "volo": "Flight 16",
   "booster": "B23",
   "ship": "S43",
-  "stato": "Programmato",
-  "stato_testo": "SpaceX punta al lancio già domenica 20 dicembre: finestra di 75 minuti dalle 22:00 alle 23:15 ora di Roma. Tentativi previsti il 20, 21 e 22 dicembre; in caso di rinvio oltre, si riprenderebbe dal 4 gennaio. Il 15 dicembre (verso le 19:35 ora di Roma) è stata segnalata la modifica della licenza FAA di lancio e rientro Starship-Super Heavy (VOL 23-129 Rev. 11.0), emessa e in vigore dal 14 dicembre e indicata come approvazione regolatoria per il Flight 16; la pagina SpaceX, riletta il 17 dicembre, riporta ancora «pending regulatory approval». Il 16 dicembre (22:05 ora di Roma) il Flight 16 è comparso nel piano operativo FAA: primario 20 dicembre 22:00–23:55 ora di Roma, backup 21 dicembre nella stessa finestra (finestra operativa, non orario di lancio). Booster 23 ha completato lo static fire a piena durata l'11 dicembre al Pad 2 (confermato da SpaceX il 12 dicembre) ed è rientrato in Mega Bay 1 il 12 dicembre. Il 16 dicembre è uscito nel ring yard, primo Super Heavy con decal, ma il 17 dicembre alle 00:44 ora di Roma è rientrato in Mega Bay 1 e la chiusura stradale produzione-pad del 17 dicembre è stata tolta: rollout al pad rinviato, motivo non comunicato. Ship 43 è in Mega Bay 2 per i controlli finali (NSF, non confermato). 18 dicembre (verso le 08:15 ora di Roma): Booster 23 ha iniziato il rollout verso il sito di lancio (LabPadre). Il piano operativo FAA del 18 dicembre aggiunge il rientro di Ship 43: primario 21 dicembre 20:11–23:29 ora di Roma, backup 22 dicembre.",
-  "decollo_utc": "2026-12-20T21:00:00Z",
+  "stato": "Decollato",
+  "stato_testo": "Decollo il 21 dicembre alle 22:14 circa ora di Roma (15:14 in Texas), dal Pad 2 di Starbase; il secondo al secondo non è ancora confermato (planet4589: circa 21:14 UTC). Hot-staging confermato da SpaceX. Super Heavy B23 catturato dalle chopsticks della torre alle 22:21 circa: per NSF è la prima cattura di un booster V3 e la prima al Pad 2, con un motore fuori uso (non confermato da SpaceX). Ship 43 ha completato l'accensione di salita (SECO) ed è in volo verso l'orbita: rilascio di 24 Starlink V3 e ritorno a Starbase previsti nelle prossime ore. Gli orari delle tappe di Ship 43 non ancora raggiunte sono previsti, calcolati dal decollo sulla timeline SpaceX. Cattura della Ship prevista il 22 dicembre verso le 20:46 ora di Roma.",
+  "decollo_utc": "2026-12-21T21:14:25Z",
   "finestra_min": 75,
   "riserve": [
     {
@@ -120,15 +120,19 @@
       {
         "veicolo": "Ship 43",
         "nome": "Carico degli Starlink V3",
-        "stato": "prossimo",
-        "data": "da fare",
-        "nota": "Dopo lo spostamento nel ring yard per far entrare lo Starlink Speed Loader (NSF). SpaceX indica 24 satelliti per questo volo. 17 dic (sera): il PEZ loader, carico di satelliti Starlink, verso Mega Bay 2 e Ship 43 (VickiCocks15, non confermato)."
+        "stato": "fatto",
+        "data": "prima del lancio",
+        "nota": "SpaceX: il volo porta 24 Starlink V3 (post del 21 dic).",
+        "src": {
+          "label": "@SpaceX, 21 dic",
+          "url": "https://x.com/SpaceX/status/2135119342614245502"
+        }
       },
       {
         "veicolo": "Booster 23",
         "nome": "Nuovo rollout di B23 al Pad 2",
-        "stato": "in corso",
-        "data": "18 dic",
+        "stato": "fatto",
+        "data": "18-19 dic",
         "nota": "Diverso dal previsto: previsto per il 17 dic, poi rinviato dopo il rientro di B23 in Mega Bay 1. 18 dic (verso le 08:15 ora di Roma): rollout verso il sito di lancio iniziato (LabPadre); arrivo al pad non ancora segnalato.",
         "src": {
           "label": "@LabPadre, 18 dic",
@@ -138,16 +142,9 @@
       {
         "veicolo": "Entrambi",
         "nome": "Impilamento di S43 su B23 al Pad 2",
-        "stato": "prossimo",
-        "data": "da fare",
-        "nota": "Non ancora avvenuto."
-      },
-      {
-        "veicolo": "Entrambi",
-        "nome": "Prova generale con i propellenti (WDR)",
-        "stato": "prossimo",
-        "data": "da fare",
-        "nota": "Non ancora annunciata."
+        "stato": "fatto",
+        "data": "19 dic",
+        "nota": "Stack completo del Flight 16 sul Pad 2 (NSF)."
       },
       {
         "veicolo": "Entrambi",
@@ -163,17 +160,41 @@
       {
         "veicolo": "Entrambi",
         "nome": "Lancio",
-        "stato": "prossimo",
-        "data": "20 dic, 22:00",
-        "nota": "Finestra di 75 minuti; tentativi anche il 21 e 22 dic. Licenza FAA modificata (in vigore dal 14 dic).",
+        "stato": "fatto",
+        "data": "21 dic, 22:14 circa",
+        "nota": "Decollo dal Pad 2 di Starbase, finestra 22:00–23:15 ora di Roma.",
         "src": {
-          "label": "SpaceX, Flight 16",
-          "url": "https://www.spacex.com/launches/starship-flight-16"
+          "label": "@SpaceX, decollo",
+          "url": "https://x.com/SpaceX/status/2135121847352004900"
         }
       }
     ]
   },
   "fonti": [
+    {
+      "nome": "SpaceX su X · Decollo",
+      "url": "https://x.com/SpaceX/status/2135121847352004900"
+    },
+    {
+      "nome": "SpaceX su X · Hot-staging",
+      "url": "https://x.com/SpaceX/status/2135122586644189635"
+    },
+    {
+      "nome": "SpaceX su X · Super Heavy catturato",
+      "url": "https://x.com/SpaceX/status/2135123539711697034"
+    },
+    {
+      "nome": "NSF su X · B23 catturato (motore fuori uso, non confermato da SpaceX)",
+      "url": "https://x.com/NASASpaceflight/status/2135123436489891973"
+    },
+    {
+      "nome": "LabPadre su X · SECO di Ship 43",
+      "url": "https://x.com/LabPadre/status/2135123803218817151"
+    },
+    {
+      "nome": "planet4589 su X · decollo circa 21:14 UTC",
+      "url": "https://x.com/planet4589/status/2135122418574512349"
+    },
     {
       "nome": "SpaceX · Starship Flight 16",
       "url": "https://www.spacex.com/launches/starship-flight-16"
@@ -348,7 +369,7 @@
       "t": 0,
       "v": "both",
       "nome": "Decollo",
-      "desc": "B23 e S43 lasciano la torre, all'apertura prevista della finestra (22:00 ora di Roma del 20 dic)."
+      "desc": "B23 e S43 lasciano la torre del Pad 2 alle 22:14 circa ora di Roma (21:14 UTC, 15:14 in Texas); il T-0 al secondo non è ancora confermato, quindi i secondi sono indicativi. Fonti: SpaceX, NSF, planet4589."
     },
     {
       "id": "maxq",
@@ -369,7 +390,7 @@
       "t": 140,
       "v": "both",
       "nome": "Hot-staging",
-      "desc": "La Ship accende i Raptor e si separa dal booster."
+      "desc": "Avvenuto: la Ship accende i Raptor e si separa dal booster (confermato da SpaceX). Orario al secondo indicativo."
     },
     {
       "id": "bb_start",
@@ -383,7 +404,7 @@
       "t": 182,
       "v": "booster",
       "nome": "Fine boostback",
-      "desc": "Spegnimento del boostback. SpaceX ha previsto più propellente di riserva per boostback e atterraggio dopo quanto successo nel Flight 15."
+      "desc": "Spegnimento del boostback: avvenuto, con il GO per la cattura del booster (TrackingTheSB, NSF). SpaceX ha previsto più propellente di riserva per boostback e atterraggio dopo quanto successo nel Flight 15."
     },
     {
       "id": "b_land",
@@ -397,14 +418,15 @@
       "t": 389,
       "v": "booster",
       "nome": "Spegnimento e cattura del Super Heavy",
-      "desc": "Fine dell'accensione di atterraggio e cattura del booster con le chopsticks della torre, se tutto va come previsto."
+      "desc": "Avvenuta: B23 è stato catturato dalle chopsticks della torre del Pad 2, il primo booster V3 catturato (SpaceX, NSF). Diverso dal previsto: per NSF la cattura è riuscita con un motore fuori uso (non confermato da SpaceX). Orario al secondo indicativo.",
+      "anomalia": true
     },
     {
       "id": "seco",
       "t": 488,
       "v": "ship",
       "nome": "Spegnimento dei motori della Ship",
-      "desc": "Fine della salita della Ship."
+      "desc": "Fine della salita della Ship: SECO avvenuto (LabPadre). Orario al secondo indicativo."
     },
     {
       "id": "oib_start",
@@ -526,7 +548,8 @@
       "desc": "Le chopsticks della torre afferrano la Ship, se tutto va come previsto."
     }
   ],
-  "booster_desc": "Salita, separazione, boostback e ritorno alla torre per la cattura: il primo tentativo di cattura con un booster V3. Dopo il Flight 15, SpaceX ha aumentato il propellente di riserva per boostback e atterraggio.",
+  "booster_desc": "Salita, separazione, boostback e ritorno alla torre: B23 è stato catturato dalle chopsticks del Pad 2, il primo booster V3 catturato.",
   "ship_desc": "Orbita, rilascio di 24 Starlink V3, circa 14 orbite e ritorno a Starbase per la cattura, solo se i sistemi critici risultano in buone condizioni.",
-  "_nota_anomalia": "Un evento con \"anomalia\": true è andato diversamente dal previsto e ha un segno rosso nella pagina."
+  "_nota_anomalia": "Un evento con \"anomalia\": true è andato diversamente dal previsto e ha un segno rosso nella pagina.",
+  "booster_esito": "cattura"
 }
