@@ -1,11 +1,11 @@
 {
-  "ULTIMO_AGGIORNAMENTO": "22 dic 2026, 08:05",
+  "ULTIMO_AGGIORNAMENTO": "22 dic 2026, 20:35",
   "PROSSIMO_VOLO": {
     "volo": "Flight 16",
     "veicoli": "Super Heavy B23 + Ship 43",
-    "netBreve": "Decollato 21 dic, 22:14 circa",
-    "netStorico": "21 dic: decollo alle 22:14 circa ora di Roma dopo lo stop del 20 dic per una perdita nel sistema propellenti di terra; B23 catturato, S43 in volo. | 20 dic: il lancio non è partito; SpaceX conferma il nuovo tentativo per il 21 dic (22:00–23:15 ora di Roma). Piano FAA ADVZY 005 del 21 dic: opportunità di lancio nel pomeriggio (ora USA). NOTAM A4637/26: area di pericolo 20–22 dic e 4–7 gen, 22:00–23:55 ora di Roma. | 19 dic: SpaceX conferma il Flight 16 per il 20 dic; la dicitura «pending regulatory approval» non è più sulla pagina. Piano FAA ADVZY 033 invariato (primario 20/12 22:00–23:55 ora di Roma, backup 21/12; rientro primario 21/12 20:11–23:29, backup 22/12). 18 dic: il piano operativo FAA del 18 dic (ATCSCC ADVZY 031) conferma la voce di lancio «SPACEX STARSHIP FLIGHT-16, STARBASE, TX» (primario 20/12 21:00–22:55 UTC = 22:00–23:55 ora di Roma; backup 21/12, stesso orario) e aggiunge il rientro di Ship 43: primario 21/12 19:11–22:29 UTC (20:11–23:29 ora di Roma), backup 22/12. Una nuova presentazione CADENA del 17 dic conferma il Flight 16 puntato al 20 dic. Chiusure ufficiali di spiaggia e strade a Starbase il 20 e 21 dic (ordinanza n. 2026-29). 16 dic (22:05 ora di Roma): il Flight 16 compare nel piano operativo FAA (ATCSCC ADVZY 115, SpaceNotices); il piano del 17 dic (ADVZY 020) indica come primario il 20/12 21:00–22:55 UTC (22:00–23:55 ora di Roma) e come backup il 21/12 nella stessa finestra. È una finestra operativa, non l'orario di lancio. 14 dic (19:59 ora di Roma): SpaceX annuncia che il Flight 16 punta al lancio già domenica 20 dicembre; finestra di 75 minuti dalle 15:00 ora del Texas (22:00–23:15 ora di Roma); tentativi previsti il 20, 21 e 22 dicembre, poi dal 4 gennaio se necessario. 15 dic (verso le 19:35 ora di Roma): segnalata la modifica della licenza FAA VOL 23-129 Rev. 11.0, emessa e in vigore dal 14 dic; la pagina SpaceX, riletta il 17 dic, dice ancora «pending regulatory approval». Storico: 3 dic NET 16 dic nella slide CADENA (data di pianificazione); 11 dic i NOTAM di contingenza vengono spostati e indicano NET 20 dic.",
-    "net": "Decollo il 21 dic alle 22:14 circa (ora di Roma), B23 catturato e 24 Starlink V3 rilasciati. GO sul Cile alle 05:14 del 22 dic: Ship 43 sana in orbita, cattura prevista oggi verso le 20:46.",
+    "netBreve": "Decollato 21 dic, 22:14 circa; Ship in rientro",
+    "netStorico": "22 dic: alle 20:26 ora di Roma SpaceX annuncia che la Ship è in rientro nell'atmosfera. | 21 dic: decollo alle 22:14 circa ora di Roma dopo lo stop del 20 dic per una perdita nel sistema propellenti di terra; B23 catturato, S43 in volo. | 20 dic: il lancio non è partito; SpaceX conferma il nuovo tentativo per il 21 dic (22:00–23:15 ora di Roma). Piano FAA ADVZY 005 del 21 dic: opportunità di lancio nel pomeriggio (ora USA). NOTAM A4637/26: area di pericolo 20–22 dic e 4–7 gen, 22:00–23:55 ora di Roma. | 19 dic: SpaceX conferma il Flight 16 per il 20 dic; la dicitura «pending regulatory approval» non è più sulla pagina. Piano FAA ADVZY 033 invariato (primario 20/12 22:00–23:55 ora di Roma, backup 21/12; rientro primario 21/12 20:11–23:29, backup 22/12). 18 dic: il piano operativo FAA del 18 dic (ATCSCC ADVZY 031) conferma la voce di lancio «SPACEX STARSHIP FLIGHT-16, STARBASE, TX» (primario 20/12 21:00–22:55 UTC = 22:00–23:55 ora di Roma; backup 21/12, stesso orario) e aggiunge il rientro di Ship 43: primario 21/12 19:11–22:29 UTC (20:11–23:29 ora di Roma), backup 22/12. Una nuova presentazione CADENA del 17 dic conferma il Flight 16 puntato al 20 dic. Chiusure ufficiali di spiaggia e strade a Starbase il 20 e 21 dic (ordinanza n. 2026-29). 16 dic (22:05 ora di Roma): il Flight 16 compare nel piano operativo FAA (ATCSCC ADVZY 115, SpaceNotices); il piano del 17 dic (ADVZY 020) indica come primario il 20/12 21:00–22:55 UTC (22:00–23:55 ora di Roma) e come backup il 21/12 nella stessa finestra. È una finestra operativa, non l'orario di lancio. 14 dic (19:59 ora di Roma): SpaceX annuncia che il Flight 16 punta al lancio già domenica 20 dicembre; finestra di 75 minuti dalle 15:00 ora del Texas (22:00–23:15 ora di Roma); tentativi previsti il 20, 21 e 22 dicembre, poi dal 4 gennaio se necessario. 15 dic (verso le 19:35 ora di Roma): segnalata la modifica della licenza FAA VOL 23-129 Rev. 11.0, emessa e in vigore dal 14 dic; la pagina SpaceX, riletta il 17 dic, dice ancora «pending regulatory approval». Storico: 3 dic NET 16 dic nella slide CADENA (data di pianificazione); 11 dic i NOTAM di contingenza vengono spostati e indicano NET 20 dic.",
+    "net": "Decollo il 21 dic alle 22:14 circa (ora di Roma), B23 catturato e 24 Starlink V3 rilasciati. Il 22 dic alle 20:26 SpaceX comunica che Starship sta rientrando nell'atmosfera; cattura della Ship prevista verso le 20:46.",
     "sito": "Starbase, Texas (Pad 2)",
     "obiettivo": "Ritorno e cattura alla torre sia della Ship sia del Super Heavy, con il rilascio di 24 Starlink V3",
     "licenzaBreve": "Efficace dal 14 dic",
@@ -16,8 +16,8 @@
       "url": "https://x.com/NASASpaceflight/status/2132907746559164575"
     },
     "netSrc": {
-      "label": "SpaceX, 22 dic 05:14",
-      "url": "https://x.com/SpaceX/status/2135227328619819122"
+      "label": "SpaceX, 22 dic 20:26",
+      "url": "https://x.com/SpaceX/status/2135456917824696570"
     },
     "ship": {
       "titolo": "Ship 43",
@@ -235,6 +235,16 @@
     }
   },
   "NEWS": [
+    {
+      "data": "22 dic",
+      "sez": "Lanci",
+      "testo": "Flight 16: alle 20:26 ora di Roma SpaceX annuncia che Starship sta rientrando nell'atmosfera (la timeline prevedeva l'ingresso verso le 20:24). Cattura della Ship alla torre prevista verso le 20:46; l'esito non è ancora comunicato.",
+      "breve": "Flight 16: Ship 43 in rientro nell'atmosfera",
+      "src": {
+        "label": "@SpaceX, rientro",
+        "url": "https://x.com/SpaceX/status/2135456917824696570"
+      }
+    },
     {
       "data": "21 dic",
       "sez": "Lanci",
