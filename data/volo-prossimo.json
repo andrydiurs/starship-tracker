@@ -1,11 +1,11 @@
 {
   "_nota": "Per uno slittamento basta cambiare decollo_utc (ora UTC, apertura finestra). Tutti gli eventi sono secondi rispetto al decollo (T-0), dalla timeline ufficiale SpaceX del Flight 16. La versione Flight 15 (conclusa) resta nella cronologia git.",
-  "aggiornato": "22 dic 2026, 20:35",
+  "aggiornato": "22 dic 2026, 20:55",
   "volo": "Flight 16",
   "booster": "B23",
   "ship": "S43",
-  "stato": "Decollato",
-  "stato_testo": "Decollo il 21 dicembre alle 22:14 circa ora di Roma (15:14 in Texas), dal Pad 2 di Starbase; il T-0 al secondo non è ancora confermato (planet4589: circa 21:14 UTC). Hot-staging confermato da SpaceX. Super Heavy B23 catturato dalle chopsticks della torre alle 22:21 circa: prima cattura di un booster V3 e prima al Pad 2 (NSF segnala un motore fuori uso, non confermato da SpaceX). Ship 43 ha completato l'accensione di salita (SECO) e l'inserimento in orbita (SpaceX, 21 dic 22:41 ora di Roma), ha rilasciato tutti i 24 Starlink V3 (23:30) ed è entrata nella lunga fase di coasting (~21 ore, con opzioni di rientro anticipato nel Pacifico). Alle 05:14 ora di Roma del 22 dicembre SpaceX ha dato il GO al controllo intermedio sul Cile: Ship 43 è sana in orbita e in rotta per il rientro a Starbase oggi, con cattura prevista verso le 20:46 ora di Roma. Alle 20:26 ora di Roma SpaceX comunica che Starship sta rientrando nell'atmosfera (cattura prevista verso le 20:46).",
+  "stato": "Concluso",
+  "stato_testo": "Decollo il 21 dicembre alle 22:14 circa ora di Roma (15:14 in Texas), dal Pad 2 di Starbase; il T-0 al secondo non è ancora confermato (planet4589: circa 21:14 UTC). Hot-staging confermato da SpaceX. Super Heavy B23 catturato dalle chopsticks della torre alle 22:21 circa: prima cattura di un booster V3 e prima al Pad 2 (NSF segnala un motore fuori uso, non confermato da SpaceX). Ship 43 ha completato l'accensione di salita (SECO) e l'inserimento in orbita (SpaceX, 21 dic 22:41 ora di Roma), ha rilasciato tutti i 24 Starlink V3 (23:30) ed è entrata nella lunga fase di coasting (~21 ore, con opzioni di rientro anticipato nel Pacifico). Alle 05:14 ora di Roma del 22 dicembre SpaceX ha dato il GO al controllo intermedio sul Cile: Ship 43 è sana in orbita e in rotta per il rientro a Starbase oggi, con cattura prevista verso le 20:46 ora di Roma. Alle 20:26 ora di Roma SpaceX comunica che Starship sta rientrando nell'atmosfera (cattura prevista verso le 20:46). Alle 20:44 ora di Roma SpaceX segnala la manovra di virata e l'avvicinamento finale; alle 20:46 circa annuncia «Mechazilla catches Starship!» e alle 20:47 che è la prima volta che un veicolo da lancio orbitale viene recuperato interamente sulla rampa.",
   "decollo_utc": "2026-12-21T21:14:25Z",
   "finestra_min": 75,
   "riserve": [
@@ -561,7 +561,7 @@
       "t": 81129,
       "v": "ship",
       "nome": "Spegnimento e cattura della Ship",
-      "desc": "Le chopsticks della torre afferrano la Ship, se tutto va come previsto."
+      "desc": "Avvenuta: alle 20:46 circa ora di Roma SpaceX annuncia «Mechazilla catches Starship!», cioè la Ship 43 è stata catturata dalle chopsticks della torre. Orario al secondo indicativo (fonte: @SpaceX)."
     }
   ],
   "booster_desc": "Salita, separazione, boostback e ritorno alla torre: B23 è stato catturato dalle chopsticks del Pad 2, il primo booster V3 catturato.",
