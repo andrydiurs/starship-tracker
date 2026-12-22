@@ -1,11 +1,11 @@
 {
   "_nota": "Per uno slittamento basta cambiare decollo_utc (ora UTC, apertura finestra). Tutti gli eventi sono secondi rispetto al decollo (T-0), dalla timeline ufficiale SpaceX del Flight 16. La versione Flight 15 (conclusa) resta nella cronologia git.",
-  "aggiornato": "21 dic 2026, 22:45",
+  "aggiornato": "22 dic 2026, 08:05",
   "volo": "Flight 16",
   "booster": "B23",
   "ship": "S43",
   "stato": "Decollato",
-  "stato_testo": "Decollo il 21 dicembre alle 22:14 circa ora di Roma (15:14 in Texas), dal Pad 2 di Starbase; il secondo al secondo non è ancora confermato (planet4589: circa 21:14 UTC). Hot-staging confermato da SpaceX. Super Heavy B23 catturato dalle chopsticks della torre alle 22:21 circa: per NSF è la prima cattura di un booster V3 e la prima al Pad 2, con un motore fuori uso (non confermato da SpaceX). Ship 43 ha completato l'accensione di salita (SECO) ha completato l'accensione di inserimento ed è in orbita (SpaceX, 22:41 ora di Roma): rilascio di 24 Starlink V3 e ritorno a Starbase previsti nelle prossime ore. Gli orari delle tappe di Ship 43 non ancora raggiunte sono previsti, calcolati dal decollo sulla timeline SpaceX. Cattura della Ship prevista il 22 dicembre verso le 20:46 ora di Roma.",
+  "stato_testo": "Decollo il 21 dicembre alle 22:14 circa ora di Roma (15:14 in Texas), dal Pad 2 di Starbase; il T-0 al secondo non è ancora confermato (planet4589: circa 21:14 UTC). Hot-staging confermato da SpaceX. Super Heavy B23 catturato dalle chopsticks della torre alle 22:21 circa: prima cattura di un booster V3 e prima al Pad 2 (NSF segnala un motore fuori uso, non confermato da SpaceX). Ship 43 ha completato l'accensione di salita (SECO) e l'inserimento in orbita (SpaceX, 21 dic 22:41 ora di Roma), ha rilasciato tutti i 24 Starlink V3 (23:30) ed è entrata nella lunga fase di coasting (~21 ore, con opzioni di rientro anticipato nel Pacifico). Alle 05:14 ora di Roma del 22 dicembre SpaceX ha dato il GO al controllo intermedio sul Cile: Ship 43 è sana in orbita e in rotta per il rientro a Starbase oggi, con cattura prevista verso le 20:46 ora di Roma.",
   "decollo_utc": "2026-12-21T21:14:25Z",
   "finestra_min": 75,
   "riserve": [
@@ -108,7 +108,7 @@
       {
         "veicolo": "Ship 43",
         "nome": "Controlli finali in Mega Bay 2",
-        "stato": "in corso",
+        "stato": "fatto",
         "data": "13 dic",
         "nota": "Sul supporto posteriore sinistro per controlli finali e installazione del sistema di terminazione del volo (NSF, non confermato).",
         "nc": true,
@@ -171,6 +171,22 @@
     ]
   },
   "fonti": [
+    {
+      "nome": "SpaceX su X · GO al controllo intermedio sul Cile (22 dic 05:14)",
+      "url": "https://x.com/SpaceX/status/2135227328619819122"
+    },
+    {
+      "nome": "SpaceX su X · Fase di coasting (~21 ore) e opzioni Pacifico",
+      "url": "https://x.com/SpaceX/status/2135141196024430752"
+    },
+    {
+      "nome": "SpaceX su X · Rilascio completato di tutti i 24 Starlink V3",
+      "url": "https://x.com/SpaceX/status/2135140756843069584"
+    },
+    {
+      "nome": "SpaceX su X · Inizio rilascio dei 24 Starlink V3",
+      "url": "https://x.com/SpaceX/status/2135132957543161906"
+    },
     {
       "nome": "SpaceX su X · Decollo",
       "url": "https://x.com/SpaceX/status/2135121847352004900"
@@ -447,28 +463,28 @@
       "t": 2087,
       "v": "ship",
       "nome": "Inizio rilascio degli Starlink",
-      "desc": "Inizia il rilascio dei 24 Starlink V3."
+      "desc": "Avvenuto: iniziato il rilascio dei 24 Starlink V3 (SpaceX, 21 dic 22:59 ora di Roma). Orario al secondo indicativo."
     },
     {
       "id": "pl_end",
       "t": 4510,
       "v": "ship",
       "nome": "Fine rilascio degli Starlink",
-      "desc": "Rilascio del carico completato."
+      "desc": "Avvenuto: tutti i 24 Starlink V3 rilasciati in orbita (SpaceX, 21 dic 23:30 ora di Roma). Orario al secondo indicativo."
     },
     {
       "id": "chk_hi1",
       "t": 5256,
       "v": "ship",
       "nome": "Primo controllo per il ritorno (Hawaii)",
-      "desc": "Primo punto di decisione per il ritorno al sito di lancio."
+      "desc": "Superato: Ship 43 è nella lunga fase di coasting (~21 ore) con sistemi nominali e opzioni di rientro anticipato nel Pacifico se necessario (SpaceX, 21 dic 23:31 ora di Roma)."
     },
     {
       "id": "chk_cl",
       "t": 25373,
       "v": "ship",
       "nome": "Controllo intermedio per il ritorno (Cile)",
-      "desc": "Controllo intermedio per il ritorno al sito di lancio."
+      "desc": "Avvenuto (GO): alle 05:14 ora di Roma del 22 dicembre SpaceX conferma il via libera oltre il controllo intermedio sul Cile; Ship 43 è sana in orbita e in rotta per il rientro a Starbase oggi."
     },
     {
       "id": "chk_hi2",
