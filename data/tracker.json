@@ -1,5 +1,5 @@
 {
-  "ULTIMO_AGGIORNAMENTO": "23 dic 2026, 12:01",
+  "ULTIMO_AGGIORNAMENTO": "23 dic 2026, 15:20",
   "PROSSIMO_VOLO": {
     "volo": "Flight 16",
     "veicoli": "Super Heavy B23 + Ship 43",
@@ -23,8 +23,8 @@
       "titolo": "Ship 43",
       "versione": "V3",
       "stato": {
-        "label": "In volo (21 dic)",
-        "tone": "accent"
+        "label": "Catturata alla torre (22 dic)",
+        "tone": "success"
       },
       "milestones": [
         {
@@ -119,21 +119,29 @@
         },
         {
           "nome": "Inserimento in orbita",
-          "fatto": false,
-          "data": "previsto 21 dic, 22:40",
-          "nota": "orario previsto dalla timeline SpaceX"
+          "fatto": true,
+          "data": "21 dic, 22:41",
+          "nota": "accensione di inserimento completata, Ship 43 in orbita (SpaceX)"
         },
         {
           "nome": "Rilascio di 24 Starlink V3",
-          "fatto": false,
-          "data": "previsto 21 dic, 22:49–23:30",
-          "nota": "orario previsto dalla timeline SpaceX"
+          "fatto": true,
+          "data": "21 dic, 22:59–23:30",
+          "nota": "tutti i 24 Starlink V3 rilasciati in orbita (SpaceX)",
+          "src": {
+            "label": "@SpaceX, rilascio Starlink",
+            "url": "https://x.com/SpaceX/status/2135140756843069584"
+          }
         },
         {
           "nome": "Rientro e cattura alla torre",
-          "fatto": false,
-          "data": "previsto 22 dic, circa 20:46",
-          "nota": "orario previsto; la Ship torna a Starbase solo se i sistemi critici sono in buone condizioni (SpaceX)"
+          "fatto": true,
+          "data": "22 dic, 20:46 circa",
+          "nota": "rientro in atmosfera alle 20:26, virata alle 20:44 e cattura dalle chopsticks della torre alle 20:46 circa (SpaceX)",
+          "src": {
+            "label": "@SpaceX, cattura",
+            "url": "https://x.com/SpaceX/status/2135462114399494413"
+          }
         }
       ]
     },
@@ -4999,7 +5007,7 @@
   "NOTA_PROTOTIPI": "V3 equivale a Block 3. Solo Ship e Super Heavy ancora esistenti: non compaiono i veicoli distrutti, spesi o i test article. Nelle schede le date a sinistra sono i test (e i rollout rilevanti), in ora di Roma. Le voci «non confermato» arrivano da fonti non ufficiali.",
   "VOLI_FUTURI": [
     {
-      "titolo": "Flight 16 (in volo)",
+      "titolo": "Flight 16 (concluso)",
       "aperto": true,
       "proprieta": [
         {
@@ -5012,7 +5020,7 @@
         },
         {
           "label": "Data",
-          "value": "Decollato il 21 dic 2026 alle 22:14 circa ora di Roma, dal Pad 2 di Starbase (finestra 22:00–23:15); il 20 dic il tentativo era stato fermato per una perdita nel sistema propellenti di terra. Super Heavy B23 catturato dalla torre; Ship 43 in volo, cattura prevista il 22 dic verso le 20:46 (orario previsto). Licenza FAA Rev. 11.0 in vigore dal 14 dic"
+          "value": "Decollato il 21 dic 2026 alle 22:14 circa ora di Roma dal Pad 2 di Starbase e concluso il 22 dic alle 20:46 circa con la cattura di Ship 43 alla torre (durata ~22h 32m). Super Heavy B23 catturato alle 22:21 circa del 21 dic; 24 Starlink V3 rilasciati tra le 22:59 e le 23:30. Licenza FAA Rev. 11.0 in vigore dal 14 dic"
         },
         {
           "label": "Static fire",
@@ -5033,6 +5041,10 @@
         }
       ],
       "fonti": [
+        {
+          "label": "@SpaceX, 22 dic (cattura Ship 43)",
+          "url": "https://x.com/SpaceX/status/2135462114399494413"
+        },
         {
           "label": "@SpaceX, 21 dic (decollo)",
           "url": "https://x.com/SpaceX/status/2135121847352004900"
