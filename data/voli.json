@@ -1,5 +1,5 @@
 {
-  "aggiornato": "15 nov 2026",
+  "aggiornato": "23 dic 2026",
   "voli": [
     {
       "n": 1,
@@ -904,6 +904,82 @@
       "versione_nota": "Block 3",
       "descrizione": "Primo volo con il ritorno alla torre di entrambi gli stadi: il Super Heavy doveva essere catturato dopo circa sei minuti e mezzo, mentre la Ship doveva restare in orbita oltre 22 ore e tornare a Starbase. Il carico era di 26 satelliti Starlink V3.",
       "curiosita": "La Ship è tornata nello stesso sito da cui era partita 22 ore e mezza prima, dopo un'orbita a ~276 km e un ultimo «swoosh» sul Golfo prima del flip di atterraggio."
+    },
+    {
+      "n": 16,
+      "data": "21 dic 2026",
+      "ora": "22:14",
+      "focus": "Primo recupero completo alla torre: Super Heavy e Ship, con 24 Starlink V3",
+      "booster": "B23",
+      "ship": "S43",
+      "versione": "V3",
+      "obiettivi": [
+        {
+          "o": "Booster: boostback e cattura in torre",
+          "r": "Riuscito: primo lancio e prima cattura alla torre di un Super Heavy V3, al Pad 2 di Starbase",
+          "s": "ok"
+        },
+        {
+          "o": "Ship: entrare in orbita",
+          "r": "Riuscito: salita nominale e accensione di inserimento con un singolo Raptor",
+          "s": "ok"
+        },
+        {
+          "o": "Ship: rilascio di 24 Starlink V3",
+          "r": "Riuscito: tutti i 24 satelliti rilasciati, contattati e avviati verso l'orbita operativa",
+          "s": "ok"
+        },
+        {
+          "o": "Ship: lunga fase in orbita, circa 22 ore",
+          "r": "Riuscito: circa 22 ore in orbita con via libera ai controlli intermedi e al rientro",
+          "s": "ok"
+        },
+        {
+          "o": "Ship: deorbit burn e rientro verso Starbase",
+          "r": "Riuscito: riaccensione di un Raptor a livello del mare, rientro atmosferico e avvicinamento alla base",
+          "s": "ok"
+        },
+        {
+          "o": "Ship: cattura in torre",
+          "r": "Riuscito: flip con tre Raptor e cattura dai chopsticks della torre alle 20:46 ora di Roma del 22 dic",
+          "s": "ok"
+        }
+      ],
+      "src": {
+        "label": "SpaceX, Flight 16",
+        "url": "https://www.spacex.com/launches/starship-flight-16"
+      },
+      "video": [
+        {
+          "id": "2135121847352004900",
+          "fase": "Decollo",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135121771154071553/img/6LBq4jjkuDiIjuut.jpg",
+          "dur": 30
+        },
+        {
+          "id": "2135123539711697034",
+          "fase": "Cattura Booster",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135123462402326528/img/YFjq7OPNe6S2KwnQ.jpg",
+          "dur": 37
+        },
+        {
+          "id": "2135140756843069584",
+          "fase": "Rilascio Starlink V3",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135140692196204544/img/UBrbyW863FNbTRVv.jpg",
+          "dur": 21
+        },
+        {
+          "id": "2135462114399494413",
+          "fase": "Cattura Ship",
+          "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135461960460242945/img/nUUAyMR4035AW6qJ.jpg",
+          "dur": 30
+        }
+      ],
+      "ift": "IFT-16",
+      "nome": "Flight 16",
+      "versione_nota": "Block 3",
+      "descrizione": "Primo recupero integrale di un sistema di lancio orbitale: dal Pad 2 di Starbase il Super Heavy V3 doveva tornare e farsi catturare dalla torre circa sei minuti e mezzo dopo il decollo, mentre la Ship doveva rilasciare 24 satelliti Starlink V3, restare in orbita circa 22 ore e rientrare a Starbase per la cattura.",
+      "curiosita": "Booster 23 è stato il primo Super Heavy V3 catturato dai chopsticks del Pad 2, e la notte stessa i team lo hanno spostato dalla rampa per liberare la torre in vista del ritorno di Ship 43."
     }
   ]
 }
