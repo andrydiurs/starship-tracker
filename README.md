@@ -133,7 +133,7 @@ Se il JSON del mese contiene la chiave `timeline`, `resoconti.js` disegna prima 
 
 - I dati JSON (`data/tracker.json`, `data/resoconti/*.json`) sono letti con `fetch(..., { cache: "no-cache" })`: l'aggiornamento quotidiano basta modificarli, non serve altro.
 - CSS e JS sono richiamati con `?v=AAAAMMGG<lettera>` (es. `style.css?v=20261027a`) in `index.html`, `resoconti/page.tpl`, nelle pagine dei mesi, in `dati/index.html` e in `raptor/index.html`. Quando si modifica CSS o JS, aumentare la versione in tutti questi file.
-- `nav.js` disegna il menù delle pagine (Tracker, Voli passati, Raptor, Resoconti, Dati SpaceX) su tutte le pagine. Da 960px è una colonna a sinistra; sotto, un pulsante «Menù». La voce della pagina corrente ha `aria-current="page"`.
+- `nav.js` disegna il menù delle pagine (Tracker, Prossimo volo, Voli passati, Raptor, Resoconti, Dati SpaceX, Infrastrutture IA) su tutte le pagine. Da 960px è una colonna a sinistra; sotto, un pulsante «Menù». La voce della pagina corrente ha `aria-current="page"`.
 - Tutte le icone SVG inline hanno `width`/`height` espliciti, così restano piccole anche con un CSS vecchio o assente.
 
 ## Raptor (`raptor/`)
@@ -176,3 +176,28 @@ Grafici e tabelle sono descritti negli array `CHARTS` e `TABLES` in `dati/dati.j
 - Pagina dedicata al prossimo volo (ora Flight 15, B22 + S42): due conti alla rovescia (decollo e cattura della Ship), schede di Super Heavy e Ship con render ufficiali SpaceX (`prossimo-volo/assets/*.webp`, fotogrammi dei video V3 di spacex.com/vehicles/starship) e timeline con stati fatto / in corso / prossimo calcolati sull'orologio. Orari sempre in ora di Roma via `Intl`.
 - Tutti i dati in `data/volo-prossimo.json`. **Per uno slittamento basta cambiare `decollo_utc`** (ISO UTC, apertura della finestra) e, se serve, `riserva_utc`, `faa_fine_utc`, `stato_testo` e `aggiornato`. Gli eventi (`eventi`) sono secondi rispetto a T-0 dalla timeline ufficiale SpaceX (negativi = conto alla rovescia a terra); `v` è `pre`, `booster`, `ship` o `both`. La cattura della Ship è l'evento `s_catch`, quella del booster `b_catch`. `accensioni` e `rientro` (intervalli in secondi) accendono il bagliore dei motori e del rientro sulle immagini.
 - Test: `?t=T-600`, `?t=T+400` (o `T%2B400`), `?t=T+21:40:00`, oppure `?t=2026-11-14T20:00:00Z`; `&speed=60` accelera l'orologio.
+
+## Infrastrutture IA (`ia/`)
+
+Sezione aggiunta il 28 dic 2026 su richiesta di Andrea: i grandi cantieri delle infrastrutture per l'intelligenza artificiale (xAI/SpaceX e Colossus, Stargate di OpenAI/Oracle/SoftBank, hyperscaler come Meta, Microsoft, Amazon, Google, CoreWeave, e i data center orbitali Starmind) e gli accordi stipulati.
+
+- `ia/index.html`, `ia/ia.js`, `ia/ia.css`: due viste con linguette, **Cantieri IA** (filtro per operatore) e **Accordi stipulati** (filtri per categoria e per parte). `#accordi` apre direttamente la seconda vista.
+- Dati in `data/ia.json`, letti con `fetch(..., { cache: "no-cache" })`.
+
+### Formato di `data/ia.json`
+
+| Chiave | Contenuto |
+|---|---|
+| `ultimoAggiornamento` | Testo in alto, es. `"28 dic 2026, 22:55"` (ora di Roma) |
+| `intro` | Frase di presentazione sotto il titolo |
+| `cantieri` | `{ id, nome, operatore, luogo, stato, capacita, breve, dettagli, data, nc, src: { label, url }, altreFonti?: [{ label, url }] }` |
+| `accordi` | `{ id, titolo, parti, categoria, valore, breve, dettagli, data, nc, src: { label, url }, altreFonti?: [{ label, url }] }` |
+
+- `id`: breve, univoco, usato come ancora (`ia/#id`).
+- `operatore`: usato per il filtro; scrivere sempre lo stesso nome per lo stesso operatore (es. `"SpaceX (xAI)"`, `"OpenAI / Oracle (Stargate)"`).
+- `parti`: elenco separato da virgole (es. `"Microsoft, Constellation Energy"`); ogni nome diventa un filtro.
+- `categoria`: `Energia`, `Calcolo e Cloud`, `Joint venture` o `Chip e Hardware`.
+- `stato`: il colore del badge dipende dall'inizio del testo: «Operativo…» verde, «In costruzione…» blu, «Autorizzato…»/«Approvato…» ambra, altro grigio.
+- `data`: data breve italiana del fatto o della fonte (`"17 dic 2026"`, `"mag 2026"`).
+- `nc: true`: mostra il badge «non confermato».
+- Per aggiornare una voce si sostituisce lo stato attuale in `breve`/`stato`/`capacita` e si aggiorna `src`; non inventare numeri o URL.

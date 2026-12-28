@@ -1,0 +1,561 @@
+{
+  "ultimoAggiornamento": "28 dic 2026, 22:55",
+  "intro": "I grandi cantieri delle infrastrutture per l'intelligenza artificiale e gli accordi stipulati per energia, calcolo, chip e joint venture. Ogni voce ha data e fonte; le voci «non confermato» vengono da fonti non ufficiali.",
+  "cantieri": [
+    {
+      "id": "colossus-1",
+      "nome": "Colossus 1",
+      "operatore": "SpaceX (xAI)",
+      "luogo": "Memphis, Tennessee (USA)",
+      "stato": "Operativo",
+      "capacita": "Circa 300 MW",
+      "breve": "Il primo supercomputer di xAI, ricavato da un ex stabilimento Electrolux nel sud-ovest di Memphis.",
+      "dettagli": "Il Greater Memphis Chamber annunciò il progetto il 5 giugno 2024. Secondo il prospetto depositato da SpaceX alla SEC, il primo campus Colossus è indicato a 300 MW. A maggio 2026 xAI e Anthropic parlavano di oltre 300 MW e più di 220.000 GPU NVIDIA (H100, H200 e GB200).",
+      "data": "12 giu 2026",
+      "nc": false,
+      "src": {
+        "label": "Data Center Fact Check, 22 nov 2026",
+        "url": "https://datacenterfactcheck.org/articles/ai-training-colossus"
+      }
+    },
+    {
+      "id": "colossus-2",
+      "nome": "Colossus 2",
+      "operatore": "SpaceX (xAI)",
+      "luogo": "Whitehaven, Memphis, Tennessee (USA)",
+      "stato": "Operativo, in espansione",
+      "capacita": "430 MW online (220.000 processori)",
+      "breve": "Il secondo campus di Memphis: due cluster online e una nuova fase prevista con almeno altri 220.000 GB300.",
+      "dettagli": "Nel prospetto finale depositato alla SEC il 12 giugno 2026, SpaceX scrive di aver messo online il primo cluster di circa 110.000 processori GB200 (circa 210 MW) in 91 giorni e il secondo, di 110.000 GB300 (220 MW), in 64 giorni: 220.000 processori e 430 MW in tutto. La fase successiva, almeno 220.000 GB300 aggiuntivi e oltre 400 MW, è descritta come prevista e non risulta ancora online.",
+      "data": "12 giu 2026",
+      "nc": false,
+      "src": {
+        "label": "Data Center Fact Check, 22 nov 2026",
+        "url": "https://datacenterfactcheck.org/articles/ai-training-colossus"
+      }
+    },
+    {
+      "id": "southaven",
+      "nome": "Southaven: «Gun Range» e «Spam»",
+      "operatore": "SpaceX (xAI)",
+      "luogo": "Southaven, Mississippi (USA)",
+      "stato": "In costruzione",
+      "capacita": "420.000 GB300 previsti (dichiarazione di Musk)",
+      "breve": "Due nuovi data center su Tulane Road, accanto a Colossus 2 oltre il confine di Stato. A dicembre SpaceX ha comprato anche una fabbrica su Stanton Road.",
+      "dettagli": "Il 5 novembre 2026 Elon Musk ha confermato i due siti, soprannominati Gun Range (l'ex centro di addestramento di polizia e vigili del fuoco) e Spam (il vecchio stabilimento Hormel), con 420.000 chip NVIDIA GB300 e attivazione prevista a novembre per Gun Range e a dicembre per Spam. Non ho trovato una conferma successiva che siano entrati in funzione. Il 22 dicembre il Memphis Business Journal ha riferito che SpaceX ha acquistato per oltre 4,5 milioni di dollari la fabbrica Southwark di Stanton Road (atto registrato il 28 ottobre); SpaceX non ha detto a cosa servirà. Il sito di SpaceX indica un investimento previsto di oltre 90 miliardi di dollari nell'area di Memphis e Southaven e oltre un milione di GPU per Colossus 2.",
+      "data": "27 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "TeslaNorth, 27 dic 2026",
+        "url": "https://teslanorth.com/2026/12/27/spacex-southaven-mississippi-southwark-facility-acquisition/"
+      },
+      "altreFonti": [
+        {
+          "label": "U.S. Data Center News, 5 nov 2026",
+          "url": "https://datacenternewsusa.com/news/spacexai-gun-range-spam-southaven-data-centers"
+        }
+      ]
+    },
+    {
+      "id": "starmind",
+      "nome": "Starmind, data center in orbita",
+      "operatore": "SpaceX",
+      "luogo": "Orbita bassa terrestre (500–1.002 km)",
+      "stato": "Autorizzato",
+      "capacita": "Fino a 1 milione di satelliti",
+      "breve": "La costellazione di satelliti per il calcolo IA in orbita. La FCC l'ha autorizzata a novembre; NVIDIA e SpaceX hanno presentato il server pensato per questi satelliti.",
+      "dettagli": "In un ordine pubblicato il 25 novembre 2026 la FCC ha autorizzato SpaceX a costruire e gestire fino a 1 milione di satelliti «Starmind» (domanda del 30 gennaio 2026). SpaceX deve lanciare i primi entro il 25 novembre 2033, metà costellazione entro il 2038 e tutta entro il 2040; Musk ha detto di aspettarsi i primi lanci nel terzo trimestre del 2027. Il 1° dicembre 2026 NVIDIA ha presentato Kyber Galaxy, versione per lo spazio del server Vera Rubin NVL72 (72 GPU Rubin e 36 CPU Vera), progettata con SpaceX.",
+      "data": "25 nov 2026",
+      "nc": false,
+      "src": {
+        "label": "Spaceflight Now, 26 nov 2026",
+        "url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/"
+      },
+      "altreFonti": [
+        {
+          "label": "NVIDIA, 1 dic 2026",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+        }
+      ]
+    },
+    {
+      "id": "stargate-abilene",
+      "nome": "Stargate Abilene",
+      "operatore": "OpenAI / Oracle (Stargate)",
+      "luogo": "Abilene, Texas (USA)",
+      "stato": "Operativo",
+      "capacita": "455.000 GB200, 832 MW di carico IT",
+      "breve": "Il primo sito Stargate, sviluppato da Crusoe per Oracle. Oracle lo ha dichiarato completato in anticipo.",
+      "dettagli": "Durante la presentazione dei risultati del secondo trimestre fiscale 2027 (15 dicembre 2026), i dirigenti di Oracle hanno detto che il campus è pienamente operativo con 455.000 GPU GB200 su 832 MW di carico IT. La prima fase di due edifici era entrata in funzione a settembre 2025. Il campus conta otto edifici e 1,2 GW di capacità complessiva; Microsoft dovrebbe affittarne separatamente circa 900 MW, dopo che a marzo OpenAI e Oracle avevano rinunciato a espandere la propria quota.",
+      "data": "15 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "DCD, 15 dic 2026",
+        "url": "https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/"
+      }
+    },
+    {
+      "id": "stargate-frontier",
+      "nome": "Stargate Frontier",
+      "operatore": "OpenAI / Oracle (Stargate)",
+      "luogo": "Contea di Shackelford, Texas (USA)",
+      "stato": "In costruzione",
+      "capacita": "1,4 GW pianificati",
+      "breve": "Il campus Frontier di Vantage Data Centers per Oracle e OpenAI, alimentato anche da una centrale a gas sul posto.",
+      "dettagli": "Capacità pianificata di 1.400 MW. Il 19 novembre 2026 la Texas Commission on Environmental Quality ha autorizzato VoltaGrid ad ampliare la centrale a gas ABI-1 che alimenta il sito. Oracle ha detto il 15 dicembre che le GPU Vera Rubin cominceranno a essere installate a Shackelford a gennaio.",
+      "data": "15 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "DCD, 15 dic 2026",
+        "url": "https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/"
+      },
+      "altreFonti": [
+        {
+          "label": "Westside Construction Group, 1 dic 2026",
+          "url": "https://www.buildwcg.com/blog-posts/vantage-frontier-data-center-voltagrid-2-58-gw-power-plant-2026"
+        },
+        {
+          "label": "Compute Atlas, 22 dic 2026",
+          "url": "https://www.compute-atlas.com/facilities/vantage-frontier-shackelford-county-tx"
+        }
+      ]
+    },
+    {
+      "id": "stargate-milam",
+      "nome": "Stargate Milam County («Freebird»)",
+      "operatore": "OpenAI / SoftBank (Stargate)",
+      "luogo": "Burlington, contea di Milam, Texas (USA)",
+      "stato": "In costruzione",
+      "capacita": "1,2 GW pianificati",
+      "breve": "Campus costruito e gestito da SB Energy, società di SoftBank, con OpenAI come inquilino.",
+      "dettagli": "Secondo il documento S-1/A depositato da SB Energy a novembre 2026, i due edifici sono in costruzione in elevazione e nessuna capacità è ancora in funzione; il primo edificio dovrebbe essere pronto nel 2027 e il campus completato nel 2028. Le locazioni di 15 anni firmate da una controllata di OpenAI coprono circa 753 MW di capacità IT critica. Il 18 dicembre 2026 SB Energy ha annunciato di aver ottenuto 6,1 GW nelle classificazioni «Batch Zero» di ERCOT per i suoi campus in Texas.",
+      "data": "18 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "Data Center Census, 18 dic 2026",
+        "url": "https://datacentercensus.com/dc/stargate-milam-county-tx"
+      },
+      "altreFonti": [
+        {
+          "label": "SB Energy, 18 dic 2026",
+          "url": "https://sbenergy.com/sb-energy-ercot-batch-zero/"
+        }
+      ]
+    },
+    {
+      "id": "stargate-michigan",
+      "nome": "Stargate Michigan («The Barn»)",
+      "operatore": "OpenAI / Oracle (Stargate)",
+      "luogo": "Saline Township, Michigan (USA)",
+      "stato": "In costruzione",
+      "capacita": "Circa 1 GW",
+      "breve": "Il più grande data center del Michigan, sviluppato da Related Digital per Oracle e OpenAI.",
+      "dettagli": "Prima pietra posata il 1° giugno 2026. A dicembre 2026 i lavori proseguono: MLive ha pubblicato il 13 dicembre foto dal drone con decine di gru al lavoro. Oracle prevede che il sito di Saline cominci a ricevere le GPU nell'estate 2027.",
+      "data": "15 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "DCD, 15 dic 2026",
+        "url": "https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/"
+      },
+      "altreFonti": [
+        {
+          "label": "MLive, 13 dic 2026",
+          "url": "https://www.mlive.com/news/ann-arbor/2026/12/drone-shots-show-dozens-of-cranes-at-work-on-michigans-biggest-data-center.html"
+        },
+        {
+          "label": "Intelligence Disrupt, 20 nov 2026",
+          "url": "https://intelligencedisrupt.com/guides/stargate-data-centers"
+        }
+      ]
+    },
+    {
+      "id": "stargate-lighthouse",
+      "nome": "Stargate Lighthouse",
+      "operatore": "OpenAI / Oracle (Stargate)",
+      "luogo": "Port Washington, Wisconsin (USA)",
+      "stato": "In costruzione",
+      "capacita": "902 MW, 4 edifici",
+      "breve": "Campus di Vantage Data Centers per OpenAI e Oracle sulle rive del lago Michigan, con apertura prevista nel 2028.",
+      "dettagli": "Il 26 giugno 2026 Vantage ha completato la struttura portante del secondo edificio. Il campus occupa 672 acri e a pieno regime avrà 902 MW e 2,5 milioni di piedi quadrati in quattro edifici, con raffreddamento a liquido a circuito chiuso. Vantage mantiene l'obiettivo di apertura nel 2028. Il 2 dicembre 2026 la commissione del Wisconsin ha giudicato completa la domanda di connessione alla rete di Oracle.",
+      "data": "17 nov 2026",
+      "nc": false,
+      "src": {
+        "label": "The Heartland Post, 17 nov 2026",
+        "url": "https://heartlandpost.com/update-on-port-washingtons-lighthouse-data-center-campus/"
+      },
+      "altreFonti": [
+        {
+          "label": "DCD, 26 giu 2026",
+          "url": "https://www.datacenterdynamics.com/en/news/vantage-tops-out-second-building-at-openais-lighthouse-campus-in-wisconsin/"
+        }
+      ]
+    },
+    {
+      "id": "stargate-jupiter",
+      "nome": "Project Jupiter (Stargate New Mexico)",
+      "operatore": "OpenAI / Oracle (Stargate)",
+      "luogo": "Contea di Doña Ana, New Mexico (USA)",
+      "stato": "In costruzione, con nodi sui permessi",
+      "capacita": "Non pubblicata da OpenAI",
+      "breve": "Il sito Stargate del New Mexico, sviluppato con Oracle e STACK Infrastructure, alle prese con i permessi per il gasdotto e la generazione elettrica.",
+      "dettagli": "Il 15 dicembre 2026 il CEO di Oracle ha detto che l'azienda continua a lavorare con le autorità locali, statali e federali, che si aspettava l'approvazione FERC per il gasdotto a dicembre e che procede sia con la generazione sul posto sia con la rete. Il 10 novembre 2026 i commissari della contea di Doña Ana avevano autorizzato una seconda contestazione di inadempienza verso gli sviluppatori.",
+      "data": "15 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "DCD, 15 dic 2026",
+        "url": "https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/"
+      },
+      "altreFonti": [
+        {
+          "label": "Bernalillo Herald",
+          "url": "https://bernalilloherald.com/article/don-a-ana-county-sends-second-breach-notice-to-project-jupiter-developers/"
+        }
+      ]
+    },
+    {
+      "id": "meta-hyperion",
+      "nome": "Hyperion",
+      "operatore": "Meta",
+      "luogo": "Richland Parish, Louisiana (USA)",
+      "stato": "In costruzione",
+      "capacita": "Fino a 5 GW",
+      "breve": "Il grande campus di Meta in Louisiana. A dicembre i regolatori hanno approvato sette nuove centrali a gas per alimentarlo.",
+      "dettagli": "Il 16 dicembre 2026 la Louisiana Public Service Commission ha approvato sette centrali a gas di Entergy Louisiana, per circa 5,2 GW complessivi e un costo stimato di 15 miliardi di dollari, che si aggiungono alle tre già approvate. Secondo Entergy, Meta coprirà l'intero costo delle centrali. Meta aveva annunciato Hyperion a fine 2024 e a luglio 2026 ha detto che ne avrebbe più che raddoppiato la capacità, fino a 5 GW.",
+      "data": "17 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "DCD, 17 dic 2026",
+        "url": "https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/"
+      }
+    },
+    {
+      "id": "meta-prometheus",
+      "nome": "Prometheus",
+      "operatore": "Meta",
+      "luogo": "New Albany, Ohio (USA)",
+      "stato": "Operativo, in espansione",
+      "capacita": "Previsto fino a 1 GW e circa un milione di GPU",
+      "breve": "Un ex data center tradizionale di Facebook trasformato nella prima fase del supercluster IA di Meta.",
+      "dettagli": "Il 23 ottobre 2026 Meta ha spiegato che la prima fase di Prometheus è attiva ed è già stata usata per addestrare i modelli Muse. Il sito ospita centinaia di migliaia di GPU in più edifici collegati, con chip NVIDIA GB200 e GB300 e Vera Rubin «in arrivo». A pieno regime è previsto circa un milione di GPU distribuite.",
+      "data": "23 ott 2026",
+      "nc": false,
+      "src": {
+        "label": "DCD, 23 ott 2026",
+        "url": "https://www.datacenterdynamics.com/en/news/meta-details-ohio-prometheus-data-center-campus-with-first-phase-live/"
+      }
+    },
+    {
+      "id": "microsoft-fairwater-wi",
+      "nome": "Fairwater Wisconsin",
+      "operatore": "Microsoft",
+      "luogo": "Mount Pleasant, Wisconsin (USA)",
+      "stato": "Operativo, in espansione",
+      "capacita": "Campus verso circa 2 GW entro il 2028",
+      "breve": "Il campus IA di Microsoft in Wisconsin, presentato come il data center IA più potente al mondo. Il primo edificio è completo da giugno.",
+      "dettagli": "Secondo Microsoft, le apparecchiature sono state avviate ad aprile 2026 e il primo edificio è stato completato ed è pienamente operativo dal 23 giugno 2026; il campus è progettato per collegare centinaia di migliaia di GPU NVIDIA GB200 in un unico cluster. Il 23 dicembre 2026 Wisconsin Watch ha riferito che la FERC ha approvato il piano della American Transmission Company per addebitare a Microsoft gli interventi sulla rete necessari al campus.",
+      "data": "23 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "Wisconsin Watch, 23 dic 2026",
+        "url": "https://wisconsinwatch.org/2026/12/federal-regulators-approve-wisconsin-utilitys-plan-to-bill-microsoft-for-data-center-grid-upgrades"
+      },
+      "altreFonti": [
+        {
+          "label": "AI Compute Tracker",
+          "url": "https://aicomputetracker.com/buildout/microsoft-fairwater-wi/"
+        }
+      ]
+    },
+    {
+      "id": "amazon-rainier",
+      "nome": "Project Rainier",
+      "operatore": "Amazon (AWS)",
+      "luogo": "New Carlisle, Indiana (USA)",
+      "stato": "Operativo in parte, in costruzione",
+      "capacita": "32 edifici previsti",
+      "breve": "Il complesso IA di Amazon in Indiana, usato per addestrare i modelli di Anthropic.",
+      "dettagli": "Il 9 novembre 2026 AWS ha detto che i sette edifici completati del campus nord sono operativi e hanno iniziato a costruire, addestrare e far girare i modelli di Anthropic; gli altri due sono attesi nella prima metà del 2027. Nel campus sud otto edifici su nove erano attesi operativi nelle settimane successive e l'ultimo a inizio 2027. Metà dei 32 edifici totali è stata costruita o è in costruzione.",
+      "data": "9 nov 2026",
+      "nc": false,
+      "src": {
+        "label": "InkFreeNews / South Bend Tribune, 9 nov 2026",
+        "url": "https://www.inkfreenews.com/2026/11/09/amazon-to-begin-construction-on-final-st-joseph-county-data-center-campus/"
+      }
+    },
+    {
+      "id": "amazon-salem",
+      "nome": "Campus AWS di Salem Township",
+      "operatore": "Amazon (AWS)",
+      "luogo": "Salem Township, Pennsylvania (USA)",
+      "stato": "Approvato a livello locale",
+      "capacita": "Non indicata nell'accordo",
+      "breve": "Il campus di Amazon accanto alla centrale nucleare di Susquehanna, uno dei siti coperti dagli accordi vincolanti con lo Stato.",
+      "dettagli": "Il 4 dicembre 2026 il Dipartimento per la protezione ambientale della Pennsylvania ha firmato accordi vincolanti con Amazon Data Services per i progetti di Falls Township, Kline Township e Salem Township, e con QTS per un altro progetto a Salem Township. Tutti e quattro i siti hanno già le approvazioni locali. Amazon si impegna a versare 300 milioni di dollari per aiutare a ridurre i costi dell'elettricità dei clienti PECO e PPL.",
+      "data": "4 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "Pennsylvania DEP, 4 dic 2026",
+        "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts"
+      }
+    },
+    {
+      "id": "google-wyoming",
+      "nome": "Primo data center Google in Wyoming",
+      "operatore": "Google",
+      "luogo": "Contea di Laramie, Wyoming (USA)",
+      "stato": "Annunciato",
+      "capacita": "Investimento di 17 miliardi di dollari",
+      "breve": "Google costruirà il suo primo data center in Wyoming insieme a Tallgrass Energy, Black Hills Energy, AEP e Related Digital.",
+      "dettagli": "Annunciato il 5 novembre 2026: investimento a lungo termine di 17 miliardi di dollari. Google indica l'uso di celle a combustibile e cattura del carbonio e il raffreddamento ad aria per limitare il consumo d'acqua, e dice che pagherà il 100% dell'energia.",
+      "data": "5 nov 2026",
+      "nc": false,
+      "src": {
+        "label": "Google, 5 nov 2026",
+        "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/wyoming-data-center/"
+      }
+    },
+    {
+      "id": "coreweave-ellisville",
+      "nome": "Data center CoreWeave di Ellisville",
+      "operatore": "CoreWeave",
+      "luogo": "Ellisville, Mississippi (USA)",
+      "stato": "Annunciato",
+      "capacita": "140 MW",
+      "breve": "Nuovo data center IA di CoreWeave nel South Industrial Site della contea di Jones, con un investimento fino a 6,1 miliardi di dollari.",
+      "dettagli": "Il progetto è stato annunciato dall'ufficio del governatore del Mississippi Tate Reeves il 21 dicembre 2026. Sono previsti 40 posti di lavoro a tempo pieno e 1.100 durante il picco dei lavori; CoreWeave userà il raffreddamento a circuito chiuso. I tempi di costruzione non sono stati comunicati.",
+      "data": "23 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "DCD, 23 dic 2026",
+        "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/"
+      }
+    }
+  ],
+  "accordi": [
+    {
+      "id": "stargate-jv",
+      "titolo": "Nasce il progetto Stargate",
+      "parti": "OpenAI, SoftBank, Oracle, MGX",
+      "categoria": "Joint venture",
+      "valore": "500 miliardi di dollari in quattro anni",
+      "breve": "Nuova società per costruire infrastrutture IA per OpenAI negli Stati Uniti, con 100 miliardi da impiegare subito.",
+      "dettagli": "I finanziatori iniziali sono SoftBank, OpenAI, Oracle e MGX. SoftBank ha la responsabilità finanziaria e OpenAI quella operativa; Masayoshi Son è presidente. Partner tecnologici iniziali: Arm, Microsoft, NVIDIA, Oracle e OpenAI.",
+      "data": "21 gen 2025",
+      "nc": false,
+      "src": {
+        "label": "OpenAI, 21 gen 2025",
+        "url": "https://openai.com/index/announcing-the-stargate-project/"
+      }
+    },
+    {
+      "id": "openai-oracle-4-5gw",
+      "titolo": "OpenAI e Oracle: altri 4,5 GW per Stargate",
+      "parti": "OpenAI, Oracle",
+      "categoria": "Calcolo e Cloud",
+      "valore": "4,5 GW aggiuntivi, oltre 5 GW in tutto",
+      "breve": "Accordo per sviluppare 4,5 gigawatt di nuova capacità Stargate negli Stati Uniti.",
+      "dettagli": "Insieme al sito di Abilene, la capacità Stargate in sviluppo supera i 5 GW, per oltre 2 milioni di chip.",
+      "data": "22 lug 2025",
+      "nc": false,
+      "src": {
+        "label": "OpenAI, 22 lug 2025",
+        "url": "https://openai.com/index/stargate-advances-with-partnership-with-oracle/"
+      }
+    },
+    {
+      "id": "openai-nvidia-10gw",
+      "titolo": "OpenAI e NVIDIA: almeno 10 GW di sistemi NVIDIA",
+      "parti": "OpenAI, NVIDIA",
+      "categoria": "Chip e Hardware",
+      "valore": "Almeno 10 GW; NVIDIA intende investire fino a 100 miliardi di dollari",
+      "breve": "Lettera d'intenti per una partnership strategica su almeno 10 gigawatt di sistemi NVIDIA.",
+      "dettagli": "È una lettera d'intenti. NVIDIA intende investire fino a 100 miliardi di dollari in OpenAI, in modo progressivo man mano che ogni gigawatt viene installato. La prima fase, da 1 GW sulla piattaforma Vera Rubin, era prevista nella seconda metà del 2026.",
+      "data": "22 set 2025",
+      "nc": false,
+      "src": {
+        "label": "OpenAI, 22 set 2025",
+        "url": "https://openai.com/index/openai-nvidia-systems-partnership/"
+      }
+    },
+    {
+      "id": "coreweave-openai",
+      "titolo": "CoreWeave amplia l'accordo con OpenAI",
+      "parti": "CoreWeave, OpenAI",
+      "categoria": "Calcolo e Cloud",
+      "valore": "Fino a 6,5 miliardi di dollari; circa 22,4 miliardi in tutto",
+      "breve": "Nuovo contratto fino a 6,5 miliardi di dollari per addestrare i modelli di nuova generazione di OpenAI.",
+      "dettagli": "Dopo l'accordo iniziale fino a 11,9 miliardi di marzo 2025 e l'ampliamento fino a 4 miliardi di maggio 2025, il valore complessivo dei contratti con OpenAI sale a circa 22,4 miliardi di dollari.",
+      "data": "25 set 2025",
+      "nc": false,
+      "src": {
+        "label": "CoreWeave, 25 set 2025",
+        "url": "https://www.coreweave.com/news/coreweave-expands-agreement-with-openai-by-up-to-6-5b"
+      }
+    },
+    {
+      "id": "microsoft-openai",
+      "titolo": "Nuovo accordo Microsoft–OpenAI",
+      "parti": "Microsoft, OpenAI",
+      "categoria": "Calcolo e Cloud",
+      "valore": "250 miliardi di dollari di servizi Azure aggiuntivi",
+      "breve": "Nuovo accordo definitivo: OpenAI si impegna ad acquistare altri 250 miliardi di dollari di servizi Azure.",
+      "dettagli": "Dopo la ricapitalizzazione, Microsoft detiene una partecipazione in OpenAI Group PBC di circa 135 miliardi di dollari, pari a circa il 27%. Microsoft non ha più il diritto di prelazione come fornitore di calcolo di OpenAI.",
+      "data": "28 ott 2025",
+      "nc": false,
+      "src": {
+        "label": "Microsoft, 28 ott 2025",
+        "url": "https://blogs.microsoft.com/blog/2025/10/28/the-next-chapter-of-the-microsoft-openai-partnership/"
+      }
+    },
+    {
+      "id": "openai-aws",
+      "titolo": "OpenAI e AWS: accordo cloud da 38 miliardi",
+      "parti": "OpenAI, Amazon (AWS)",
+      "categoria": "Calcolo e Cloud",
+      "valore": "38 miliardi di dollari in sette anni",
+      "breve": "Partnership pluriennale con cui OpenAI usa l'infrastruttura AWS, con centinaia di migliaia di GPU NVIDIA.",
+      "dettagli": "OpenAI accede a cluster di GPU NVIDIA GB200 e GB300 su EC2 UltraServers. Tutta la capacità era prevista entro la fine del 2026, con possibilità di espansione nel 2027 e oltre.",
+      "data": "3 nov 2025",
+      "nc": false,
+      "src": {
+        "label": "AWS, 3 nov 2025",
+        "url": "https://www.aboutamazon.com/news/aws/aws-open-ai-workloads-compute-infrastructure"
+      }
+    },
+    {
+      "id": "microsoft-constellation",
+      "titolo": "Microsoft e Constellation: riavvio di Three Mile Island",
+      "parti": "Microsoft, Constellation Energy",
+      "categoria": "Energia",
+      "valore": "Contratto ventennale, circa 835 MW",
+      "breve": "Il più grande contratto di fornitura mai firmato da Constellation, che permette di riavviare l'Unità 1 di Three Mile Island.",
+      "dettagli": "L'impianto, ribattezzato Crane Clean Energy Center, era stato chiuso nel 2019. Il riavvio aggiunge circa 835 MW alla rete ed era previsto per il 2028.",
+      "data": "20 set 2024",
+      "nc": false,
+      "src": {
+        "label": "Constellation, 20 set 2024",
+        "url": "https://www.constellationenergy.com/news/2024/Constellation-to-Launch-Crane-Clean-Energy-Center-Restoring-Jobs-and-Carbon-Free-Power-to-The-Grid.html"
+      }
+    },
+    {
+      "id": "amazon-talen",
+      "titolo": "Amazon e Talen: 1.920 MW dal nucleare di Susquehanna",
+      "parti": "Amazon (AWS), Talen Energy",
+      "categoria": "Energia",
+      "valore": "1.920 MWe fino al 2042",
+      "breve": "Nuovo contratto di fornitura a lungo termine dalla centrale nucleare di Susquehanna per i data center AWS.",
+      "dettagli": "La fornitura crescerà nel tempo fino al volume pieno entro il 2032 e durerà fino al 2042, con opzioni di proroga. Le due aziende valuteranno anche piccoli reattori modulari e aumenti di potenza della centrale.",
+      "data": "12 giu 2025",
+      "nc": false,
+      "src": {
+        "label": "World Nuclear News, 12 giu 2025",
+        "url": "https://www.world-nuclear-news.org/articles/new-supply-agreement-expands-talen-amazon-partnership"
+      }
+    },
+    {
+      "id": "google-kairos",
+      "titolo": "Google e Kairos Power: piccoli reattori modulari",
+      "parti": "Google, Kairos Power",
+      "categoria": "Energia",
+      "valore": "Fino a 500 MW",
+      "breve": "Primo accordo aziendale per acquistare elettricità da piccoli reattori modulari avanzati ancora in sviluppo.",
+      "dettagli": "Google acquisterà energia da più reattori costruiti entro il 2035; Kairos puntava ad avere il primo piccolo reattore modulare in funzione entro il 2030.",
+      "data": "14 ott 2024",
+      "nc": false,
+      "src": {
+        "label": "The Verge, 15 ott 2024",
+        "url": "https://www.theverge.com/2024/10/15/24270645/google-nuclear-energy-deal-small-modular-reactor-kairos"
+      }
+    },
+    {
+      "id": "google-constellation",
+      "titolo": "Google e Constellation: 890 MW da potenziamenti nucleari",
+      "parti": "Google, Constellation Energy",
+      "categoria": "Energia",
+      "valore": "890 MW, contratto di fornitura",
+      "breve": "Collaborazione per aggiungere 890 MW di capacità nucleare alla rete PJM potenziando 11 reattori esistenti.",
+      "dettagli": "Gli interventi riguardano sei centrali nucleari in Illinois, Pennsylvania e New Jersey e saranno completati entro la fine del 2032. Con questo accordo Google supera 1,5 GW di nuova capacità nucleare resa possibile da potenziamenti e riavvii.",
+      "data": "6 ott 2026",
+      "nc": false,
+      "src": {
+        "label": "Google, 6 ott 2026",
+        "url": "https://blog.google/company-news/why-were-backing-americas-existing-nuclear-plants/"
+      }
+    },
+    {
+      "id": "meta-nucleare",
+      "titolo": "Meta: fino a 6,6 GW di nucleare con Vistra, TerraPower e Oklo",
+      "parti": "Meta, Vistra, TerraPower, Oklo",
+      "categoria": "Energia",
+      "valore": "Fino a 6,6 GW entro il 2035",
+      "breve": "Accordi per energia da centrali esistenti, potenziamenti e nuovi reattori avanzati, tutti destinati alla regione PJM.",
+      "dettagli": "Con Vistra, contratti ventennali per oltre 2,1 GW da Beaver Valley, Perry e Davis-Besse, più potenziamenti in Ohio. Con TerraPower, fondi per due reattori Natrium da 345 MW (non prima del 2032) e diritti su altri sei. Con Oklo, un campus fino a 1,2 GW nella contea di Pike, in Ohio.",
+      "data": "9 gen 2026",
+      "nc": false,
+      "src": {
+        "label": "Utility Dive, 9 gen 2026",
+        "url": "https://www.utilitydive.com/news/meta-nuclear-deal-oklo-vistra-terrapower-ai-data-centers/809215/"
+      }
+    },
+    {
+      "id": "amazon-vistra-beaver-valley",
+      "titolo": "Amazon e Vistra: tutta Beaver Valley e nuovi reattori",
+      "parti": "Amazon, Vistra, X-energy",
+      "categoria": "Energia",
+      "valore": "1.872 MW per 20 anni; progetto da 960 MW",
+      "breve": "Contratto ventennale per l'intera capacità della centrale nucleare di Beaver Valley e accordo per studiare 12 piccoli reattori Xe-100.",
+      "dettagli": "La fornitura parte il 1° gennaio 2027 e arriva alla piena capacità entro il 1° gennaio 2029. X-energy e Vistra hanno firmato un accordo di sviluppo congiunto per un impianto avanzato da 960 MW (12 reattori Xe-100); Amazon cofinanzia gli studi e, se la fattibilità sarà confermata, firmerebbe un contratto a lungo termine per l'energia dei nuovi reattori.",
+      "data": "21 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "POWER Magazine, 21 dic 2026",
+        "url": "https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley/"
+      }
+    },
+    {
+      "id": "spacex-xai",
+      "titolo": "SpaceX acquisisce xAI",
+      "parti": "SpaceX, xAI",
+      "categoria": "Joint venture",
+      "valore": "Non indicato nell'annuncio",
+      "breve": "SpaceX acquisisce xAI (che possiede anche X), riunendo razzi, internet satellitare e intelligenza artificiale.",
+      "dettagli": "Nell'annuncio Musk spiega che i data center a terra non basteranno alla domanda di elettricità dell'IA e che nel lungo periodo il calcolo IA dovrà spostarsi nello spazio.",
+      "data": "2 feb 2026",
+      "nc": false,
+      "src": {
+        "label": "The Verge, 2 feb 2026",
+        "url": "https://www.theverge.com/tech/872619/elon-musk-merges-spacex-with-xai-and-x"
+      }
+    },
+    {
+      "id": "spacex-anthropic",
+      "titolo": "Anthropic compra capacità di calcolo da Colossus",
+      "parti": "SpaceX (xAI), Anthropic",
+      "categoria": "Calcolo e Cloud",
+      "valore": "Circa 1,25 miliardi di dollari al mese",
+      "breve": "Contratti per servizi di calcolo sui cluster Colossus e Colossus II, fino a maggio 2029.",
+      "dettagli": "L'accordo è emerso dai documenti per la quotazione di SpaceX, che ha aggiunto di poter firmare in futuro altri contratti di capacità di calcolo con terzi.",
+      "data": "mag 2026",
+      "nc": false,
+      "src": {
+        "label": "Network World, 22 mag 2026",
+        "url": "https://www.networkworld.com/article/4176194/xai-anthropic-deal-signals-the-rise-of-ai-compute-as-a-standalone-business.html"
+      }
+    },
+    {
+      "id": "nvidia-spacex-kyber",
+      "titolo": "NVIDIA e SpaceX: Kyber Galaxy per i data center in orbita",
+      "parti": "NVIDIA, SpaceX",
+      "categoria": "Chip e Hardware",
+      "valore": "Non indicato",
+      "breve": "Piattaforma di calcolo per lo spazio, con il server Kyber Galaxy (Vera Rubin NVL72) progettato insieme a SpaceX.",
+      "dettagli": "Annunciata al GTC di Washington. La collaborazione definirà un'architettura di riferimento per sistemi NVIDIA qualificati per lo spazio, destinata anche ai satelliti Starmind.",
+      "data": "1 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "NVIDIA, 1 dic 2026",
+        "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+      }
+    }
+  ]
+}
