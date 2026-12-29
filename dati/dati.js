@@ -219,14 +219,20 @@
       build: function () {
         var t = D.starlink.missioni.perAnno, ts = D.starlink.missioni.perAnnoConStarship || [], ss = {};
         ts.forEach(function (x) { ss[x.anno] = x.valore; });
-        var extra = t.map(function (x) { var v = ss[x.anno]; return v != null && x.valore != null && v > x.valore ? v - x.valore : null; });
-        var ds = [{ label: "Falcon 9", data: t.map(function (x) { return x.valore; }), backgroundColor: alpha(C.lanci, .75), borderRadius: 6 }];
+        // Missioni Starlink con Starship contate dall'elenco lanci (tipologia Starlink, vettore Starship).
+        var sh = {};
+        Object.keys(D.lanci || {}).forEach(function (y) { (D.lanci[y] || []).forEach(function (l) { if (l.tipologia === "Starlink" && /starship/i.test(l.vettore || "")) sh[y] = (sh[y] || 0) + 1; }); });
+        var tot = t.map(function (x) { var v = ss[x.anno]; return Math.max(x.valore || 0, v || 0); });
+        var extra = t.map(function (x, i) { var n = sh[String(x.anno)]; if (n) return n; var v = ss[x.anno]; return v != null && x.valore != null && v > x.valore ? v - x.valore : null; });
+        var f9 = t.map(function (x, i) { return x.valore == null ? null : tot[i] - (extra[i] || 0); });
+        ss = {}; t.forEach(function (x, i) { ss[x.anno] = tot[i]; });
+        var ds = [{ label: "Falcon 9", data: f9, backgroundColor: alpha(C.lanci, .75), borderRadius: 6 }];
         var conS = extra.some(function (v) { return v; });
         if (conS) ds.push({ label: "Starship", data: extra, backgroundColor: C.test, borderRadius: 6 });
-        var note = t.filter(function (x, i) { return extra[i]; }).map(function (x) { return x.anno + ": " + nf(x.valore) + " con Falcon 9, " + nf(ss[x.anno]) + " contando anche Starship"; });
+        var note = t.filter(function (x, i) { return extra[i]; }).map(function (x) { return x.anno + ": " + nf(f9[t.indexOf(x)]) + " con Falcon 9, " + nf(ss[x.anno]) + " contando anche Starship"; });
         return { type: "bar", labels: t.map(function (x) { return String(x.anno); }), datasets: ds,
           opts: { scales: { x: { stacked: true }, y: { stacked: true } }, plugins: { legend: { display: conS } } },
-          nota: note.length ? note.join("; ") + " (righe «Totale Falcon 9» e «Totale Falcon 9 + Starship»)." : "" };
+          nota: note.length ? note.join("; ") + "." : "" };
       } },
 
     { id: "booster", tab: "falcon9", title: "Riutilizzo booster Falcon 9: voli e atterraggi per booster", sub: "Ordinati per numero di voli · colori = luogo di atterraggio", wide: true, tall: true,
