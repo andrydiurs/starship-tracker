@@ -1,5 +1,5 @@
 {
-  "ultimoAggiornamento": "30 dic 2026, 08:31",
+  "ultimoAggiornamento": "30 dic 2026, 13:27",
   "intro": "I grandi cantieri delle infrastrutture per l'intelligenza artificiale e gli accordi stipulati per energia, calcolo, chip e joint venture. Ogni voce ha data e fonte; le voci «non confermato» vengono da fonti non ufficiali.",
   "cantieri": [
     {
@@ -76,18 +76,22 @@
       "id": "starmind",
       "nome": "Starmind, data center in orbita",
       "operatore": "SpaceX",
-      "luogo": "Orbita bassa terrestre (500–1.002 km)",
+      "luogo": "Orbita bassa terrestre (500–2.000 km)",
       "stato": "Autorizzato",
       "capacita": "Fino a 1 milione di satelliti",
-      "breve": "La costellazione di satelliti per il calcolo IA in orbita. La FCC l'ha autorizzata a novembre; NVIDIA e SpaceX hanno presentato il server pensato per questi satelliti.",
-      "dettagli": "In un ordine pubblicato il 25 novembre 2026 la FCC ha autorizzato SpaceX a costruire e gestire fino a 1 milione di satelliti «Starmind» (domanda del 30 gennaio 2026). SpaceX deve lanciare i primi entro il 25 novembre 2033, metà costellazione entro il 2038 e tutta entro il 2040; Musk ha detto di aspettarsi i primi lanci nel terzo trimestre del 2027. Il 1° dicembre 2026 NVIDIA ha presentato Kyber Galaxy, versione per lo spazio del server Vera Rubin NVL72 (72 GPU Rubin e 36 CPU Vera), progettata con SpaceX.",
-      "data": "25 nov 2026",
+      "breve": "La costellazione di satelliti per il calcolo IA in orbita. Con un ordine pubblicato il 28 dicembre 2026, la FCC ha portato a 2.000 km la quota massima autorizzata.",
+      "dettagli": "In un ordine pubblicato il 25 novembre 2026 la FCC ha autorizzato SpaceX a costruire e gestire fino a 1 milione di satelliti «Starmind» (domanda del 30 gennaio 2026). SpaceX deve lanciare i primi entro il 25 novembre 2033, metà costellazione entro il 2038 e tutta entro il 2040; Musk ha detto di aspettarsi i primi lanci nel terzo trimestre del 2027. Il 1° dicembre 2026 NVIDIA ha presentato Kyber Galaxy, versione per lo spazio del server Vera Rubin NVL72 (72 GPU Rubin e 36 CPU Vera), progettata con SpaceX. Nel nuovo ordine del 28 dicembre 2026 la FCC ha esteso da 1.002 a 2.000 km la quota massima delle orbite autorizzate. Le quote operative previste restano tra 550 e 1.002 km: prima di dispiegare satelliti al di fuori di questi parametri, SpaceX deve comunicare alla FCC le nuove quote e inclinazioni. A partire dal 2033, il mancato rispetto delle scadenze di dispiegamento comporta la revoca parziale dell'autorizzazione.",
+      "data": "28 dic 2026",
       "nc": false,
       "src": {
         "label": "Spaceflight Now, 26 nov 2026",
         "url": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/"
       },
       "altreFonti": [
+        {
+          "label": "FCC, 28 dic 2026",
+          "url": "https://docs.fcc.gov/public/attachments/DA-26-1384A1.pdf"
+        },
         {
           "label": "NVIDIA, 1 dic 2026",
           "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
