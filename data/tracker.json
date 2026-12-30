@@ -1,5 +1,5 @@
 {
-  "ULTIMO_AGGIORNAMENTO": "29 dic 2026, 08:40",
+  "ULTIMO_AGGIORNAMENTO": "30 dic 2026, 08:40",
   "PROSSIMO_VOLO": {
     "volo": "Flight 16",
     "veicoli": "Super Heavy B23 + Ship 43",
@@ -243,6 +243,86 @@
     }
   },
   "NEWS": [
+    {
+      "data": "29 dic",
+      "sez": "Prototipi",
+      "testo": "Ship 40 è in demolizione nella Gigabay. La sezione di coda è stata tagliata, messa sullo stand di trasporto ed è uscita dalla Gigabay; uno stand ad anelli è entrato per sostenere il resto del veicolo durante il taglio. Conferma lo smantellamento, che il 16 dic era solo un possibile inizio (Erik Fraser/NSF, Lewis Knaggs, VickiCocks15). Che la coda sia stata portata al rocket garden è non confermato (un solo account).",
+      "breve": "Ship 40 in demolizione nella Gigabay: la coda tagliata è uscita",
+      "src": {
+        "label": "Erik Fraser/NSF, 29 dic",
+        "url": "https://x.com/efraser77/status/2137959529581347041"
+      }
+    },
+    {
+      "data": "29 dic",
+      "sez": "Test",
+      "testo": "McGregor: sul banco verticale un Raptor si è acceso alle 18:51 ora di Roma per 95 secondi e di nuovo alle 20:33 per 105 secondi. Sul banco Raptor North un motore si è acceso alle 19:08 per 130 secondi, poi si è rispento e si è riacceso alle 19:10 per 37 secondi. Registro della diretta McGregor di NASASpaceflight ripreso da Starship Desk; seriale del motore ed esito non indicati.",
+      "breve": "McGregor: accensioni Raptor da 95 s, 130 s + 37 s e 105 s (29 dic)",
+      "src": {
+        "label": "Starship Desk, McGregor",
+        "url": "https://starshipdesk.com/s/mcgregor-raptor/"
+      }
+    },
+    {
+      "data": "29 dic",
+      "sez": "Cantieri",
+      "testo": "Pad 1, Starbase: @RGVaerialphotos ha pubblicato una foto del Pad 1 e scrive che i flame bucket potrebbero essere portati al pad nei prossimi giorni. È una previsione, non un trasferimento già avvenuto.",
+      "breve": "Pad 1: i flame bucket potrebbero arrivare nei prossimi giorni (RGV)",
+      "src": {
+        "label": "@RGVaerialphotos, 29 dic",
+        "url": "https://x.com/RGVaerialphotos/status/2137805828988264614"
+      }
+    },
+    {
+      "data": "29-30 dic",
+      "sez": "Cantieri",
+      "testo": "Strada SH4, Starbase: @LabPadre segnala un nuovo ritardo stradale sulla Texas State Highway 4, dalle 23:59 del 29 dic alle 04:00 del 30 dic CST (dalle 06:59 alle 11:00 del 30 dic, ora di Roma), indicato come «Production to Pad».",
+      "breve": "SH4: ritardo stradale «Production to Pad» nella notte tra 29 e 30 dic",
+      "src": {
+        "label": "@LabPadre, 29 dic",
+        "url": "https://x.com/LabPadre/status/2137913570427887736"
+      }
+    },
+    {
+      "data": "30 dic",
+      "sez": "Prototipi",
+      "testo": "Nella notte (ora di Roma) la sezione A3:4 di Ship 47, in costruzione, è entrata in Mega Bay 1. Non confermato: unica fonte non ufficiale, VickiCocks15.",
+      "breve": "Ship 47: la sezione A3:4 entra in Mega Bay 1 (nc)",
+      "src": {
+        "label": "@VickiCocks15, 30 dic (non confermato)",
+        "url": "https://x.com/VickiCocks15/status/2138071376393072742"
+      }
+    },
+    {
+      "data": "29 dic",
+      "sez": "Prototipi",
+      "testo": "Secondo lo Starship Program Super Spreadsheet è iniziato lo stacking del nosecone e della sezione payload di Ship 49. Non confermato: fonte comunitaria; una foto dello stesso giorno mostra un nosecone «possibile S49» impilato sulla payload bay in Starfactory.",
+      "breve": "Ship 49: iniziato lo stacking di nosecone e payload (nc)",
+      "src": {
+        "label": "Starship Desk, S49 (non confermato)",
+        "url": "https://starshipdesk.com/v/S49/"
+      }
+    },
+    {
+      "data": "29 dic",
+      "sez": "Prototipi",
+      "testo": "Recupero dei detriti di Booster 22 nel Golfo: @mcrs987 scrive che il giorno prima erano in corso tagli con uno scalpello a caduta, sulla pelle del serbatoio in eccesso e forse sul transfer tube, e che il 29 dic le gru erano posizionate sopra il relitto per sollevare la sezione di poppa. Non confermato: resoconto non ufficiale, il sollevamento non è descritto come avvenuto.",
+      "breve": "B22: gru pronte a sollevare la poppa del relitto nel Golfo (nc)",
+      "src": {
+        "label": "@mcrs987, 29 dic (non confermato)",
+        "url": "https://x.com/mcrs987/status/2137997167381926034"
+      }
+    },
+    {
+      "data": "30 dic",
+      "sez": "Prototipi",
+      "testo": "A Massey's prosegue la demolizione dell'articolo di prova S43.1: è stato agganciato un bilancino per sostenere il pezzo mentre si prepara la rimozione della sezione restante del serbatoio di prova del nosecone. Non confermato: unica fonte non ufficiale, VickiCocks15. S43.1 non è un veicolo di volo.",
+      "breve": "Massey's: prosegue la demolizione dell'articolo di prova S43.1 (nc)",
+      "src": {
+        "label": "@VickiCocks15, 30 dic (non confermato)",
+        "url": "https://x.com/VickiCocks15/status/2138073877658194396"
+      }
+    },
     {
       "data": "28 dic",
       "sez": "Cantieri",
@@ -2357,10 +2437,10 @@
     }
   ],
   "IN_BREVE": {
-    "siti": "28 dic: Starbase Louisiana, avviso USACE MVN-2026-00521-SGG sulla domanda di permesso di SpaceX per un molo sul Golfo e il dragaggio dei canali; commenti fino al 27 gen 2027. È una richiesta di autorizzazione, non l'avvio dei lavori. 28 dic: Massey's, scavi rettangolari nella foto aerea, possibile nuova flame trench (nc); sito di produzione, RGV scrive che le Mega Bay verranno demolite per l'espansione delle Gigabay (nc). 27 dic: Pad 1, flame diverter e launch mount ancora in lavorazione al lotto Sanchez nella foto riferita al 23 dic (RGV). 26 dic: Gigabay di Starbase, video «The Final Update» di @ENNEPS: porte chiuse e ultime gru a ponte rimosse, fase di costruzione chiusa; allestimento interno ancora per molti mesi, due ship all'interno. 24 dic: Pad 2, chopsticks riabbassati nel pomeriggio (ora locale), forse per il vento; Launch Mount Service Structure non risulta installata (nc). 23 dic: Pad 1, Deluge Apex Manifold portato al complesso di lancio da Sanchez (nc); Pad 2 libero dopo il Flight 16. 17 dic: LC-39A, B24 sollevato dai chopsticks sull'OLM Starship, primo veicolo sul mount; primo rifornimento previsto il 18 dic. Gigabay, consegnata una gru a ponte (nc). 18 dic: chiusure produzione-pad sulla SH4. 17 dic: Pad 2, test completo del deluge nella notte, con cicli di lancio e cattura (Fraser/NSF); LC-39A, Booster 24 in viaggio dalla Gigabay verso il pad dalle 06:55 ora di Roma per le prove di rifornimento (NSF). 16 dic: SpaceX, primo caricamento di propellente sul nuovo pad 39A durante i test di B24; Starbase Louisiana, permessi fase 1 attesi a feb 2027, primo lancio 2029 (Shotwell). 15 dic: Starbase annette quasi 400 acri. 16 dic: Massey's, piccolo incendio la sera del 15 dic (ora locale), non collegato al veicolo né al test secondo SpaceX; spento, nessun ferito; causa e zona non confermate. 15 dic: sito «444» in rapida crescita (RGV). 8 dic: Pad 2, deluge Apex, collettore di scarico danneggiato dal test del 5 dic; gruppo da sostituire, ricambi in preparazione (CSI_Starbase, nc). 5 dic: LC-39A torre completata, nessun veicolo (nc). 5 dic: Pad 1 in posa pareti flame trench, launch mount e flame diverter ancora a Sanchez (nc). 1 dic: LC-39A test torre senza veicolo (nc). 26 nov: Gigabay, rimossa l'ultima gru (nc). 2 dic: supporto di trasporto per Ship rientrato dalla Florida al sito di produzione (nc). 1 dic: Pad 1 in avanzamento, OLM e flame diverter ancora a Sanchez; sito «444» in rapida crescita (nc); wobble del LOX BQD in retrazione (nc); NSF sull'aumento della cadenza produttiva. 30 nov: flyover di Starbase in diretta alle 16:44, senza dettagli sui lavori (nc). 30 nov: settimana tranquilla per le festività, niente «Starbase This Week» di TrackingTheSB (nc); nuovo Starbase Weekly di RGV online (29 nov). 29 nov: launch mount del Pad 1 ancora a Sanchez, lavori in corso al pad (28 nov); per RGV primo booster in ~1 settimana e ship a metà dicembre (nc). 26 nov: banchi cryo/thrust simulator riportati a Massey's dopo i test di B24 e S44 (nc); B24 in Mega Bay 1; common dome di S46 in Mega Bay 2 (nc). 25 nov: sostituiti entrambi i puntoni dei chopstick al Pad 2 (nc). Florida: nessuna novità verificata.",
-    "prototipi": "26 dic: la chiatta «You'll Thank Me Later» ha lasciato Port Canaveral verso Brownsville; che vada a prelevare Ship 44 per la Florida è non confermato. Il 27 dic era al largo di Miami, arrivo stimato intorno al 1° gennaio. 26 dic: recuperate in mare le tre grid fin di B22 e la struttura che le collega, ancora unite, portate sulla chiatta (NSF, VickiCocks15); B22 resta un veicolo ammarato e perso. 25 dic: iniziate in mare le operazioni di recupero dei detriti di B22 nel Golfo (Isabelle e chiatta Resolve Marine; nessun pezzo visto sulla chiatta fino al post di VickiCocks15, nc). 23 dic: S43 rientrata in MB-2 e B23 in MB-1 per refurbishment; B25 arrivato a Massey's per cryo proof (F18, nc); B24 rientrato nella Gigabay in Florida. 22-23 dic: Ship 43 catturata alla torre del Pad 2 (22 dic ~20:46 ora di Roma), messa in sicurezza (SQD scollegato ~03:41 del 23 dic) e abbassata verso lo stand di trasporto (posa non confermata, Starship Desk); Booster 23 spostato via dal Pad 2 nella notte dopo il lancio per liberare la torre (NSF). 18 dic: B23 in rollout verso il Pad 2 per il Flight 16 (verso le 08:15 ora di Roma, LabPadre). 17 dic: B24 posato sull'OLM di LC-39A, primo booster sul pad 39A; Ship 45 rientrata in Mega Bay 2; chiusure produzione-pad per il 18 dic; PEZ loader verso Ship 43 (nc). 17 dic: Booster 24 partito dalla Gigabay della Florida verso LC-39A (06:55 ora di Roma, NSF); Ship 45 lascia Massey's dopo i cryo test, verso la produzione (RGV). Booster 23 rientrato in Mega Bay 1 (00:44), rollout al pad rinviato. 16 dic: B23 nel ring yard, primo Super Heavy con decal; Ship 40, rimosse entrambe le flap posteriori (nc). 16 dic: Ship 40, rimossa una delle alette di poppa nella Gigabay (Fraser/NSF, nc). 15 dic: transport stand per booster nel ring yard, possibile nuovo rollout di B23 (nc). 13 dic: Ship 45 trasportata a Massey's per i cryo test; Ship 47 in costruzione, nosecone in Mega Bay 2. 12 dic: B23 rientrato in Mega Bay 1 dopo lo static fire, per FTS e controlli finali. 13 dic: Ship 43 in Mega Bay 2 per i controlli finali, poi carico degli Starlink (NSF, nc). 13 dic: Booster 24 sbarcato al KSC e diretto al Gigabay. 8 dic (notte): la chiatta You'll Thank Me Later è partita da Brownsville con B24 verso il turn basin di Cape Canaveral (nc). 7 dic: SpaceX conferma che il primo Super Heavy per il primo lancio Starship dalla Florida parte verso il KSC; B24 caricato sulla chiatta. 5 dic: S43 primo static fire a 1 motore a Massey's (nc). 4 dic: B24 alla Gigabay, verso la Florida (nc). 3 dic: B24 finita la campagna cryo, verso la Florida (nc); B23 in attesa di static fire al Pad 2 (nc). Booster 24 in Mega Bay 1 dopo i cryo proof, B23 si prepara al passo successivo (26 nov, nc). Common dome di Ship 46 in Mega Bay 2 (26 nov, nc). 27 nov: rinforzo dei supporti dell'header LOX visto su Booster 25, dai booster 24 in poi (nc). Per il Flight 16 probabili B23/S43 (nc).",
-    "test": "28-29 dic: McGregor, un Raptor sul banco North acceso alle 22:16 ora di Roma del 28 dic per 130 s e riacceso alle 22:19 per 35 s; un Raptor sul banco verticale acceso alle 00:48 ora di Roma del 29 dic per 95 s. Seriale ed esito non indicati. 23-24 dic: McGregor, due accensioni Raptor da 105 s sul banco verticale (19:13 del 23 dic e 00:11 del 24 dic, ora di Roma); seriale ed esito non indicati. 22 dic: NOTAM FAA FDC 6/4917 (TFR 5.000 ft a Brownsville, 28 dic 06:00 – 7 gen 06:00 ora di Roma), possibile ciclo test a Massey's / static fire S44 (nc). 17 dic: primo caricamento di propellente a LC-39A con B24 previsto venerdì 18 dic (SpaceX); wet dress rehearsal venerdì 13:00–01:00 ora di Roma (annuncio KSC via Fraser/NSF). Ship 45: cryo proof #3 del 16 dic registrato da Next Spaceflight, esito non comunicato. 17 dic: Booster 24, tanking test a LC-39A indicato per oggi (Next Spaceflight), non ancora eseguito. 16 dic: Ship 45, cryo proof test #3 a Massey's (Next Spaceflight); Pad 2, test completo del deluge nella notte. 15 dic: McGregor, due Raptor 3 RVAC (serie 300), nessun esito. 15 dic: Ship 45, cryo proof test #2 a Massey's (Next Spaceflight), esito non comunicato; la sera piccolo incendio a Massey's, S45 integra sullo stand. 14 dic: Ship 45, cryo proof test #1; Raptor 3 n. 181 di Ship 42 a McGregor (nc). 12 dic: SpaceX conferma lo static fire a piena durata di Booster 23 in vista del Flight 16 (test dell'11 dic, ~22:25 ora di Roma, Pad 2). 13 dic: Ship 45 esce per la campagna di prove criogeniche a Massey's (TrackingTheSB, nc).",
-    "lanci": "29 dic: piano operativo FAA (ADVZY 010) senza voci Starship; resta la data CADENA del 24 dic, NET 27 gen 2027 per Starlink Group 30-1 / Flight 17, non confermata da SpaceX e oltre 14 giorni. 24 dic: Starlink Group 30-1 (Flight 17, atteso primo lancio Starship dal Pad 39A con B24 + S44) ricomparso nella slide CADENA con NET 27 gen 2027 (data di pianificazione, non confermata da SpaceX; @SpaceNotices, NSF). 21-22 dic: Flight 16 (B23 + S43) decollato il 21 dic ~22:14 ora di Roma dal Pad 2; B23 catturato alla torre (~22:21), 24 Starlink V3 rilasciati (23:30) e Ship 43 catturata alla torre il 22 dic ~20:46 dopo ~22h 32m di volo (SpaceX). 17-18 dic: Flight 16 confermato nel piano operativo FAA (primario 20/12 22:00–23:55, backup 21/12, ora di Roma); aggiunto il rientro di Ship 43 (primario 21/12 20:11–23:29, backup 22/12). Chiusure ufficiali di spiaggia e strade a Starbase il 20 e 21 dic; nuovi NOTAM (Isola di Pasqua, Santo Domingo). Data SpaceX invariata: 20 dic, 22:00–23:15 ora di Roma. 16-17 dic: Flight 16 nel piano operativo FAA, primario 20/12 22:00–23:55 ora di Roma, backup 21/12 stessa finestra; finestra SpaceX invariata, 22:00–23:15 ora di Roma di domenica 20 dic. Pagina SpaceX ancora «pending regulatory approval». 15 dic: segnalata la modifica della licenza FAA del Flight 16 (VOL 23-129 Rev. 11.0, in vigore dal 14 dic); SpaceX scrive ancora «pending regulatory approval». Avvisi ai naviganti USCG e NOTAM Trinidad e Tobago. Data invariata: 20 dic, 22:00–23:15 ora di Roma. 14 dic: SpaceX punta al Flight 16 (B23 + S43) già domenica 20 dic, in attesa dell'approvazione; finestra 22:00–23:15 ora di Roma, tentativi anche il 21 e 22 dic, poi dal 4 gen. 13 dic: SpaceX conferma l'arrivo di Booster 24 al KSC."
+    "siti": "29 dic: Pad 1, foto di @RGVaerialphotos, i flame bucket potrebbero essere portati al pad nei prossimi giorni (previsione, non un trasferimento). 29-30 dic: SH4, ritardo stradale «Production to Pad» dalle 06:59 alle 11:00 del 30 dic ora di Roma (LabPadre). 28 dic: Starbase Louisiana, avviso USACE MVN-2026-00521-SGG sulla domanda di permesso di SpaceX per un molo sul Golfo e il dragaggio dei canali; commenti fino al 27 gen 2027. È una richiesta di autorizzazione, non l'avvio dei lavori. 28 dic: Massey's, scavi rettangolari nella foto aerea, possibile nuova flame trench (nc); sito di produzione, RGV scrive che le Mega Bay verranno demolite per l'espansione delle Gigabay (nc). 27 dic: Pad 1, flame diverter e launch mount ancora in lavorazione al lotto Sanchez nella foto riferita al 23 dic (RGV). 26 dic: Gigabay di Starbase, video «The Final Update» di @ENNEPS: porte chiuse e ultime gru a ponte rimosse, fase di costruzione chiusa; allestimento interno ancora per molti mesi, due ship all'interno. 24 dic: Pad 2, chopsticks riabbassati nel pomeriggio (ora locale), forse per il vento; Launch Mount Service Structure non risulta installata (nc). 23 dic: Pad 1, Deluge Apex Manifold portato al complesso di lancio da Sanchez (nc); Pad 2 libero dopo il Flight 16. 17 dic: LC-39A, B24 sollevato dai chopsticks sull'OLM Starship, primo veicolo sul mount; primo rifornimento previsto il 18 dic. Gigabay, consegnata una gru a ponte (nc). 18 dic: chiusure produzione-pad sulla SH4. 17 dic: Pad 2, test completo del deluge nella notte, con cicli di lancio e cattura (Fraser/NSF); LC-39A, Booster 24 in viaggio dalla Gigabay verso il pad dalle 06:55 ora di Roma per le prove di rifornimento (NSF). 16 dic: SpaceX, primo caricamento di propellente sul nuovo pad 39A durante i test di B24; Starbase Louisiana, permessi fase 1 attesi a feb 2027, primo lancio 2029 (Shotwell). 15 dic: Starbase annette quasi 400 acri. 16 dic: Massey's, piccolo incendio la sera del 15 dic (ora locale), non collegato al veicolo né al test secondo SpaceX; spento, nessun ferito; causa e zona non confermate. 15 dic: sito «444» in rapida crescita (RGV). 8 dic: Pad 2, deluge Apex, collettore di scarico danneggiato dal test del 5 dic; gruppo da sostituire, ricambi in preparazione (CSI_Starbase, nc). 5 dic: LC-39A torre completata, nessun veicolo (nc). 5 dic: Pad 1 in posa pareti flame trench, launch mount e flame diverter ancora a Sanchez (nc). 1 dic: LC-39A test torre senza veicolo (nc). 26 nov: Gigabay, rimossa l'ultima gru (nc). 2 dic: supporto di trasporto per Ship rientrato dalla Florida al sito di produzione (nc). 1 dic: Pad 1 in avanzamento, OLM e flame diverter ancora a Sanchez; sito «444» in rapida crescita (nc); wobble del LOX BQD in retrazione (nc); NSF sull'aumento della cadenza produttiva. 30 nov: flyover di Starbase in diretta alle 16:44, senza dettagli sui lavori (nc). 30 nov: settimana tranquilla per le festività, niente «Starbase This Week» di TrackingTheSB (nc); nuovo Starbase Weekly di RGV online (29 nov). 29 nov: launch mount del Pad 1 ancora a Sanchez, lavori in corso al pad (28 nov); per RGV primo booster in ~1 settimana e ship a metà dicembre (nc). 26 nov: banchi cryo/thrust simulator riportati a Massey's dopo i test di B24 e S44 (nc); B24 in Mega Bay 1; common dome di S46 in Mega Bay 2 (nc). 25 nov: sostituiti entrambi i puntoni dei chopstick al Pad 2 (nc). Florida: nessuna novità verificata.",
+    "prototipi": "29 dic: Ship 40 in demolizione nella Gigabay, la coda tagliata è uscita (Fraser/NSF, VickiCocks15). 30 dic: sezione A3:4 di Ship 47 entrata in Mega Bay 1 (nc). 29 dic: iniziato lo stacking di nosecone e payload di Ship 49 (nc). 29 dic: gru pronte a sollevare la poppa del relitto di B22 (mcrs987, nc). 26 dic: la chiatta «You'll Thank Me Later» ha lasciato Port Canaveral verso Brownsville; che vada a prelevare Ship 44 per la Florida è non confermato. Il 27 dic era al largo di Miami, arrivo stimato intorno al 1° gennaio. 26 dic: recuperate in mare le tre grid fin di B22 e la struttura che le collega, ancora unite, portate sulla chiatta (NSF, VickiCocks15); B22 resta un veicolo ammarato e perso. 25 dic: iniziate in mare le operazioni di recupero dei detriti di B22 nel Golfo (Isabelle e chiatta Resolve Marine; nessun pezzo visto sulla chiatta fino al post di VickiCocks15, nc). 23 dic: S43 rientrata in MB-2 e B23 in MB-1 per refurbishment; B25 arrivato a Massey's per cryo proof (F18, nc); B24 rientrato nella Gigabay in Florida. 22-23 dic: Ship 43 catturata alla torre del Pad 2 (22 dic ~20:46 ora di Roma), messa in sicurezza (SQD scollegato ~03:41 del 23 dic) e abbassata verso lo stand di trasporto (posa non confermata, Starship Desk); Booster 23 spostato via dal Pad 2 nella notte dopo il lancio per liberare la torre (NSF). 18 dic: B23 in rollout verso il Pad 2 per il Flight 16 (verso le 08:15 ora di Roma, LabPadre). 17 dic: B24 posato sull'OLM di LC-39A, primo booster sul pad 39A; Ship 45 rientrata in Mega Bay 2; chiusure produzione-pad per il 18 dic; PEZ loader verso Ship 43 (nc). 17 dic: Booster 24 partito dalla Gigabay della Florida verso LC-39A (06:55 ora di Roma, NSF); Ship 45 lascia Massey's dopo i cryo test, verso la produzione (RGV). Booster 23 rientrato in Mega Bay 1 (00:44), rollout al pad rinviato. 16 dic: B23 nel ring yard, primo Super Heavy con decal; Ship 40, rimosse entrambe le flap posteriori (nc). 16 dic: Ship 40, rimossa una delle alette di poppa nella Gigabay (Fraser/NSF, nc). 15 dic: transport stand per booster nel ring yard, possibile nuovo rollout di B23 (nc). 13 dic: Ship 45 trasportata a Massey's per i cryo test; Ship 47 in costruzione, nosecone in Mega Bay 2. 12 dic: B23 rientrato in Mega Bay 1 dopo lo static fire, per FTS e controlli finali. 13 dic: Ship 43 in Mega Bay 2 per i controlli finali, poi carico degli Starlink (NSF, nc). 13 dic: Booster 24 sbarcato al KSC e diretto al Gigabay. 8 dic (notte): la chiatta You'll Thank Me Later è partita da Brownsville con B24 verso il turn basin di Cape Canaveral (nc). 7 dic: SpaceX conferma che il primo Super Heavy per il primo lancio Starship dalla Florida parte verso il KSC; B24 caricato sulla chiatta. 5 dic: S43 primo static fire a 1 motore a Massey's (nc). 4 dic: B24 alla Gigabay, verso la Florida (nc). 3 dic: B24 finita la campagna cryo, verso la Florida (nc); B23 in attesa di static fire al Pad 2 (nc). Booster 24 in Mega Bay 1 dopo i cryo proof, B23 si prepara al passo successivo (26 nov, nc). Common dome di Ship 46 in Mega Bay 2 (26 nov, nc). 27 nov: rinforzo dei supporti dell'header LOX visto su Booster 25, dai booster 24 in poi (nc). Per il Flight 16 probabili B23/S43 (nc).",
+    "test": "29 dic: McGregor, Raptor da 95 s (18:51) e 105 s (20:33) sul banco verticale; banco North 130 s alle 19:08 e riaccensione di 37 s alle 19:10, ora di Roma. Seriale ed esito non indicati. 28-29 dic: McGregor, un Raptor sul banco North acceso alle 22:16 ora di Roma del 28 dic per 130 s e riacceso alle 22:19 per 35 s; un Raptor sul banco verticale acceso alle 00:48 ora di Roma del 29 dic per 95 s. Seriale ed esito non indicati. 23-24 dic: McGregor, due accensioni Raptor da 105 s sul banco verticale (19:13 del 23 dic e 00:11 del 24 dic, ora di Roma); seriale ed esito non indicati. 22 dic: NOTAM FAA FDC 6/4917 (TFR 5.000 ft a Brownsville, 28 dic 06:00 – 7 gen 06:00 ora di Roma), possibile ciclo test a Massey's / static fire S44 (nc). 17 dic: primo caricamento di propellente a LC-39A con B24 previsto venerdì 18 dic (SpaceX); wet dress rehearsal venerdì 13:00–01:00 ora di Roma (annuncio KSC via Fraser/NSF). Ship 45: cryo proof #3 del 16 dic registrato da Next Spaceflight, esito non comunicato. 17 dic: Booster 24, tanking test a LC-39A indicato per oggi (Next Spaceflight), non ancora eseguito. 16 dic: Ship 45, cryo proof test #3 a Massey's (Next Spaceflight); Pad 2, test completo del deluge nella notte. 15 dic: McGregor, due Raptor 3 RVAC (serie 300), nessun esito. 15 dic: Ship 45, cryo proof test #2 a Massey's (Next Spaceflight), esito non comunicato; la sera piccolo incendio a Massey's, S45 integra sullo stand. 14 dic: Ship 45, cryo proof test #1; Raptor 3 n. 181 di Ship 42 a McGregor (nc). 12 dic: SpaceX conferma lo static fire a piena durata di Booster 23 in vista del Flight 16 (test dell'11 dic, ~22:25 ora di Roma, Pad 2). 13 dic: Ship 45 esce per la campagna di prove criogeniche a Massey's (TrackingTheSB, nc).",
+    "lanci": "30 dic: nessuna nuova data, NOTAM o licenza FAA per il prossimo volo. Flight 17 resta NET 27 gen 2027 nella slide CADENA del 24 dic (non confermato da SpaceX), oltre 14 giorni. Il piano operativo FAA del 30 dic (ADVZY 029) non ha voci Starship. 29 dic: piano operativo FAA (ADVZY 010) senza voci Starship; resta la data CADENA del 24 dic, NET 27 gen 2027 per Starlink Group 30-1 / Flight 17, non confermata da SpaceX e oltre 14 giorni. 24 dic: Starlink Group 30-1 (Flight 17, atteso primo lancio Starship dal Pad 39A con B24 + S44) ricomparso nella slide CADENA con NET 27 gen 2027 (data di pianificazione, non confermata da SpaceX; @SpaceNotices, NSF). 21-22 dic: Flight 16 (B23 + S43) decollato il 21 dic ~22:14 ora di Roma dal Pad 2; B23 catturato alla torre (~22:21), 24 Starlink V3 rilasciati (23:30) e Ship 43 catturata alla torre il 22 dic ~20:46 dopo ~22h 32m di volo (SpaceX). 17-18 dic: Flight 16 confermato nel piano operativo FAA (primario 20/12 22:00–23:55, backup 21/12, ora di Roma); aggiunto il rientro di Ship 43 (primario 21/12 20:11–23:29, backup 22/12). Chiusure ufficiali di spiaggia e strade a Starbase il 20 e 21 dic; nuovi NOTAM (Isola di Pasqua, Santo Domingo). Data SpaceX invariata: 20 dic, 22:00–23:15 ora di Roma. 16-17 dic: Flight 16 nel piano operativo FAA, primario 20/12 22:00–23:55 ora di Roma, backup 21/12 stessa finestra; finestra SpaceX invariata, 22:00–23:15 ora di Roma di domenica 20 dic. Pagina SpaceX ancora «pending regulatory approval». 15 dic: segnalata la modifica della licenza FAA del Flight 16 (VOL 23-129 Rev. 11.0, in vigore dal 14 dic); SpaceX scrive ancora «pending regulatory approval». Avvisi ai naviganti USCG e NOTAM Trinidad e Tobago. Data invariata: 20 dic, 22:00–23:15 ora di Roma. 14 dic: SpaceX punta al Flight 16 (B23 + S43) già domenica 20 dic, in attesa dell'approvazione; finestra 22:00–23:15 ora di Roma, tentativi anche il 21 e 22 dic, poi dal 4 gen. 13 dic: SpaceX conferma l'arrivo di Booster 24 al KSC."
   },
   "SITI": [
     {
@@ -2385,12 +2465,12 @@
         "label": "In ricostruzione",
         "tone": "accent"
       },
-      "breve": "Flame diverter e launch mount ancora in lavorazione a Sanchez (foto del 23 dic, pubblicata il 27 dic)",
-      "ultimo": "27 dic: foto aerea di @RGVaerialphotos del flame diverter e del launch mount del Pad 1 ancora in lavorazione al lotto Sanchez, «as of Wednesday» (23 dic); sezioni curve del diverter e struttura circolare del launch mount con ponteggi, nessun trasferimento al pad indicato. Prima: 23 dic (mattina ora locale): il Deluge Apex Manifold (collettore dell'apex del deluge / apex del flame diverter) è stato portato dal lotto Sanchez al complesso di lancio per l'installazione; non confermato, riportato solo da account non ufficiali (@VickiCocks15, @Star_Tracked). Prima: 1 dic (14:00): «buoni progressi» al Pad 1; 1 dic (20:00): launch mount (OLM) e flame diverter del Pad 1 ancora a Sanchez (@RGVaerialphotos, non confermato). 29 nov (02:00): foto del launch mount del Pad 1 ancora a Sanchez (@RGVaerialphotos). 28 nov: lavori in corso al Pad 1 (@RGVaerialphotos); secondo RGV, in base ai calendari dei veicoli precedenti, primo booster in circa una settimana e ship a metà dicembre, e l'SLC-37 in Florida è più avanti del Pad 1 in tutto tranne la tank farm (non confermato). 20 nov: la gru LR11000 noleggiata ha sollevato un'altra sezione di parete inclinata per la trench (@VickiCocks15, non confermato). 17 nov: chopsticks alzati a metà torre, forse per il ritorno della struttura di servizio del launch mount (@VickiCocks15, non confermato). 12 nov: l'estensione del braccio QD della Ship per il Pad 1 avvistata in autostrada verso Starbase (@CSI_Starbase). 10 nov sera: in installazione la seconda delle quattro sezioni inclinate delle pareti del flame trench (NSF). In ricostruzione per eguagliare il Pad 2; il 23 ott sollevate altre sezioni del muro del flame trench (NSF: «ne manca una»); foto aerea del cantiere del 23 ott; il 27 ott nuova foto aerea: i lavori sul flame trench continuano. NSF (stato al 23 ott): gettata una delle rampe del flame trench, installati i cinque supporti ad A e il supporto del colmo centrale, posati vari pannelli delle pareti; avanza l'alloggiamento dei drawworks alla base della torre, ma interni della torre vuoti e chopsticks lontani dall'essere operativi. Il launch mount, costruito a Sanchez, ha i primi due livelli quasi completi, piastre del deluge sollevate, flame diverter in corso e struttura primaria del nuovo braccio SQD finita. Riepilogo NSF del 31 ott: lavori in corso sul quick disconnect (QD) del booster con pipe rack e gru, e infissione di palancole per uno scavo; il 2 nov nuova foto aerea di RGV: i lavori alla rampa proseguono",
-      "data": "27 dic",
+      "breve": "29 dic: foto di RGV, i flame bucket potrebbero essere portati al pad nei prossimi giorni (previsione)",
+      "ultimo": "29 dic: @RGVaerialphotos ha pubblicato una foto del Pad 1 e scrive che i flame bucket potrebbero essere portati al pad nei prossimi giorni. È una previsione, non un trasferimento già avvenuto. Prima: 27 dic: foto aerea di @RGVaerialphotos del flame diverter e del launch mount del Pad 1 ancora in lavorazione al lotto Sanchez, «as of Wednesday» (23 dic); sezioni curve del diverter e struttura circolare del launch mount con ponteggi, nessun trasferimento al pad indicato. Prima: 23 dic (mattina ora locale): il Deluge Apex Manifold (collettore dell'apex del deluge / apex del flame diverter) è stato portato dal lotto Sanchez al complesso di lancio per l'installazione; non confermato, riportato solo da account non ufficiali (@VickiCocks15, @Star_Tracked). Prima: 1 dic (14:00): «buoni progressi» al Pad 1; 1 dic (20:00): launch mount (OLM) e flame diverter del Pad 1 ancora a Sanchez (@RGVaerialphotos, non confermato). 29 nov (02:00): foto del launch mount del Pad 1 ancora a Sanchez (@RGVaerialphotos). 28 nov: lavori in corso al Pad 1 (@RGVaerialphotos); secondo RGV, in base ai calendari dei veicoli precedenti, primo booster in circa una settimana e ship a metà dicembre, e l'SLC-37 in Florida è più avanti del Pad 1 in tutto tranne la tank farm (non confermato). 20 nov: la gru LR11000 noleggiata ha sollevato un'altra sezione di parete inclinata per la trench (@VickiCocks15, non confermato). 17 nov: chopsticks alzati a metà torre, forse per il ritorno della struttura di servizio del launch mount (@VickiCocks15, non confermato). 12 nov: l'estensione del braccio QD della Ship per il Pad 1 avvistata in autostrada verso Starbase (@CSI_Starbase). 10 nov sera: in installazione la seconda delle quattro sezioni inclinate delle pareti del flame trench (NSF). In ricostruzione per eguagliare il Pad 2; il 23 ott sollevate altre sezioni del muro del flame trench (NSF: «ne manca una»); foto aerea del cantiere del 23 ott; il 27 ott nuova foto aerea: i lavori sul flame trench continuano. NSF (stato al 23 ott): gettata una delle rampe del flame trench, installati i cinque supporti ad A e il supporto del colmo centrale, posati vari pannelli delle pareti; avanza l'alloggiamento dei drawworks alla base della torre, ma interni della torre vuoti e chopsticks lontani dall'essere operativi. Il launch mount, costruito a Sanchez, ha i primi due livelli quasi completi, piastre del deluge sollevate, flame diverter in corso e struttura primaria del nuovo braccio SQD finita. Riepilogo NSF del 31 ott: lavori in corso sul quick disconnect (QD) del booster con pipe rack e gru, e infissione di palancole per uno scavo; il 2 nov nuova foto aerea di RGV: i lavori alla rampa proseguono",
+      "data": "29 dic",
       "src": {
-        "label": "@RGVaerialphotos, 27 dic",
-        "url": "https://x.com/RGVaerialphotos/status/2137284887673557068"
+        "label": "@RGVaerialphotos, 29 dic",
+        "url": "https://x.com/RGVaerialphotos/status/2137805828988264614"
       }
     },
     {
@@ -2430,8 +2510,8 @@
         "label": "In costruzione",
         "tone": "accent"
       },
-      "breve": "Fase di costruzione chiusa (26 dic); 28 dic RGV dice che le Mega Bay verranno demolite per l'espansione delle Gigabay (nc)",
-      "ultimo": "28 dic: in una risposta su X, @RGVaerialphotos scrive che le Mega Bay verranno demolite per l'espansione delle Gigabay. Non confermato: non è un annuncio e nella foto aerea le due Mega Bay sono ancora in piedi. Prima: 26 dic: @ENNEPS, ripreso da @NASASpaceflight e da @wvmattz, ha pubblicato il video riepilogativo «The Final Update»: dopo 14 mesi di costruzione le porte risultano chiuse e sono state rimosse le ultime gru a ponte, con la fase di costruzione chiusa. L'allestimento interno continuerà per molti mesi; all'interno ci sono due ship e la Gigabay è entrata nella fase operativa. Il post non indica il giorno di chiusura di porte e gru; la rimozione dell'ultima gru a torre era già stata segnalata a fine novembre. Prima: 17 dic: consegnata una delle gru a ponte delle celle di stacking, in sosta fuori dall'edificio (VickiCocks15, video LabPadre; non confermato). Prima: 23-24 nov: la porta principale destra è stata chiusa per la prima volta (NSF, @RGVaerialphotos). 23 nov: la porta sul fronte della Gigabay inquadrata dalla Rover1-cam di LabPadre è stata sollevata in posizione (@VickiCocks15, non confermato). 21 nov: il collegamento tra Starfactory e Gigabay prende forma (@TrackingTheSB, foto Casper Harris). 11 nov: avvistato un carroponte all'interno (@mcrs987, non confermato). La sera del 7 nov Ship 40 è entrata nella Gigabay, primo veicolo al suo interno (NSF, LabPadre). Non implica la piena operatività. Primo carroponte in posizione (15 ott); una delle 4 gru a torre quasi smontata (17 ott); gru LR11000 al lavoro dentro l'edificio (22 ott); nuove foto aeree del 23 e del 26 ott. Obiettivo SpaceX: completamento entro fine 2026. Il 31 ott SpaceX ha proiettato uno spettacolo luminoso di Halloween sulla facciata (video NSF). Il 3 nov (sera, ora del Texas) rimosso il braccio della terza delle quattro gru a torre, smontato dall'ultima rimasta; l'esterno dell'edificio è quasi finito (video di Erik Fraser per NSF)",
+      "breve": "29 dic: Ship 40 in demolizione nella Gigabay, coda tagliata e uscita; Fase di costruzione chiusa (26 dic); 28 dic RGV dice che le Mega Bay verranno demolite per l'espansione delle Gigabay (nc)",
+      "ultimo": "29 dic: Ship 40 è in demolizione nella Gigabay; la sezione di coda tagliata è uscita sullo stand di trasporto e uno stand ad anelli sostiene il resto del veicolo (Erik Fraser/NSF, VickiCocks15). Prima: 28 dic: in una risposta su X, @RGVaerialphotos scrive che le Mega Bay verranno demolite per l'espansione delle Gigabay. Non confermato: non è un annuncio e nella foto aerea le due Mega Bay sono ancora in piedi. Prima: 26 dic: @ENNEPS, ripreso da @NASASpaceflight e da @wvmattz, ha pubblicato il video riepilogativo «The Final Update»: dopo 14 mesi di costruzione le porte risultano chiuse e sono state rimosse le ultime gru a ponte, con la fase di costruzione chiusa. L'allestimento interno continuerà per molti mesi; all'interno ci sono due ship e la Gigabay è entrata nella fase operativa. Il post non indica il giorno di chiusura di porte e gru; la rimozione dell'ultima gru a torre era già stata segnalata a fine novembre. Prima: 17 dic: consegnata una delle gru a ponte delle celle di stacking, in sosta fuori dall'edificio (VickiCocks15, video LabPadre; non confermato). Prima: 23-24 nov: la porta principale destra è stata chiusa per la prima volta (NSF, @RGVaerialphotos). 23 nov: la porta sul fronte della Gigabay inquadrata dalla Rover1-cam di LabPadre è stata sollevata in posizione (@VickiCocks15, non confermato). 21 nov: il collegamento tra Starfactory e Gigabay prende forma (@TrackingTheSB, foto Casper Harris). 11 nov: avvistato un carroponte all'interno (@mcrs987, non confermato). La sera del 7 nov Ship 40 è entrata nella Gigabay, primo veicolo al suo interno (NSF, LabPadre). Non implica la piena operatività. Primo carroponte in posizione (15 ott); una delle 4 gru a torre quasi smontata (17 ott); gru LR11000 al lavoro dentro l'edificio (22 ott); nuove foto aeree del 23 e del 26 ott. Obiettivo SpaceX: completamento entro fine 2026. Il 31 ott SpaceX ha proiettato uno spettacolo luminoso di Halloween sulla facciata (video NSF). Il 3 nov (sera, ora del Texas) rimosso il braccio della terza delle quattro gru a torre, smontato dall'ultima rimasta; l'esterno dell'edificio è quasi finito (video di Erik Fraser per NSF)",
       "data": "28 dic",
       "src": {
         "label": "@RGVaerialphotos, 28 dic",
@@ -2460,9 +2540,9 @@
         "label": "Operativo",
         "tone": "success"
       },
-      "breve": "Accensioni Raptor da 130 s e 35 s (28 dic, banco North) e da 95 s (29 dic, banco verticale)",
-      "ultimo": "28 dic alle 22:16 ora di Roma: un Raptor sul banco Raptor North si è acceso per 130 secondi, poi si è riacceso alle 22:19 per 35 secondi. 29 dic alle 00:48 ora di Roma: un Raptor sul banco verticale si è acceso per 95 secondi. Registro della diretta McGregor di NASASpaceflight; seriale ed esito non indicati (Starship Desk). Prima: 23 dic alle 19:13 ora di Roma e 24 dic alle 00:11 ora di Roma: due accensioni di un Raptor sul banco verticale, ciascuna di 105 secondi, secondo il registro della diretta McGregor di NASASpaceflight; seriale ed esito non indicati (Starship Desk). Prima: 15 dic (pomeriggio, ora locale): due Raptor 3 RVAC passati davanti alle telecamere NSF, almeno il primo con numero nella serie 300; nessun esito di test indicato (@SpaceRhin0). 14 dic: il Raptor 3 n. 181, uno dei motori di Ship 42 (Flight 15), è arrivato a McGregor ed è stato visto verso il banco RS; possibile test di un motore già volato, non confermato; nessun esito finora (@SpaceRhin0 su immagini NSF). 1 dic (16:09): un Raptor 3 a livello del mare e poi un RVAC visti al sito di test di McGregor, segnalati come nuovi motori in arrivo (foto NSF via @SpaceRhin0); dettagli dei test non confermati. 25 nov: due probabili guasti di Raptor all'avvio, al banco Vertical e alla cella 'bravo', dopo 5 mesi senza RUD (@TrackingTheSB, @mcrs987, non confermato). 20 nov: Raptor 3 n. 301 in transito (@SpaceRhin0, non confermato). 19 nov: Raptor 106 e 134 di nuovo ai test, in transito il 278 (@SpaceRhin0). 11 nov: Raptor 3 n. 286 in transito, numero record (@SpaceRhin0, non confermato). 10 nov mattina: Raptor 3 RVAC consegnato al banco di prova (esito non confermato, @SpaceRhin0). Il 5–6 nov Raptor 3 «2x9» avvistato in passaggio sul sito di prova (@SpaceRhin0, NSF Live McGregor), dopo oltre una settimana senza movimenti. Prima: possibile esplosione COPV 26–27 ott (non confermata); registrazione magazzino Texas Construction Hub (4 nov).",
-      "data": "23-24 dic",
+      "breve": "29 dic: accensioni Raptor da 95 s e 105 s (banco verticale) e da 130 s + 37 s (banco North)",
+      "ultimo": "29 dic: sul banco verticale un Raptor si è acceso alle 18:51 ora di Roma per 95 secondi e alle 20:33 per 105 secondi. Sul banco Raptor North un motore si è acceso alle 19:08 per 130 secondi e si è riacceso alle 19:10 per 37 secondi. Registro della diretta McGregor di NASASpaceflight; seriale ed esito non indicati (Starship Desk). Prima: 28 dic alle 22:16 ora di Roma: un Raptor sul banco Raptor North si è acceso per 130 secondi, poi si è riacceso alle 22:19 per 35 secondi. 29 dic alle 00:48 ora di Roma: un Raptor sul banco verticale si è acceso per 95 secondi. Registro della diretta McGregor di NASASpaceflight; seriale ed esito non indicati (Starship Desk). Prima: 23 dic alle 19:13 ora di Roma e 24 dic alle 00:11 ora di Roma: due accensioni di un Raptor sul banco verticale, ciascuna di 105 secondi, secondo il registro della diretta McGregor di NASASpaceflight; seriale ed esito non indicati (Starship Desk). Prima: 15 dic (pomeriggio, ora locale): due Raptor 3 RVAC passati davanti alle telecamere NSF, almeno il primo con numero nella serie 300; nessun esito di test indicato (@SpaceRhin0). 14 dic: il Raptor 3 n. 181, uno dei motori di Ship 42 (Flight 15), è arrivato a McGregor ed è stato visto verso il banco RS; possibile test di un motore già volato, non confermato; nessun esito finora (@SpaceRhin0 su immagini NSF). 1 dic (16:09): un Raptor 3 a livello del mare e poi un RVAC visti al sito di test di McGregor, segnalati come nuovi motori in arrivo (foto NSF via @SpaceRhin0); dettagli dei test non confermati. 25 nov: due probabili guasti di Raptor all'avvio, al banco Vertical e alla cella 'bravo', dopo 5 mesi senza RUD (@TrackingTheSB, @mcrs987, non confermato). 20 nov: Raptor 3 n. 301 in transito (@SpaceRhin0, non confermato). 19 nov: Raptor 106 e 134 di nuovo ai test, in transito il 278 (@SpaceRhin0). 11 nov: Raptor 3 n. 286 in transito, numero record (@SpaceRhin0, non confermato). 10 nov mattina: Raptor 3 RVAC consegnato al banco di prova (esito non confermato, @SpaceRhin0). Il 5–6 nov Raptor 3 «2x9» avvistato in passaggio sul sito di prova (@SpaceRhin0, NSF Live McGregor), dopo oltre una settimana senza movimenti. Prima: possibile esplosione COPV 26–27 ott (non confermata); registrazione magazzino Texas Construction Hub (4 nov).",
+      "data": "29 dic",
       "src": {
         "label": "Starship Desk, McGregor",
         "url": "https://starshipdesk.com/s/mcgregor-raptor/"
@@ -2530,6 +2610,26 @@
     }
   ],
   "NON_CONFERMATI": [
+    {
+      "titolo": "Ship 47: sezione A3:4 entrata in Mega Bay 1",
+      "data": "30 dic",
+      "testo": "Nella notte (ora di Roma) la sezione A3:4 di Ship 47 è entrata in Mega Bay 1. Riportato da un solo account non ufficiale (https://x.com/VickiCocks15/status/2138071376393072742)."
+    },
+    {
+      "titolo": "Ship 49: iniziato lo stacking di nosecone e sezione payload",
+      "data": "29 dic",
+      "testo": "Secondo lo Starship Program Super Spreadsheet è iniziato lo stacking del nosecone e della sezione payload di Ship 49. Fonte comunitaria; una foto mostra un nosecone «possibile S49» in Starfactory (https://starshipdesk.com/v/S49/ · https://x.com/5thv3superheavy/status/2138003014011289648)."
+    },
+    {
+      "titolo": "B22: gru pronte a sollevare la poppa del relitto",
+      "data": "29 dic",
+      "testo": "@mcrs987 scrive che il 29 dic le gru erano posizionate sopra il relitto di Booster 22 nel Golfo per sollevare la sezione di poppa, dopo tagli del giorno prima. Il sollevamento non è descritto come avvenuto (https://x.com/mcrs987/status/2137997167381926034)."
+    },
+    {
+      "titolo": "Ship 40: coda portata al rocket garden",
+      "data": "29 dic",
+      "testo": "La demolizione di Ship 40 nella Gigabay è riportata da più fonti. Che la sezione di coda sia stata portata al rocket garden è non confermato: lo dice un solo account (https://x.com/efraser77/status/2137959529581347041)."
+    },
     {
       "titolo": "Massey's: scavi rettangolari, possibile nuova flame trench",
       "data": "28 dic",
@@ -3621,12 +3721,12 @@
       "volo": "",
       "voloNc": false,
       "volato": false,
-      "breve": "In costruzione: nosecone dentro Mega Bay 2, PEZ dispenser e sezione con la cupola anteriore fuori (13 dic).",
-      "note": "13 dic: il nosecone di Ship 47 era dentro Mega Bay 2, mentre il PEZ dispenser e la sezione con la cupola anteriore aspettavano fuori (RGV Aerial Photography, post del 15 dic). Non risultano ancora prove a terra.",
-      "data": "13 dic",
+      "breve": "In costruzione. 30 dic (notte): la sezione A3:4 è entrata in Mega Bay 1 (nc). Al 13 dic il nosecone era in Mega Bay 2.",
+      "note": "13 dic: il nosecone di Ship 47 era dentro Mega Bay 2, mentre il PEZ dispenser e la sezione con la cupola anteriore aspettavano fuori (RGV Aerial Photography, post del 15 dic). Non risultano ancora prove a terra. 30 dic (notte, ora di Roma): la sezione A3:4 è entrata in Mega Bay 1 (VickiCocks15, non confermato).",
+      "data": "30 dic",
       "src": {
-        "label": "@RGVaerialphotos, 15 dic",
-        "url": "https://x.com/RGVaerialphotos/status/2132718582429892880"
+        "label": "@VickiCocks15, 30 dic (non confermato)",
+        "url": "https://x.com/VickiCocks15/status/2138071376393072742"
       },
       "prove": []
     },
@@ -3748,83 +3848,45 @@
           }
         }
       ]
-    },
-    {
-      "serial": "Ship 40",
-      "tipo": "Ship",
-      "versione": "V3",
-      "stato": "Ritirato",
-      "luogo": "Gigabay",
-      "luogoNc": false,
-      "volo": "Flight 13",
-      "voloNc": false,
-      "volato": true,
-      "breve": "Recuperata dopo l'ammaraggio del Flight 13; dal 7 nov è in Gigabay (NSF). 16 dic: rimosse le flap posteriori, possibile smantellamento (nc).",
-      "note": "Sopravvissuta all'ammaraggio, recuperata; rientrata a Starbase il 7 ott, in Mega Bay 2 per le analisi. Al 30 ott ancora in ispezione in Mega Bay 2 (NSF). La sera del 7 nov spostata da Mega Bay 2 nella Gigabay, primo veicolo a entrarvi (NSF, LabPadre). Le date delle prove a terra precedenti al volo sono quelle pubblicate da Next Spaceflight. 16 dic (notte): nella Gigabay le è stata rimossa una delle alette di poppa (Erik Fraser/NSF, non confermato); cosa significhi per il veicolo non è chiaro. 16 dic: secondo @VickiCocks15 sono state rimosse entrambe le flap posteriori; possibile inizio di smantellamento, non confermato.",
-      "data": "16 dic",
-      "src": {
-        "label": "@efraser77, 16 dic (non confermato)",
-        "url": "https://x.com/efraser77/status/2133069555874558042"
-      },
-      "prove": [
-        {
-          "data": "4 mag",
-          "tipo": "Prova crio (1ª)",
-          "luogo": "Massey's",
-          "esito": "Completato",
-          "src": {
-            "label": "Next Spaceflight",
-            "url": "https://nextspaceflight.com/starship/hardware/65/"
-          }
-        },
-        {
-          "data": "5 mag",
-          "tipo": "Prova crio (2ª)",
-          "luogo": "Massey's",
-          "esito": "Completato",
-          "src": {
-            "label": "Next Spaceflight",
-            "url": "https://nextspaceflight.com/starship/hardware/65/"
-          }
-        },
-        {
-          "data": "24 giu",
-          "tipo": "Test degli igniter",
-          "luogo": "Massey's",
-          "esito": "Completato",
-          "nota": "Next Spaceflight lo indica come un presunto test degli igniter.",
-          "nc": true,
-          "src": {
-            "label": "Next Spaceflight",
-            "url": "https://nextspaceflight.com/starship/hardware/65/"
-          }
-        },
-        {
-          "data": "25 giu",
-          "tipo": "Static fire (1 motore)",
-          "luogo": "Massey's",
-          "esito": "Completato",
-          "nota": "Static fire a piena durata con un solo motore, secondo Next Spaceflight.",
-          "src": {
-            "label": "Next Spaceflight",
-            "url": "https://nextspaceflight.com/starship/hardware/65/"
-          }
-        },
-        {
-          "data": "1 lug",
-          "tipo": "Static fire (6 motori)",
-          "luogo": "Massey's",
-          "esito": "Completato",
-          "nota": "Static fire di circa 60 s a sei motori, secondo Next Spaceflight.",
-          "src": {
-            "label": "Next Spaceflight",
-            "url": "https://nextspaceflight.com/starship/hardware/65/"
-          }
-        }
-      ]
     }
   ],
   "TEST": [
+    {
+      "data": "29 dic",
+      "veicolo": "Raptor",
+      "tipo": "Accensione da 105 s",
+      "luogo": "McGregor, banco verticale",
+      "esito": "Esito non indicato",
+      "nota": "Alle 20:33 ora di Roma del 29 dic, per 105 secondi, secondo il registro a schermo della diretta McGregor di NASASpaceflight. Seriale del motore ed esito non indicati.",
+      "src": {
+        "label": "Starship Desk, McGregor",
+        "url": "https://starshipdesk.com/s/mcgregor-raptor/"
+      }
+    },
+    {
+      "data": "29 dic",
+      "veicolo": "Raptor",
+      "tipo": "Accensione da 130 s e riaccensione da 37 s",
+      "luogo": "McGregor, banco Raptor North",
+      "esito": "Esito non indicato",
+      "nota": "Alle 19:08 ora di Roma del 29 dic per 130 secondi, poi riaccensione alle 19:10 per 37 secondi, secondo il registro a schermo della diretta McGregor di NASASpaceflight. Seriale del motore ed esito non indicati.",
+      "src": {
+        "label": "Starship Desk, McGregor",
+        "url": "https://starshipdesk.com/s/mcgregor-raptor/"
+      }
+    },
+    {
+      "data": "29 dic",
+      "veicolo": "Raptor",
+      "tipo": "Accensione da 95 s",
+      "luogo": "McGregor, banco verticale",
+      "esito": "Esito non indicato",
+      "nota": "Alle 18:51 ora di Roma del 29 dic, per 95 secondi, secondo il registro a schermo della diretta McGregor di NASASpaceflight. Seriale del motore ed esito non indicati.",
+      "src": {
+        "label": "Starship Desk, McGregor",
+        "url": "https://starshipdesk.com/s/mcgregor-raptor/"
+      }
+    },
     {
       "data": "29 dic",
       "veicolo": "Raptor",
@@ -4803,6 +4865,36 @@
   "X_POSTS": {
     "siti": [
       {
+        "id": "2137805828988264614",
+        "autore": "@RGVaerialphotos",
+        "data": "29 dic",
+        "ora": "08:00",
+        "media": "foto",
+        "testo": "Pad 1: i flame bucket potrebbero arrivare nei prossimi giorni",
+        "url": "https://x.com/RGVaerialphotos/status/2137805828988264614",
+        "immagini": [
+          {
+            "tipo": "foto",
+            "url": "https://pbs.twimg.com/media/Hap6pGfa0AAOSjr.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2137807076818821457",
+        "autore": "@RGVaerialphotos",
+        "data": "29 dic",
+        "ora": "08:05",
+        "media": "foto",
+        "testo": "Pad 2 di Starbase, foto aerea",
+        "url": "https://x.com/RGVaerialphotos/status/2137807076818821457",
+        "immagini": [
+          {
+            "tipo": "foto",
+            "url": "https://pbs.twimg.com/media/Hap60XBagAAoueC.jpg"
+          }
+        ]
+      },
+      {
         "id": "2137752970435645536",
         "autore": "@RGVaerialphotos",
         "data": "29 dic",
@@ -4861,39 +4953,73 @@
             "url": "https://pbs.twimg.com/media/Hap5VyzbAAAhQ16.jpg"
           }
         ]
-      },
-      {
-        "id": "2137345287123517829",
-        "autore": "@RGVaerialphotos",
-        "data": "28 dic",
-        "ora": "01:30",
-        "media": "foto",
-        "testo": "Massey's: foto aerea del sito di test, con scavi rettangolari",
-        "url": "https://x.com/RGVaerialphotos/status/2137345287123517829",
-        "immagini": [
-          {
-            "tipo": "foto",
-            "url": "https://pbs.twimg.com/media/HakgCwhbsAAtWas.jpg"
-          }
-        ]
-      },
-      {
-        "id": "2137322646815814131",
-        "autore": "@RGVaerialphotos",
-        "data": "28 dic",
-        "ora": "00:00",
-        "media": "foto",
-        "testo": "Sito di produzione: Gigabay e le due Mega Bay ancora in piedi",
-        "url": "https://x.com/RGVaerialphotos/status/2137322646815814131",
-        "immagini": [
-          {
-            "tipo": "foto",
-            "url": "https://pbs.twimg.com/media/HakfnV9acAAf5Oi.jpg"
-          }
-        ]
       }
     ],
     "prototipi": [
+      {
+        "id": "2138071211481718925",
+        "autore": "@VickiCocks15",
+        "data": "30 dic",
+        "ora": "01:34",
+        "media": "video",
+        "testo": "Ship 40 in demolizione nella Gigabay",
+        "url": "https://x.com/VickiCocks15/status/2138071211481718925",
+        "immagini": [
+          {
+            "tipo": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2138070657610981376/img/gpoN3wFMCNCIvCkg.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2137959529581347041",
+        "autore": "@efraser77",
+        "data": "29 dic",
+        "ora": "18:10",
+        "media": "video",
+        "testo": "La coda di Ship 40 esce dalla Gigabay",
+        "url": "https://x.com/efraser77/status/2137959529581347041",
+        "immagini": [
+          {
+            "tipo": "video",
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2137959113015615488/img/qQ3bH3RyPMNw7yUb.jpg"
+          }
+        ]
+      },
+      {
+        "id": "2137955055269769302",
+        "autore": "@lewisknaggs42",
+        "data": "29 dic",
+        "ora": "17:53",
+        "media": "foto",
+        "testo": "La coda di Ship 40 tagliata sullo stand di trasporto",
+        "url": "https://x.com/lewisknaggs42/status/2137955055269769302",
+        "immagini": [
+          {
+            "tipo": "foto",
+            "url": "https://pbs.twimg.com/media/HauKyHlXcAE08jm.png"
+          }
+        ]
+      },
+      {
+        "id": "2137997167381926034",
+        "autore": "@mcrs987",
+        "data": "29 dic",
+        "ora": "20:40",
+        "media": "foto",
+        "testo": "Gru posizionate sopra il relitto di Booster 22 per sollevare la poppa",
+        "url": "https://x.com/mcrs987/status/2137997167381926034",
+        "immagini": [
+          {
+            "tipo": "foto",
+            "url": "https://pbs.twimg.com/media/HauwKo2XkAA-AZ9.jpg"
+          },
+          {
+            "tipo": "foto",
+            "url": "https://pbs.twimg.com/media/Hauw3zZWoAA0HZi.jpg"
+          }
+        ]
+      },
       {
         "id": "2137280521638146407",
         "autore": "@RGVaerialphotos",
@@ -4921,74 +5047,6 @@
           {
             "tipo": "video",
             "url": "https://pbs.twimg.com/amplify_video_thumb/2136904793444499456/img/Cm9BNw_pAkeDxdjQ.jpg"
-          }
-        ]
-      },
-      {
-        "id": "2136955113612669232",
-        "autore": "@NASASpaceflight",
-        "data": "26 dic",
-        "ora": "23:39",
-        "media": "video",
-        "testo": "Recuperate le tre grid fin di Booster 22 e la struttura che le collega",
-        "url": "https://x.com/NASASpaceflight/status/2136955113612669232",
-        "immagini": [
-          {
-            "tipo": "video",
-            "url": "https://pbs.twimg.com/amplify_video_thumb/2136954945106477056/img/gGhfigtgR6Vy9wdM.jpg",
-            "w": 1168,
-            "h": 648
-          }
-        ]
-      },
-      {
-        "id": "2136572140749197558",
-        "autore": "@mcrs987",
-        "data": "25 dic",
-        "ora": "22:17",
-        "media": "foto",
-        "testo": "Gru in posizionamento per sollevare parti del relitto di Booster 22",
-        "url": "https://x.com/mcrs987/status/2136572140749197558",
-        "immagini": [
-          {
-            "tipo": "photo",
-            "url": "https://pbs.twimg.com/media/Haag32WW4AAW5Ks.jpg",
-            "w": 3732,
-            "h": 2100
-          }
-        ]
-      },
-      {
-        "id": "2133824464697618463",
-        "autore": "@LabPadre",
-        "data": "18 dic",
-        "ora": "08:19",
-        "media": "foto",
-        "testo": "Booster 23: rollout verso il sito di lancio in corso",
-        "url": "https://x.com/LabPadre/status/2133824464697618463",
-        "immagini": [
-          {
-            "tipo": "photo",
-            "url": "https://pbs.twimg.com/media/HZzeCxlW8AAQIUo.jpg",
-            "w": 1920,
-            "h": 1080
-          }
-        ]
-      },
-      {
-        "id": "2133734313174729170",
-        "autore": "@SpaceX",
-        "data": "18 dic",
-        "ora": "02:21",
-        "media": "foto",
-        "testo": "Booster 24 sul launch mount del pad 39A",
-        "url": "https://x.com/SpaceX/status/2133734313174729170",
-        "immagini": [
-          {
-            "tipo": "photo",
-            "url": "https://pbs.twimg.com/media/HZyL7pkWYAAJuuC.jpg",
-            "w": 2048,
-            "h": 1152
           }
         ]
       }

@@ -1,5 +1,5 @@
 {
-  "ultimoAggiornamento": "28 dic 2026, 22:55",
+  "ultimoAggiornamento": "30 dic 2026, 08:40",
   "intro": "I grandi cantieri delle infrastrutture per l'intelligenza artificiale e gli accordi stipulati per energia, calcolo, chip e joint venture. Ogni voce ha data e fonte; le voci «non confermato» vengono da fonti non ufficiali.",
   "cantieri": [
     {
@@ -55,6 +55,22 @@
           "url": "https://datacenternewsusa.com/news/spacexai-gun-range-spam-southaven-data-centers"
         }
       ]
+    },
+    {
+      "id": "colossus-3",
+      "nome": "Colossus 3",
+      "operatore": "SpaceX (xAI)",
+      "luogo": "Willcox, Arizona (USA)",
+      "stato": "Autorizzazione contestata",
+      "capacita": "Non indicata",
+      "breve": "Data center IA di SpaceX. Il 29 dic KJZZ riferisce che la contea di Cochise esaminerà quattro ricorsi contro l'autorizzazione urbanistica del 9 dic.",
+      "dettagli": "L'autorizzazione urbanistica è stata approvata il 9 dicembre 2026 dalla Planning and Zoning Commission. I quattro ricorsi sono arrivati entro la scadenza della vigilia di Natale. La contea ha 30 giorni per fissare le udienze e non ha ancora pubblicato una data. Per costruire servono ancora un accordo di sviluppo e le autorizzazioni statali e federali.",
+      "data": "29 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "KJZZ, 29 dic 2026",
+        "url": "https://www.kjzz.org/business/2026-12-29/cochise-county-will-hear-four-appeals-of-land-use-approval-for-space-x-colossus-3-data-center"
+      }
     },
     {
       "id": "starmind",
