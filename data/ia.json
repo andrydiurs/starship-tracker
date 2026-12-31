@@ -1,5 +1,5 @@
 {
-  "ultimoAggiornamento": "30 dic 2026, 13:27",
+  "ultimoAggiornamento": "31 dic 2026, 08:30",
   "intro": "I grandi cantieri delle infrastrutture per l'intelligenza artificiale e gli accordi stipulati per energia, calcolo, chip e joint venture. Ogni voce ha data e fonte; le voci «non confermato» vengono da fonti non ufficiali.",
   "cantieri": [
     {
@@ -63,13 +63,13 @@
       "luogo": "Willcox, Arizona (USA)",
       "stato": "Autorizzazione contestata",
       "capacita": "Non indicata",
-      "breve": "Data center IA di SpaceX. Il 29 dic KJZZ riferisce che la contea di Cochise esaminerà quattro ricorsi contro l'autorizzazione urbanistica del 9 dic.",
-      "dettagli": "L'autorizzazione urbanistica è stata approvata il 9 dicembre 2026 dalla Planning and Zoning Commission. I quattro ricorsi sono arrivati entro la scadenza della vigilia di Natale. La contea ha 30 giorni per fissare le udienze e non ha ancora pubblicato una data. Per costruire servono ancora un accordo di sviluppo e le autorizzazioni statali e federali.",
-      "data": "29 dic 2026",
+      "breve": "Data center IA di SpaceX. Un avviso della contea di Cochise fissa per venerdì 15 gen 2027, a Bisbee, un'unica udienza del Board of Supervisors sui quattro ricorsi contro l'autorizzazione urbanistica.",
+      "dettagli": "L'autorizzazione urbanistica è stata approvata il 9 dicembre 2026 dalla Planning and Zoning Commission. I quattro ricorsi sono arrivati entro la scadenza della vigilia di Natale. Un avviso legale della contea fissa l'udienza per venerdì 15 gennaio 2027, alle 10:00 o più tardi, a Bisbee: i supervisori possono confermare, modificare, revocare o rinviare l'approvazione. I commenti scritti devono arrivare entro l'8 gennaio 2027; il 5 gennaio è prevista una sessione di lavoro sul contratto di sviluppo con SpaceX. Per costruire servono ancora un accordo di sviluppo e le autorizzazioni statali e federali.",
+      "data": "30 dic 2026",
       "nc": false,
       "src": {
-        "label": "KJZZ, 29 dic 2026",
-        "url": "https://www.kjzz.org/business/2026-12-29/cochise-county-will-hear-four-appeals-of-land-use-approval-for-space-x-colossus-3-data-center"
+        "label": "Tucson Daily Brief, 30 dic 2026",
+        "url": "https://tucsondailybrief.com/tracking/spacex-cochise-timeline.html"
       }
     },
     {
@@ -575,6 +575,36 @@
       "src": {
         "label": "NVIDIA, 1 dic 2026",
         "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+      }
+    },
+    {
+      "id": "nrg-hyperscaler-donie",
+      "titolo": "NRG: fornitura elettrica a lungo termine per un hyperscaler in Texas",
+      "parti": "NRG Energy, hyperscaler cloud e IA non nominato",
+      "categoria": "Energia",
+      "valore": "Circa 1 GW di carico; centrale a gas da 1,2 GW; 15 anni",
+      "breve": "Accordo di fornitura elettrica a lungo termine con un hyperscaler cloud e IA non nominato, per circa 1 GW di nuovo carico da data center in Texas.",
+      "dettagli": "NRG prevede di sviluppare, possedere e gestire una centrale a gas da 1,2 GW accanto al carico, nella zona di Donie, con l'eventuale surplus disponibile per la rete ERCOT. L'accordo copre 15 anni dalla messa in esercizio ed è il primo progetto della strategia «Bring Your Own Power» di NRG per i data center.",
+      "data": "30 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "NRG, 30 dic 2026",
+        "url": "https://www.nrg.com/en/about/newsroom/2026/46251"
+      }
+    },
+    {
+      "id": "fermi-matador-hyperscaler",
+      "titolo": "Fermi: subaffitto con un hyperscaler per Project Matador",
+      "parti": "Fermi Inc., hyperscaler investment-grade non nominato",
+      "categoria": "Energia",
+      "valore": "605 MW, fino a circa 1 GW",
+      "breve": "Subaffitto con un hyperscaler investment-grade non nominato per 605 MW di capacità elettrica a Project Matador, con possibilità di arrivare a circa 1 GW.",
+      "dettagli": "La capacità sarà consegnata a fasi dal terzo trimestre 2027 al secondo trimestre 2028. Fermi fornirà piazzali già livellati, energia, acqua e connettività; il data center lo costruirà l'hyperscaler. Lo stesso annuncio riguarda il nuovo contratto di locazione del terreno con il Texas Tech University System.",
+      "data": "30 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "Fermi via FT, 30 dic 2026",
+        "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612300838BIZWIRE_USPRX____20261228_BW384639-1"
       }
     }
   ]
