@@ -1,5 +1,5 @@
 {
-  "ultimoAggiornamento": "31 dic 2026, 08:30",
+  "ultimoAggiornamento": "31 dic 2026, 13:33",
   "intro": "I grandi cantieri delle infrastrutture per l'intelligenza artificiale e gli accordi stipulati per energia, calcolo, chip e joint venture. Ogni voce ha data e fonte; le voci «non confermato» vengono da fonti non ufficiali.",
   "cantieri": [
     {
@@ -24,15 +24,25 @@
       "operatore": "SpaceX (xAI)",
       "luogo": "Whitehaven, Memphis, Tennessee (USA)",
       "stato": "Operativo, in espansione",
-      "capacita": "430 MW online (220.000 processori)",
-      "breve": "Il secondo campus di Memphis: due cluster online e una nuova fase prevista con almeno altri 220.000 GB300.",
-      "dettagli": "Nel prospetto finale depositato alla SEC il 12 giugno 2026, SpaceX scrive di aver messo online il primo cluster di circa 110.000 processori GB200 (circa 210 MW) in 91 giorni e il secondo, di 110.000 GB300 (220 MW), in 64 giorni: 220.000 processori e 430 MW in tutto. La fase successiva, almeno 220.000 GB300 aggiuntivi e oltre 400 MW, è descritta come prevista e non risulta ancora online.",
-      "data": "12 giu 2026",
+      "capacita": "1.246 MW stimati per i sistemi informatici",
+      "breve": "Il secondo campus di Memphis: secondo Epoch AI tre edifici sono operativi, con una capacità di calcolo stimata equivalente a circa 1,475 milioni di GPU NVIDIA H100.",
+      "dettagli": "Il centro di ricerca Epoch AI, nella scheda aggiornata il 27 novembre 2026, stima 1.246 MW disponibili per i sistemi informatici, sulla base di immagini satellitari e riprese con droni, del raffreddamento e delle informazioni aziendali. Al 28 ottobre 2026 considerava operativi tre edifici. Per il primo trimestre del 2027 prevede una crescita fino a 1.776 MW. Nel prospetto finale depositato alla SEC il 12 giugno 2026, SpaceX aveva indicato online due cluster con 220.000 processori in tutto (circa 110.000 GB200 e 110.000 GB300), per 430 MW. Il 30 dicembre 2026 Elon Musk ha dichiarato su X che SpaceX ha più di 1,2 milioni di chip NVIDIA Blackwell operativi, di cui circa un milione GB300, senza precisare quali siti siano compresi nel totale.",
+      "data": "30 dic 2026",
       "nc": false,
       "src": {
-        "label": "Data Center Fact Check, 22 nov 2026",
-        "url": "https://datacenterfactcheck.org/articles/ai-training-colossus"
-      }
+        "label": "Epoch AI, 27 nov 2026",
+        "url": "https://epoch.ai/data/ai-data-centers/directory/colossus-2"
+      },
+      "altreFonti": [
+        {
+          "label": "Dow Jones via Morningstar, 30 dic 2026",
+          "url": "https://www.morningstar.com/news/dow-jones/202612303533/spacex-has-more-than-12-million-nvidia-blackwell-chips-operational-musk-says"
+        },
+        {
+          "label": "Data Center Fact Check, 22 nov 2026",
+          "url": "https://datacenterfactcheck.org/articles/ai-training-colossus"
+        }
+      ]
     },
     {
       "id": "southaven",
