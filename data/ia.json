@@ -1,5 +1,5 @@
 {
-  "ultimoAggiornamento": "31 dic 2026, 13:33",
+  "ultimoAggiornamento": "1 gen 2027, 08:40",
   "intro": "I grandi cantieri delle infrastrutture per l'intelligenza artificiale e gli accordi stipulati per energia, calcolo, chip e joint venture. Ogni voce ha data e fonte; le voci «non confermato» vengono da fonti non ufficiali.",
   "cantieri": [
     {
@@ -615,6 +615,21 @@
       "src": {
         "label": "Fermi via FT, 30 dic 2026",
         "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612300838BIZWIRE_USPRX____20261228_BW384639-1"
+      }
+    },
+    {
+      "id": "xcel-hyperscaler-data-center",
+      "titolo": "Xcel Energy: accordo ventennale di fornitura elettrica per un data center",
+      "parti": "Xcel Energy, hyperscaler non nominato",
+      "categoria": "Energia",
+      "valore": "Circa 4.400 MW di nuova generazione, investimento incrementale di circa 8 miliardi di dollari",
+      "breve": "Accordo ventennale di fornitura elettrica con un hyperscaler non nominato, per un data center, sostenuto da circa 4.400 MW di nuova generazione.",
+      "dettagli": "Nel Form 8-K firmato il 31 dic 2026 Xcel dichiara di aver stipulato a dicembre 2026 un accordo ventennale di fornitura elettrica con un hyperscaler non nominato, per un data center. L'accordo è sostenuto da circa 4.400 MW di nuova generazione (3.000 MW di proprietà e 1.400 MW tramite PPA) e da un investimento incrementale di circa 8 miliardi di dollari. Il cliente copre i costi incrementali del nuovo carico; le richieste di approvazione dell'accordo e della generazione sono attese nel 2027. Non sono indicati né il cliente, né il luogo, né il giorno esatto della firma.",
+      "data": "31 dic 2026",
+      "nc": false,
+      "src": {
+        "label": "Form 8-K Xcel Energy, 31 dic 2026",
+        "url": "https://www.stocktitan.net/sec-filings/XEL/8-k-xcel-energy-inc-reports-material-event-ba942cf939af.html"
       }
     }
   ]
