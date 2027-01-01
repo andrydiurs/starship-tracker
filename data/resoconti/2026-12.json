@@ -1,0 +1,575 @@
+{
+ "id": "2026-12",
+ "mese": "Dicembre 2026",
+ "titolo": "Dicembre 2026: entrambi gli stadi tornano alla torre",
+ "occhiello": "Resoconto mensile",
+ "periodo": "1-31 dicembre 2026",
+ "aggiornato": "1 gen 2027, 09:01",
+ "nota": "Resoconto completo del mese, dal 1° al 31 dicembre, con le notizie arrivate fino alla mattina del 1° gennaio 2027. Date e orari in ora di Roma; le date provvisorie (NET), le stime e le segnalazioni della community sono indicate come non ufficiali o non confermate.",
+ "sommario": "Con il Flight 16 la torre del Pad 2 cattura sia Booster 23 sia Ship 43, mentre Booster 24 arriva in Florida e prova il nuovo pad di LC-39A. Sul fronte IA, Stargate Abilene è operativo e si moltiplicano gli accordi per l'energia.",
+ "intro": [
+  "Dicembre ha chiuso il 2026 con il primo recupero completo di Starship al sito di lancio: durante il Flight 16, decollato il 21 dicembre, la torre del Pad 2 di Starbase ha catturato Booster 23 e, il giorno successivo, Ship 43 di ritorno dall'orbita ([SpaceX](https://www.spacex.com/launches/starship-flight-16)). Si è così chiusa la domanda rimasta aperta a novembre: il volo è partito dal Texas, mentre la Florida ha accolto il suo primo Super Heavy, Booster 24, che ha inaugurato le prove del nuovo pad di LC-39A. Nel frattempo a Starbase la Gigabay ha concluso la fase di costruzione e al Pad 1 sono arrivati i primi grandi elementi del deflettore di fiamma. Anche le infrastrutture per l'intelligenza artificiale hanno fatto passi avanti, con il completamento del campus Stargate di Abilene e una serie di accordi per assicurare energia ai nuovi data center."
+ ],
+ "sezioni": [
+  {
+   "k": "siti",
+   "titolo": "Cantieri",
+   "sottotitolo": "Il Pad 2 torna operativo, il Pad 1 riceve il deflettore e LC-39A accoglie il primo booster",
+   "blocchi": [
+    {
+     "p": "Al Pad 2 di Starbase il mese è cominciato con un imprevisto. Il 5 dicembre, durante una prova del sistema deluge limitata alla trincea, si è rotto il collettore dei generatori di gas che alimentano il deflettore. [@CSI_Starbase](https://x.com/CSI_Starbase/status/2130135865729130684) aveva descritto danni anche alla flangia e allo skid di alimentazione; il suo post è stato poi rimosso da X, secondo quanto riferito dallo stesso autore. [NASASpaceflight](https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/) ha ricostruito in seguito che SpaceX ha riparato il sistema in cinque giorni, riportandolo in funzione il 10 dicembre e sbloccando così lo static fire di Booster 23. Dopo una nuova prova nella sola trincea, nella notte del 17 dicembre ora di Roma il Pad 2 ha eseguito un test completo del deluge, con i cicli previsti sia per il lancio sia per la cattura, come ha mostrato [Erik Fraser di NSF](https://x.com/efraser77/status/2133389499774509545)."
+    },
+    {
+     "p": "Dopo il doppio recupero del Flight 16, il Pad 2 è tornato alle verifiche. Secondo [@VickiCocks15](https://x.com/VickiCocks15/status/2136188645686034913), fonte non ufficiale, il 23 dicembre i chopsticks sono stati alzati probabilmente per fare spazio a una gru impegnata con la struttura di servizio del launch mount, e il 24 sono stati riabbassati, forse a causa del vento; non risulta che la struttura sia stata installata."
+    },
+    {
+     "p": "Sul lato opposto del complesso di lancio è proseguita la ricostruzione del Pad 1. A inizio mese, secondo segnalazioni non ufficiali raccolte da [Starship Desk](https://starshipdesk.com/s/pad1/), si stavano posando le pareti della trincea e il 3 dicembre sarebbero arrivate le due sezioni laterali del deflettore di fiamma; il 15 dicembre [@RGVaerialphotos](https://x.com/RGVaerialphotos/status/2132958894133833790) ha messo a confronto in due foto aeree il Pad 1 ancora in lavori e il Pad 2 operativo. Il 23 dicembre, sempre secondo account non ufficiali, dal lotto Sanchez è stato portato al complesso di lancio il collettore dell'apice del deflettore ([@Star_Tracked](https://x.com/Star_Tracked/status/2135943496326643768)). Una foto aerea pubblicata da [@RGVaerialphotos](https://x.com/RGVaerialphotos/status/2137284887673557068) il 27 dicembre mostrava ancora al lotto Sanchez, quattro giorni prima, le sezioni curve del deflettore e il nuovo launch mount circondato dai ponteggi."
+    },
+    {
+     "x": {
+      "autore": "@RGVaerialphotos",
+      "data": "15 dic",
+      "ora": "23:00",
+      "testo": "Il Pad 1 e il Pad 2 di Starbase a confronto nelle foto aeree del 13 dicembre.",
+      "url": "https://x.com/RGVaerialphotos/status/2132958894133833790",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HZjy21casAA86Hp.jpg",
+        "w": 4096,
+        "h": 2731
+       }
+      ]
+     }
+    },
+    {
+     "p": "Nelle prime ore del 30 dicembre ora di Roma le due rampe del doppio deflettore di fiamma sono state trasportate dal lotto Sanchez al complesso di lancio, come hanno documentato [@TrackingTheSB](https://x.com/TrackingTheSB/status/2138180231349608501) e [@CSI_Starbase](https://x.com/CSI_Starbase/status/2138197156804849753). Si tratta della consegna in vista dell'installazione, che a fine mese non risultava completata; [@RGVaerialphotos](https://x.com/RGVaerialphotos/status/2138148763839746267) ha ricordato che erano passati 14 mesi dall'ultimo volo partito da quella rampa."
+    },
+    {
+     "x": {
+      "autore": "@TrackingTheSB",
+      "data": "30 dic",
+      "ora": "08:47",
+      "testo": "Le rampe del deflettore di fiamma del Pad 1 arrivano al sito di lancio di Starbase.",
+      "url": "https://x.com/TrackingTheSB/status/2138180231349608501",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HaxXZU4b0AAPD7j.jpg",
+        "w": 1201,
+        "h": 602
+       }
+      ]
+     }
+    },
+    {
+     "p": "In Florida, LC-39A è passato dalla costruzione all'attivazione. Per il 1° dicembre era stata segnalata, senza conferma, una prova della torre con chopsticks e deluge senza veicolo ([Starship Desk](https://starshipdesk.com/s/lc39a/)); il 17 dicembre gli stessi chopsticks hanno sollevato per la prima volta un veicolo, Booster 24, posandolo sul launch mount intorno alle 16:30 ora di Roma ([NASASpaceflight](https://x.com/NASASpaceflight/status/2133587425553195128)). Il giorno dopo il pad ha effettuato il primo caricamento di propellente. Poco distante, a Cape Canaveral, [NASASpaceflight](https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/) segnalava in diverse fasi di costruzione altri due pad Starship nell'ex sito ULA, SLC-37A e SLC-37B."
+    },
+    {
+     "x": {
+      "autore": "@SpaceX",
+      "data": "18 dic",
+      "ora": "02:21",
+      "testo": "Booster 24 sul launch mount di LC-39A, al Kennedy Space Center: è il primo booster arrivato sul pad Starship della Florida.",
+      "url": "https://x.com/SpaceX/status/2133734313174729170",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HZyL7pkWYAAJuuC.jpg",
+        "w": 2048,
+        "h": 1152
+       }
+      ]
+     }
+    },
+    {
+     "p": "Al sito di produzione di Starbase, il 26 dicembre [@ENNEPS](https://x.com/ENNEPS/status/2136928596434334118) ha pubblicato il video «The Final Update» sulla Gigabay: dopo 14 mesi di costruzione le porte risultavano chiuse ed erano state rimosse le ultime gru usate per il cantiere. L'edificio è entrato nella fase operativa con due Ship al suo interno, mentre l'allestimento interno continuerà per molti mesi. Il 28 dicembre [@RGVaerialphotos](https://x.com/RGVaerialphotos/status/2137363519817630093) ha scritto in una risposta su X che le Mega Bay verranno demolite per espandere le Gigabay: è un'affermazione non ufficiale e non confermata da SpaceX, e nelle foto aeree le due Mega Bay erano ancora in piedi."
+    },
+    {
+     "x": {
+      "autore": "@ENNEPS",
+      "data": "26 dic",
+      "ora": "21:54",
+      "testo": "Il video riepilogativo della costruzione della Gigabay di Starbase, dopo 14 mesi di lavori.",
+      "url": "https://x.com/ENNEPS/status/2136928596434334118",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2136927275157229568/img/4fR8BbmkEIwzcsGt.jpg",
+        "w": 1920,
+        "h": 1080
+       }
+      ]
+     }
+    },
+    {
+     "p": "A Massey's, la sera del 15 dicembre ora locale, è scoppiato un piccolo incendio mentre Ship 45 si trovava sullo stand per le prove criogeniche. [SpaceX](https://x.com/SpaceX/status/2133033120706216370) ha comunicato alle 03:55 del 16 dicembre ora di Roma che le fiamme non erano collegate al veicolo né al test in corso; i vigili del fuoco di Starbase e Brownsville le hanno spente e non ci sono stati feriti. Causa e punto esatto non sono stati chiariti. Il 28 dicembre [@RGVaerialphotos](https://x.com/RGVaerialphotos/status/2137345287123517829) ha mostrato nuovi scavi rettangolari nello stesso sito di prova: nei commenti si è ipotizzata una nuova trincea di fiamma, magari per gli static fire dei booster, ma la destinazione non è confermata. RGV ha documentato anche la rapida crescita del sito chiamato «444», in una foto aerea diffusa il [15 dicembre](https://x.com/RGVaerialphotos/status/2132898487859634227)."
+    },
+    {
+     "x": {
+      "autore": "@RGVaerialphotos",
+      "data": "28 dic",
+      "ora": "01:30",
+      "testo": "Il sito di prova di Massey's visto dall'alto, con i nuovi scavi rettangolari.",
+      "url": "https://x.com/RGVaerialphotos/status/2137345287123517829",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HakgCwhbsAAtWas.jpg",
+        "w": 4096,
+        "h": 2731
+       }
+      ]
+     }
+    },
+    {
+     "p": "Starbase si è allargata anche sul piano amministrativo: il 14 dicembre la commissione cittadina ha approvato l'annessione di cinque proprietà per quasi 400 acri, quattro delle quali appartenenti a SpaceX, tra cui il lotto Riverbend vicino a Massey's ([MyRGV](https://myrgv.com/local-news/2026/12/15/starbase-expands-footprint-with-roughly-400-acres-annexed/)). Guardando più lontano, il 16 dicembre in un incontro pubblico a Kaplan, in Louisiana, Gwynne Shotwell ha detto che i primi permessi per Starbase Louisiana sono attesi a febbraio 2027, con la costruzione a partire dal 2027 e il primo lancio nel 2029 ([Acadiana News First](https://www.acadiananewsfirst.com/2026/12/16/spacex-president-gov-landry-discuss-permits-coastal-access-kaplan-town-hall/)). Il 28 dicembre il distretto di New Orleans dell'[US Army Corps of Engineers](https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf) ha pubblicato la domanda di SpaceX per un molo sul Freshwater Bayou Channel, quattro moli interni, una strada di accesso di circa 15 miglia e il dragaggio dei canali presso Pecan Island. I commenti si possono inviare fino al 27 gennaio 2027: per ora è una richiesta di autorizzazione, non l'inizio dei lavori."
+    }
+   ]
+  },
+  {
+   "k": "prototipi",
+   "titolo": "Prototipi",
+   "sottotitolo": "Booster 23 e Ship 43 tornano a casa, Booster 24 apre la strada verso la Florida",
+   "blocchi": [
+    {
+     "p": "**Booster 23**, destinato al Flight 16, a inizio dicembre si trovava nella Mega Bay 1. Il 9 dicembre è stato trasportato al Pad 2 e sollevato sul launch mount ([@TrackingTheSB](https://x.com/TrackingTheSB/status/2130777430373830692)); dopo lo static fire dell'11 dicembre è rientrato il 12 nella Mega Bay 1 per l'installazione del sistema di terminazione del volo. Il 16 dicembre è uscito nel ring yard mostrando il numero di serie dipinto sul fianco: secondo [@colleenadastra di NSF](https://x.com/colleenadastra/status/2133257272273035415) è il primo Super Heavy a ricevere queste decalcomanie. Poco dopo la mezzanotte del 17 dicembre è tornato nel capannone e il trasporto al pad previsto per quel giorno è stato rinviato, senza che fosse comunicato il motivo. Dopo il volo, il booster è stato messo in sicurezza e il 22 dicembre è rientrato nella Mega Bay 1, dove è stato collocato su uno stand per il ricondizionamento in vista di un secondo volo ([NASASpaceflight](https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/))."
+    },
+    {
+     "x": {
+      "autore": "@colleenadastra",
+      "data": "16 dic",
+      "ora": "18:45",
+      "testo": "Booster 23 con il numero di serie dipinto, osservato da NASASpaceflight come il primo Super Heavy con decalcomanie.",
+      "url": "https://x.com/colleenadastra/status/2133257272273035415",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HZraCpdWUAAqk2T.jpg",
+        "w": 3276,
+        "h": 1844
+       }
+      ]
+     }
+    },
+    {
+     "p": "**Ship 43**, la sua compagna di volo, è andata a Massey's il 4 dicembre per le prove dei motori, come ha registrato [@VickiCocks15](https://x.com/VickiCocks15/status/2128820344630718638), fonte non ufficiale. È tornata al sito di produzione il 7 dicembre ([@TrackingTheSB](https://x.com/TrackingTheSB/status/2129787876011311410)) ed è stata sistemata nella Mega Bay 2 per i controlli finali e il carico dei satelliti Starlink: la sera del 17 dicembre lo stesso account ha visto il caricatore PEZ dirigersi verso la Ship, un dettaglio anch'esso non confermato ufficialmente ([@VickiCocks15](https://x.com/VickiCocks15/status/2133679332790788130)). Dopo la cattura del 22 dicembre, la Ship è stata abbassata sul suo supporto ed è rientrata nella Mega Bay 2 il 23 dicembre per il ricondizionamento. Secondo [NASASpaceflight](https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/), Ship 43 è tornata con soltanto poche piastrelle mancanti, nessuna in punti critici; SpaceX userà i dati di questo volo insieme a quelli di Ship 42 per migliorare il fissaggio dello scudo termico."
+    },
+    {
+     "x": {
+      "autore": "@TrackingTheSB",
+      "data": "23 dic",
+      "ora": "07:09",
+      "testo": "Ship 43 rientra al sito di produzione dopo il recupero del Flight 16.",
+      "url": "https://x.com/TrackingTheSB/status/2135618705178390595",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HaM9063WUAAwWMX.jpg",
+        "w": 836,
+        "h": 706
+       }
+      ]
+     }
+    },
+    {
+     "p": "**Booster 24** è stato il protagonista del primo trasferimento di un Super Heavy verso la Florida. SpaceX lo ha mostrato in orizzontale nella Gigabay di Starbase il [5 dicembre](https://x.com/SpaceX/status/2129243969599254697); il 6 dicembre è partito verso il porto di Brownsville e il 7 è stato caricato sulla chiatta «You'll Thank Me Later» ([@RGVaerialphotos](https://x.com/RGVaerialphotos/status/2129996427694604715)). [SpaceX](https://www.spacex.com/updates/starship-to-florida) ha spiegato che il booster viaggiava senza i 33 Raptor 3, da installare dopo le prime prove in Florida. Il 13 dicembre Booster 24 è sbarcato al Kennedy Space Center per raggiungere la Gigabay di Roberts Road ([Spaceflight Now](https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/)); gli osservatori del [forum NSF](https://forum.nasaspaceflight.com/index.php?topic=65789.180), una fonte della community non ufficiale, avevano seguito anche l'arrivo del convoglio a Port Canaveral il 12 dicembre ora locale. Dopo le prove a LC-39A è rientrato nella Gigabay della Florida, dove il 23 dicembre [NASASpaceflight](https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/) lo indicava in fase di installazione dei motori."
+    },
+    {
+     "x": {
+      "autore": "@SpaceX",
+      "data": "7 dic",
+      "ora": "22:27",
+      "testo": "Booster 24 in preparazione al trasporto via mare da Starbase alla Florida.",
+      "url": "https://x.com/SpaceX/status/2130051577142538496",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HY92YGlXMAABBJj.jpg",
+        "w": 4096,
+        "h": 2304
+       }
+      ]
+     }
+    },
+    {
+     "p": "Osservando le immagini del trasporto, il 13 dicembre [@mcrs987](https://x.com/mcrs987/status/2132246250212770159) ha analizzato la protezione termica della parte posteriore dei booster: secondo la sua ricostruzione non ufficiale, Booster 24 conserva in gran parte piastrelle di acciaio, con alcune zone coperte da lamiere in lega Haynes 230 e un anello esterno in A286. Alla sua analisi seguiva l'ipotesi che queste lamiere, più sottili e leggere, possano sostituire le piastrelle nei prossimi veicoli. **Ship 44**, indicata come la Ship del primo volo dalla Florida, è rimasta invece in Texas, perché il Kennedy Space Center non dispone di un banco per le prove delle Ship; il 23 dicembre si preparava nella Mega Bay 2 alla campagna di static fire ([NASASpaceflight](https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/)). Il 26 dicembre la chiatta «You'll Thank Me Later» ha lasciato Port Canaveral diretta verso Starbase ([@JConcilus](https://x.com/JConcilus/status/2136904962756202819)): gli osservatori ritengono che vada a prendere Ship 44, ma SpaceX non lo ha confermato."
+    },
+    {
+     "p": "Più indietro nella linea di produzione, **Ship 45** si trovava a Massey's per le prove criogeniche, come riferito il 13 dicembre da [@RGVaerialphotos](https://x.com/RGVaerialphotos/status/2132208054221553696), ed è rimasta integra durante l'incendio del sito; il 17 dicembre è ripartita verso la Mega Bay 2 al termine della campagna ([@RGVaerialphotos](https://x.com/RGVaerialphotos/status/2133450546455654812)). **Booster 25**, il cui serbatoio di ossigeno liquido risultava completato già a inizio mese secondo segnalazioni non ufficiali ([Starship Desk](https://starshipdesk.com/week/2026-W49/)), ha raggiunto Massey's nella notte tra il 22 e il 23 dicembre. [NASASpaceflight](https://x.com/NASASpaceflight/status/2135615925986717868) lo aveva inizialmente associato a quello che al momento era il Flight 18, ma il 31 dicembre la stessa testata ha osservato che l'assegnazione è incerta, perché anche Booster 23 è tornato dal volo ed è disponibile ([NASASpaceflight](https://x.com/NASASpaceflight/status/2138414605839835504)). **Booster 26**, secondo [@5thv3superheavy](https://x.com/5thv3superheavy/status/2138341681602961565), ha iniziato il 30 dicembre nella Mega Bay 1 l'assemblaggio del serbatoio di metano con l'anello di hot staging integrato: è una segnalazione non confermata di un solo account."
+    },
+    {
+     "p": "Quanto alle Ship più giovani, l'8 dicembre [@VickiCocks15](https://x.com/VickiCocks15/status/2130309633978085596) ha segnalato il completamento dell'assemblaggio delle sezioni di **Ship 46** nella Mega Bay 2, senza conferme ufficiali. Di **Ship 47**, il 13 dicembre il nosecone era dentro la Mega Bay 2, mentre il dispenser PEZ e la sezione con la cupola anteriore attendevano all'esterno ([@RGVaerialphotos](https://x.com/RGVaerialphotos/status/2132718582429892880)); nella notte del 30 dicembre ora di Roma la sezione A3:4 sarebbe entrata nella Mega Bay 1 ([@VickiCocks15](https://x.com/VickiCocks15/status/2138071376393072742)) e il 31 dicembre i tubi di trasferimento sono usciti dalla Starfactory, presumibilmente per l'integrazione ([@VickiCocks15](https://x.com/VickiCocks15/status/2138673460398485864)). Entrambe le ultime segnalazioni provengono da un'unica fonte non ufficiale. Il 29 dicembre il foglio di calcolo collaborativo sul programma Starship riportava l'inizio dell'unione tra nosecone e sezione payload di **Ship 49**, un'informazione della community non confermata ([Starship Desk](https://starshipdesk.com/v/S49/))."
+    },
+    {
+     "x": {
+      "autore": "@RGVaerialphotos",
+      "data": "15 dic",
+      "ora": "07:05",
+      "testo": "Il nosecone di Ship 47 dentro la Mega Bay 2, il 13 dicembre.",
+      "url": "https://x.com/RGVaerialphotos/status/2132718582429892880",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HZjwDZJa0AA66KE.jpg",
+        "w": 3398,
+        "h": 2265
+       }
+      ]
+     }
+    },
+    {
+     "p": "Le feste hanno portato anche il recupero in mare dei resti di **Booster 22**, ammarato nel Golfo durante il Flight 15 di novembre. Le operazioni sono state avvistate il 25 dicembre con il rimorchiatore Isabelle e una chiatta di Resolve Marine, secondo account non ufficiali ([@VickiCocks15](https://x.com/VickiCocks15/status/2136625374964629849)). Il 26 dicembre sono state issate le tre grid fin insieme alla struttura che le collega ([NASASpaceflight](https://x.com/NASASpaceflight/status/2136955113612669232)). [@mcrs987](https://x.com/mcrs987/status/2137997167381926034) ha descritto il taglio delle parti in eccesso del serbatoio prima del sollevamento della sezione dei motori, recuperata il 30 dicembre ([NASASpaceflight](https://x.com/NASASpaceflight/status/2138327104211079527)); la sera del 31 dicembre è stata tirata a bordo quella che sembra la cupola anteriore, priva dell'anello di hot staging ([@mcrs987](https://x.com/mcrs987/status/2138757805071102404))."
+    },
+    {
+     "x": {
+      "autore": "@mcrs987",
+      "data": "31 dic",
+      "ora": "23:02",
+      "testo": "Il sollevamento dal Golfo di quella che sembra la cupola anteriore di Booster 22.",
+      "url": "https://x.com/mcrs987/status/2138757805071102404",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/Ha5k2h8XsAEftp_.jpg",
+        "w": 3472,
+        "h": 2880
+       }
+      ]
+     }
+    },
+    {
+     "p": "A terra, **Ship 42**, catturata a novembre, non ha registrato spostamenti pubblici rilevanti nel mese; uno dei suoi motori è però ricomparso a McGregor, come raccontato nella sezione Test. Un destino diverso è toccato a **Ship 40**, che si trovava nella Gigabay di Starbase. A metà dicembre le sono state tolte le alette posteriori ([@VickiCocks15](https://x.com/VickiCocks15/status/2133179976589418600)), e il 29 dicembre è diventato chiaro che era in corso lo smantellamento: la sezione di coda, tagliata, è uscita dalla Gigabay su uno stand di trasporto ([Erik Fraser di NSF](https://x.com/efraser77/status/2137959529581347041)). Il 30 dicembre è stata separata un'altra sezione, destinata al lotto Sanchez per la rottamazione ([Lewis Knaggs](https://x.com/lewisknaggs42/status/2138322672438198379)). A Massey's è proseguita dal 2 dicembre la demolizione dell'articolo di prova S43.1; il 30 dicembre [@VickiCocks15](https://x.com/VickiCocks15/status/2138314619693269060) ha segnalato la rimozione degli ultimi resti dal «Supercrusher», informazione non confermata da altre fonti."
+    },
+    {
+     "x": {
+      "autore": "@lewisknaggs42",
+      "data": "29 dic",
+      "ora": "17:53",
+      "testo": "La sezione di coda di Ship 40, tagliata e posta sullo stand di trasporto per uscire dalla Gigabay. Credito: LabPadre.",
+      "url": "https://x.com/lewisknaggs42/status/2137955055269769302",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HauKyHlXcAE08jm.png",
+        "w": 740,
+        "h": 592
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "k": "test",
+   "titolo": "Test",
+   "sottotitolo": "Gli static fire del Flight 16, il primo rifornimento in Florida e la criogenia dei veicoli successivi",
+   "blocchi": [
+    {
+     "p": "Le prove del volo sono cominciate a Massey's con Ship 43. Intorno all'01:10 del 5 dicembre ora di Roma la Ship ha eseguito uno static fire con un solo motore, che SpaceX ha confermato poco dopo secondo [NASASpaceflight](https://x.com/NASASpaceflight/status/2129052742140211651); alle 17:15 circa dello stesso giorno ha acceso tutti e sei i motori, per l'intera durata prevista secondo LabPadre ([NASASpaceflight](https://x.com/NASASpaceflight/status/2129278621407981867)). Il successivo rientro al sito di produzione ha chiuso la fase di prove a terra della Ship prima del lancio."
+    },
+    {
+     "x": {
+      "autore": "@NASASpaceflight",
+      "data": "5 dic",
+      "ora": "19:15",
+      "testo": "Lo static fire a sei motori di Ship 43 a Massey's.",
+      "url": "https://x.com/NASASpaceflight/status/2129278621407981867",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2129278566969860096/img/5ut56rp4Nz8wUDHv.jpg",
+        "w": 1088,
+        "h": 608
+       }
+      ]
+     }
+    },
+    {
+     "p": "Booster 23 ha dovuto attendere la riparazione del deluge del Pad 2. L'11 dicembre, intorno alle 22:25 ora di Roma, ha acceso tutti i 33 Raptor ([NASASpaceflight](https://x.com/NASASpaceflight/status/2131500974233534973)); il giorno seguente [SpaceX](https://x.com/SpaceX/status/2131794819584491979) ha confermato che lo static fire era durato per l'intero tempo previsto in vista del Flight 16."
+    },
+    {
+     "x": {
+      "autore": "@SpaceX",
+      "data": "12 dic",
+      "ora": "17:54",
+      "testo": "Lo static fire a piena durata dei 33 motori di Booster 23 al Pad 2.",
+      "url": "https://x.com/SpaceX/status/2131794819584491979",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2131794209266892800/img/MD8ZDUS4P9rnMNMU.jpg",
+        "w": 3840,
+        "h": 2160
+       }
+      ]
+     }
+    },
+    {
+     "p": "Il 14 dicembre è iniziata a Massey's la campagna criogenica di Ship 45 ([@colleenadastra di NSF](https://x.com/i/status/2132601338508853262)). [Next Spaceflight](https://nextspaceflight.com/starship/) registra tre prove, il 14, il 15 e il 16 dicembre, l'ultima dopo l'incendio che SpaceX ha dichiarato estraneo alla Ship e alla prova in corso. Gli esiti delle singole prove non sono stati comunicati; il veicolo è rientrato in produzione il 17 dicembre."
+    },
+    {
+     "x": {
+      "autore": "@NASASpaceflight",
+      "data": "16 dic",
+      "ora": "04:28",
+      "testo": "L'incendio del 15 dicembre a Massey's, dichiarato da SpaceX estraneo a Ship 45 e al test in corso.",
+      "url": "https://x.com/NASASpaceflight/status/2133041609360966133",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HZoWBZzXkAAQtUP.jpg",
+        "w": 4096,
+        "h": 2305
+       }
+      ]
+     }
+    },
+    {
+     "p": "Il 18 dicembre, un giorno dopo la data che era circolata in modo non ufficiale, SpaceX ha caricato per la prima volta propellente in un veicolo sul pad di LC-39A. Booster 24, ancora privo di motori, ha ricevuto una quantità parziale di ossigeno liquido, circa un quarto del serbatoio secondo l'aspetto visibile, e poi è stato svuotato. [NASASpaceflight](https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/) ha sottolineato che anche una prova breve ha permesso di verificare insieme per la prima volta il nuovo parco serbatoi, i collegamenti del pad e il booster; SpaceX non ha pubblicato un resoconto dettagliato."
+    },
+    {
+     "p": "Dopo il volo, il 22 dicembre la FAA ha pubblicato la restrizione temporanea dello spazio aereo FDC 6/4917 nell'area di Brownsville, valida dal 28 dicembre alle 06:00 al 7 gennaio 2027 alle 06:00 ora di Roma ([FAA](https://tfr.faa.gov/tfrapi/getWebText?notamId=6/4917)). [NASASpaceflight](https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/) l'ha indicata come una possibile finestra per gli static fire di Ship 44, ma l'avviso non nomina alcun veicolo e fino al 31 dicembre non risultano registrate accensioni di questa Ship."
+    },
+    {
+     "p": "Il mese si è chiuso a Massey's con la prima prova criogenica di Booster 25. Il booster ha cominciato a coprirsi di brina e a sfiatare intorno alle 22:59 del 30 dicembre ora di Roma; [@LabPadre](https://x.com/LabPadre/status/2138401731260174678) ha segnalato il test alle 23:27 e [NASASpaceflight](https://x.com/NASASpaceflight/status/2138414605839835504) lo ha confermato alle 00:19 del 31 dicembre. Il completamento e l'esito non sono stati comunicati entro fine anno."
+    },
+    {
+     "x": {
+      "autore": "@5thv3superheavy",
+      "data": "31 dic",
+      "ora": "06:49",
+      "testo": "Booster 25 coperto di brina a Massey's durante la sua prima prova criogenica. Credito: NASASpaceflight Starbase Live.",
+      "url": "https://x.com/5thv3superheavy/status/2138512755879809091",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/Ha2GArVbUAAW3k5.jpg",
+        "w": 1280,
+        "h": 647
+       }
+      ]
+     }
+    },
+    {
+     "p": "A McGregor il lavoro sui Raptor è continuato per tutto dicembre. Il 14 dicembre è arrivato al sito di prova il Raptor 3 numero 181, uno dei motori che avevano portato nello spazio Ship 42 con il Flight 15; [@SpaceRhin0](https://x.com/SpaceRhin0/status/2132494648748786147) lo ha visto di nuovo dirigersi verso l'area di test il [18 dicembre](https://x.com/i/status/2134046786587107458), lo stesso giorno in cui era visibile il Raptor 3 per il vuoto numero 317 ([@SpaceRhin0](https://x.com/i/status/2134042141420814494)). Sono osservazioni non ufficiali e non indicano l'esito delle prove. Tra il 23 e il 31 dicembre il registro della diretta di NASASpaceflight, ripreso da [Starship Desk](https://starshipdesk.com/raptor/tests/), ha annotato numerose accensioni sui banchi North, South e verticale, alcune seguite da una riaccensione dopo pochi minuti. Le più lunghe sono state registrate il 30 dicembre, con 356 secondi, e il 31 dicembre alle 21:14 ora di Roma, con 349 secondi sul banco Raptor South ([Starship Desk](https://starshipdesk.com/s/mcgregor-raptor/)). Il registro non riporta né il numero di serie dei motori né il risultato delle accensioni."
+    },
+    {
+     "x": {
+      "autore": "@SpaceRhin0",
+      "data": "14 dic",
+      "ora": "16:15",
+      "testo": "Il Raptor 3 numero 181, già volato su Ship 42, arriva al sito di prova di McGregor.",
+      "url": "https://x.com/SpaceRhin0/status/2132494648748786147",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2132494092613435393/img/a-sN9lan17jOzsdn.jpg",
+        "w": 1920,
+        "h": 1080
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "k": "lanci",
+   "titolo": "Lanci",
+   "sottotitolo": "Il Flight 16 da Starbase e l'attesa per il debutto dalla Florida",
+   "blocchi": [
+    {
+     "p": "Il Flight 16 è comparso il 3 dicembre nella pianificazione del traffico aereo CADENA con data NET 16 dicembre, non ufficiale ([NASASpaceflight](https://x.com/i/status/2128511630166327534)). Con il rinvio delle prove di Booster 23, l'11 dicembre le indicazioni sono passate al 20 dicembre, e il 14 dicembre [SpaceX](https://x.com/SpaceX/status/2132551060375933140) ha annunciato ufficialmente di puntare a quella data. La FAA ha emesso la modifica della licenza di lancio e rientro VOL 23-129, revisione 11.0, in vigore dal 14 dicembre e resa nota il 15 ([NASASpaceflight](https://x.com/NASASpaceflight/status/2132907746559164575); [documento FAA](https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true)). Il 20 dicembre SpaceX ha interrotto il tentativo per una perdita nel sistema di propellente a terra e ha fissato il nuovo tentativo per il giorno successivo ([SpaceX](https://x.com/SpaceX/status/2134762953823904135))."
+    },
+    {
+     "p": "Booster 23 e Ship 43 sono decollati dal Pad 2 di Starbase il 21 dicembre intorno alle 22:14 ora di Roma. Booster 23 è stato catturato dalla torre pochi minuti dopo, diventando il primo booster V3 recuperato in questo modo; durante l'accensione di atterraggio uno dei tredici motori previsti non è rimasto acceso, secondo [NASASpaceflight](https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/). Ship 43 ha rilasciato in orbita 24 satelliti Starlink V3 e il 22 dicembre alle 20:46 circa è stata a sua volta catturata dai chopsticks del Pad 2, dopo circa 22 ore e mezza di volo: [SpaceX](https://x.com/SpaceX/status/2135462114399494413) ha definito questo momento la prima volta in cui un veicolo di lancio di classe orbitale viene recuperato interamente alla rampa. Elon Musk ha poi confermato che entrambi i veicoli voleranno di nuovo, riferisce NASASpaceflight."
+    },
+    {
+     "x": {
+      "autore": "@SpaceX",
+      "data": "22 dic",
+      "ora": "20:46",
+      "testo": "La torre del Pad 2 cattura Ship 43 al ritorno dall'orbita con il Flight 16.",
+      "url": "https://x.com/SpaceX/status/2135462114399494413",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2135461960460242945/img/nUUAyMR4035AW6qJ.jpg",
+        "w": 3840,
+        "h": 2160
+       }
+      ]
+     }
+    },
+    {
+     "x": {
+      "autore": "@SpaceX",
+      "data": "23 dic",
+      "ora": "17:36",
+      "testo": "Booster 23 torna verso il Pad 2 per la cattura durante il Flight 16.",
+      "url": "https://x.com/SpaceX/status/2135776521587409221",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HaPNLvIXEAAKqC6.jpg",
+        "w": 4096,
+        "h": 2304
+       }
+      ]
+     }
+    },
+    {
+     "p": "Il 25 dicembre, poco dopo la mezzanotte ora di Roma, [@mcrs987](https://x.com/mcrs987/status/2136246174084694359) ha pubblicato un confronto visivo tra le traiettorie di ritorno di Ship 42 e Ship 43, ricostruite da telecamere poste negli stessi punti di osservazione, evidenziando una marcata differenza tra i due avvicinamenti. Sul significato del doppio recupero per i programmi futuri, [Ars Technica](https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/) ha ricordato che tutti i sedici voli di Starship erano partiti da Starbase e che la campagna del 2027 dovrebbe aprirsi in Florida."
+    },
+    {
+     "x": {
+      "autore": "@mcrs987",
+      "data": "25 dic",
+      "ora": "00:42",
+      "testo": "Confronto non ufficiale tra le traiettorie delle catture di Ship 42 e Ship 43.",
+      "url": "https://x.com/mcrs987/status/2136246174084694359",
+      "immagini": [
+       {
+        "tipo": "video",
+        "url": "https://pbs.twimg.com/amplify_video_thumb/2136245826192048129/img/J9nnvz7o9rgsa2EB.jpg",
+        "w": 2048,
+        "h": 1556
+       }
+      ]
+     }
+    },
+    {
+     "p": "Per il Flight 17, atteso con Booster 24 e Ship 44 da LC-39A come missione Starlink Group 30-1, il 24 dicembre la pianificazione CADENA è tornata a indicare NET 27 gennaio 2027 ([@SpaceNotices](https://x.com/SpaceNotices/status/2136124153828962762)). È una data non ufficiale e SpaceX non ha annunciato né una data né una finestra. [NASASpaceflight](https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/) riteneva più realistico un lancio tra l'inizio e la metà di febbraio 2027, anche perché per volare da LC-39A SpaceX dovrà ottenere una licenza FAA separata. A completare il quadro dei satelliti, il 1° dicembre [@planet4589](https://x.com/planet4589/status/2127573725721583890) aveva segnalato che alcuni Starlink V3 rilasciati dal Flight 15 non stavano alzando la propria orbita; SpaceX non ha confermato pubblicamente questa osservazione."
+    }
+   ]
+  },
+  {
+   "k": "ia",
+   "titolo": "Infrastrutture IA e accordi",
+   "sottotitolo": "Stargate Abilene entra pienamente in funzione, l'energia guida i nuovi accordi",
+   "blocchi": [
+    {
+     "p": "Il 1° dicembre, al GTC di Washington, [NVIDIA](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) ha presentato Kyber Galaxy, la versione per lo spazio del server Vera Rubin NVL72, con 72 GPU Rubin e 36 CPU Vera, progettata insieme a SpaceX per i data center in orbita. La collaborazione definirà un'architettura di riferimento anche per i satelliti Starmind di SpaceX. Il 28 dicembre la [FCC](https://docs.fcc.gov/public/attachments/DA-26-1384A1.pdf) ha modificato l'autorizzazione concessa a novembre per questa costellazione, fino a un milione di satelliti, portando la quota massima autorizzata da 1.002 a 2.000 chilometri. Le orbite operative previste restano tra 550 e 1.002 chilometri: prima di dispiegare satelliti al di fuori di questi parametri, SpaceX dovrà comunicare alla FCC le nuove quote e inclinazioni."
+    },
+    {
+     "p": "A terra, SpaceX ha continuato ad ampliare la propria presenza tra Memphis e Southaven. Il 22 dicembre il Memphis Business Journal ha riferito, come ripreso da [TeslaNorth](https://teslanorth.com/2026/12/27/spacex-southaven-mississippi-southwark-facility-acquisition/), l'acquisto per oltre 4,5 milioni di dollari della fabbrica Southwark su Stanton Road, in Mississippi; SpaceX non ha detto a quale uso la destinerà. Per i due data center vicini, soprannominati Gun Range e Spam, non risultano conferme pubbliche di entrata in funzione a dicembre. Il 30 dicembre Elon Musk ha dichiarato che SpaceX ha più di 1,2 milioni di chip NVIDIA Blackwell operativi, circa un milione dei quali GB300, senza precisare quali siti siano compresi nel totale ([Dow Jones via Morningstar](https://www.morningstar.com/news/dow-jones/202612303533/spacex-has-more-than-12-million-nvidia-blackwell-chips-operational-musk-says))."
+    },
+    {
+     "x": {
+      "autore": "@EpochAIResearch",
+      "data": "14 dic",
+      "ora": "19:30",
+      "testo": "Epoch AI confronta i tempi di costruzione dei data center IA: Colossus 1 di SpaceX è quello che ha raggiunto più rapidamente i 100 MW.",
+      "url": "https://x.com/EpochAIResearch/status/2132543678879260974",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HZhRLKGacAAFELk.png",
+        "w": 1200,
+        "h": 1500
+       }
+      ]
+     }
+    },
+    {
+     "p": "In Arizona, invece, il progetto Colossus 3 di Willcox ha incontrato l'opposizione locale. La commissione urbanistica della contea di Cochise aveva approvato l'autorizzazione il 9 dicembre; contro la decisione sono arrivati quattro ricorsi ([KJZZ](https://www.kjzz.org/business/2026-12-29/cochise-county-will-hear-four-appeals-of-land-use-approval-for-space-x-colossus-3-data-center)). Un avviso della contea fissa l'udienza pubblica per il 15 gennaio 2027 a Bisbee, con commenti scritti da inviare entro l'8 gennaio; per il 5 gennaio è prevista una sessione sul contratto di sviluppo con SpaceX ([Tucson Daily Brief](https://tucsondailybrief.com/tracking/spacex-cochise-timeline.html)). Prima di costruire servono ancora quell'accordo e le autorizzazioni statali e federali."
+    },
+    {
+     "p": "Per Stargate, la notizia principale è arrivata il 15 dicembre, quando durante la presentazione dei risultati trimestrali i dirigenti di Oracle hanno annunciato il completamento in anticipo del campus di Abilene, in Texas: il sito è pienamente operativo con 455.000 GPU GB200 e 832 MW di carico informatico ([Data Center Dynamics](https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/)). Nella stessa occasione Oracle ha detto che l'installazione delle GPU Vera Rubin nel campus Frontier, nella contea di Shackelford, comincerà a gennaio 2027 e che il sito di Saline, in Michigan, dovrebbe ricevere le GPU nell'estate 2027; a Saline, il 13 dicembre, [MLive](https://www.mlive.com/news/ann-arbor/2026/12/drone-shots-show-dozens-of-cranes-at-work-on-michigans-biggest-data-center.html) aveva pubblicato immagini dal drone con decine di gru al lavoro. Nel New Mexico, per Project Jupiter, Oracle ha riferito di essere ancora in attesa delle autorizzazioni legate al gasdotto. Il 18 dicembre [SB Energy](https://sbenergy.com/sb-energy-ercot-batch-zero/) ha annunciato di aver ottenuto 6,1 GW nelle classificazioni «Batch Zero» dell'operatore elettrico texano ERCOT per i suoi campus in Texas, tra cui quello Stargate della contea di Milam."
+    },
+    {
+     "x": {
+      "autore": "@Oracle",
+      "data": "18 dic",
+      "ora": "14:30",
+      "testo": "Oracle annuncia i risultati trimestrali e il completamento in anticipo del campus IA di Abilene.",
+      "url": "https://x.com/Oracle/status/2133917701068218630",
+      "immagini": [
+       {
+        "tipo": "foto",
+        "url": "https://pbs.twimg.com/media/HZzMFCcWsAEKSH0.jpg",
+        "w": 1080,
+        "h": 1350
+       }
+      ]
+     }
+    },
+    {
+     "p": "L'energia è stata il filo conduttore degli accordi degli altri grandi operatori. Il 4 dicembre il [Dipartimento per la protezione ambientale della Pennsylvania](https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts) ha firmato accordi vincolanti con Amazon Data Services per tre progetti, a Falls Township, Kline Township e Salem Township, e con QTS per un quarto sito a Salem Township; Amazon si è impegnata a versare 300 milioni di dollari per contribuire a ridurre i costi dell'elettricità dei clienti PECO e PPL. Il 16 dicembre la commissione della Louisiana ha approvato sette nuove centrali a gas di Entergy, per circa 5,2 GW e un costo stimato di 15 miliardi di dollari, destinate ad alimentare Hyperion, il campus di Meta: secondo Entergy, Meta ne sosterrà l'intero costo ([Data Center Dynamics](https://www.datacenterdynamics.com/en/news/entergy-louisiana-secures-approval-for-seven-natural-gas-plants-to-power-metas-5gw-hyperion-data-center-campus-in-richland-parish/))."
+    },
+    {
+     "p": "Il 21 dicembre è stato reso noto l'accordo ventennale con cui Amazon acquisterà l'intera capacità della centrale nucleare di Beaver Valley, 1.872 MW, da Vistra, a partire dal 1° gennaio 2027 e fino alla piena capacità nel 2029. X-energy e Vistra hanno inoltre firmato un accordo per sviluppare insieme un impianto da 960 MW con dodici piccoli reattori Xe-100; Amazon cofinanzia gli studi ([POWER Magazine](https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley/)). Lo stesso giorno il governatore del Mississippi ha annunciato un nuovo data center di CoreWeave a Ellisville, da 140 MW, con un investimento fino a 6,1 miliardi di dollari ([Data Center Dynamics](https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/)). Il 23 dicembre [Wisconsin Watch](https://wisconsinwatch.org/2026/12/federal-regulators-approve-wisconsin-utilitys-plan-to-bill-microsoft-for-data-center-grid-upgrades) ha riferito che la FERC ha approvato il piano per addebitare a Microsoft gli interventi sulla rete elettrica necessari al campus Fairwater. Il 28 dicembre, in Virginia, la contea di Botetourt ha approvato con quattro voti a uno un accordo rivisto con Google per un data center proposto, nonostante l'opposizione di alcuni residenti ([WSET](https://wset.com/news/local/botetourt-supervisors-approve-revised-google-data-center-agreement-despite-public-pushback-botetourt-center-at-greenfield-in-the-amsterdam-district-virginia-december-2026))."
+    },
+    {
+     "p": "Gli ultimi due giorni dell'anno hanno portato tre accordi con clienti non nominati. Il 30 dicembre [NRG Energy](https://investors.nrg.com/news-releases/news-release-details/nrg-announces-power-purchase-agreement-and-development-12-gw-new) ha annunciato una fornitura elettrica di 15 anni per circa 1 GW di carico di un data center in Texas, da alimentare con una nuova centrale a gas da 1,2 GW nella zona di Donie. Nello stesso giorno [Fermi](https://markets.ft.com/data/announce/detail?dockey=600-202612300838BIZWIRE_USPRX____20261228_BW384639-1) ha comunicato il subaffitto di 605 MW nel Project Matador, sempre in Texas, con consegne dal terzo trimestre del 2027 e la possibilità di arrivare a circa 1 GW. Il 31 dicembre [Xcel Energy](https://www.stocktitan.net/sec-filings/XEL/8-k-xcel-energy-inc-reports-material-event-ba942cf939af.html) ha reso noto un accordo ventennale per la fornitura elettrica a un data center, sostenuto da circa 4.400 MW di nuova generazione e da un investimento aggiuntivo di circa 8 miliardi di dollari; le richieste di approvazione sono attese nel 2027 ([Reuters](https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/))."
+    }
+   ]
+  }
+ ],
+ "prossimo": {
+  "titolo": "Cosa aspettarsi il mese prossimo",
+  "blocchi": [
+   {
+    "p": "Gennaio dirà quanto è vicina la partenza di Starship dalla Florida. Ship 44 deve ancora effettuare gli static fire a Massey's e poi viaggiare via mare verso il Kennedy Space Center, dove SpaceX aveva previsto il suo arrivo proprio in questo mese ([SpaceX](https://www.spacex.com/updates/starship-to-florida)); a Roberts Road, Booster 24 dovrebbe completare l'installazione dei motori e tornare a LC-39A per uno static fire, mentre resterà da osservare l'eventuale licenza FAA per il nuovo pad. A Starbase si seguiranno la prosecuzione delle prove criogeniche di Booster 25, il ricondizionamento di Booster 23 e Ship 43 in vista del loro secondo volo e l'installazione del deflettore di fiamma al Pad 1. Sul fronte regolatorio, il 27 gennaio scadranno i commenti sulla richiesta di SpaceX per la Louisiana. Per l'intelligenza artificiale, il mese comincia con l'avvio della fornitura nucleare di Vistra ad Amazon, l'attesa installazione delle prime GPU Vera Rubin a Shackelford e, il 15 gennaio, l'udienza sui ricorsi contro Colossus 3 in Arizona."
+   }
+  ]
+ },
+ "fonti": [
+  {
+   "label": "NSF, 13 dic: test del Flight 16 e arrivo di Booster 24 in Florida",
+   "url": "https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/"
+  },
+  {
+   "label": "NSF, 19 dic: Flight 16 al Pad 2 e primo rifornimento a LC-39A",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"
+  },
+  {
+   "label": "NSF, 23 dic: i veicoli del Flight 16 tornano per il ricondizionamento",
+   "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/"
+  },
+  {
+   "label": "SpaceX: Starship verso la Florida",
+   "url": "https://www.spacex.com/updates/starship-to-florida"
+  },
+  {
+   "label": "SpaceX: Flight 16",
+   "url": "https://www.spacex.com/launches/starship-flight-16"
+  },
+  {
+   "label": "FAA: modifica della licenza, revisione 11.0",
+   "url": "https://drs.faa.gov/browse/excelExternalWindow/DRSDOCID173891218620231102140506.0001?modalOpened=true"
+  },
+  {
+   "label": "Ars Technica, 22 dic: Starship verso la Florida",
+   "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
+  },
+  {
+   "label": "USACE, 28 dic: avviso su Starbase Louisiana",
+   "url": "https://www.mvn.usace.army.mil/Portals/56/docs/regulatory/publicnotices/2026-00521-SGG_PNall_.pdf"
+  },
+  {
+   "label": "NASASpaceflight: forum NSF su Flight 17 (community, non ufficiale)",
+   "url": "https://forum.nasaspaceflight.com/index.php?topic=65789.180"
+  },
+  {
+   "label": "NVIDIA, 1 dic: Kyber Galaxy con SpaceX",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+  },
+  {
+   "label": "FCC, 28 dic: ordine su Starmind",
+   "url": "https://docs.fcc.gov/public/attachments/DA-26-1384A1.pdf"
+  },
+  {
+   "label": "DCD, 15 dic: completamento di Stargate Abilene",
+   "url": "https://www.datacenterdynamics.com/en/news/oracle-completes-openais-abilene-stargate-campus-in-texas-ahead-of-schedule/"
+  },
+  {
+   "label": "NRG, 30 dic: accordo energetico in Texas",
+   "url": "https://investors.nrg.com/news-releases/news-release-details/nrg-announces-power-purchase-agreement-and-development-12-gw-new"
+  },
+  {
+   "label": "Reuters, 31 dic: accordo di Xcel Energy",
+   "url": "https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/"
+  }
+ ]
+}

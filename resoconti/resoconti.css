@@ -179,3 +179,6 @@
   .tl-foot { margin: 10px 14px 0; }
 }
 @media (prefers-reduced-motion: reduce) { .tl-ev { transition: none; } }
+
+/* Infrastrutture IA: stesso colore della pagina ia/ */
+.acc-ia { --accent: #2dd4bf; }
