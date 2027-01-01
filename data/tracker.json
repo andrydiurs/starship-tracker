@@ -1,248 +1,188 @@
 {
-  "ULTIMO_AGGIORNAMENTO": "1 gen 2027, 08:35",
+  "ULTIMO_AGGIORNAMENTO": "1 gen 2027, 18:28",
   "PROSSIMO_VOLO": {
-    "volo": "Flight 16",
-    "veicoli": "Super Heavy B23 + Ship 43",
-    "netBreve": "Decollato 21 dic, 22:14 circa; Ship catturata il 22 dic alle 20:46 circa",
-    "netStorico": "22 dic: alle 20:44 ora di Roma virata e avvicinamento finale; alle 20:46 circa SpaceX annuncia la cattura della Ship 43 alla torre. | 22 dic: alle 20:26 ora di Roma SpaceX annuncia che la Ship è in rientro nell'atmosfera. | 21 dic: decollo alle 22:14 circa ora di Roma dopo lo stop del 20 dic per una perdita nel sistema propellenti di terra; B23 catturato, S43 in volo. | 20 dic: il lancio non è partito; SpaceX conferma il nuovo tentativo per il 21 dic (22:00–23:15 ora di Roma). Piano FAA ADVZY 005 del 21 dic: opportunità di lancio nel pomeriggio (ora USA). NOTAM A4637/26: area di pericolo 20–22 dic e 4–7 gen, 22:00–23:55 ora di Roma. | 19 dic: SpaceX conferma il Flight 16 per il 20 dic; la dicitura «pending regulatory approval» non è più sulla pagina. Piano FAA ADVZY 033 invariato (primario 20/12 22:00–23:55 ora di Roma, backup 21/12; rientro primario 21/12 20:11–23:29, backup 22/12). 18 dic: il piano operativo FAA del 18 dic (ATCSCC ADVZY 031) conferma la voce di lancio «SPACEX STARSHIP FLIGHT-16, STARBASE, TX» (primario 20/12 21:00–22:55 UTC = 22:00–23:55 ora di Roma; backup 21/12, stesso orario) e aggiunge il rientro di Ship 43: primario 21/12 19:11–22:29 UTC (20:11–23:29 ora di Roma), backup 22/12. Una nuova presentazione CADENA del 17 dic conferma il Flight 16 puntato al 20 dic. Chiusure ufficiali di spiaggia e strade a Starbase il 20 e 21 dic (ordinanza n. 2026-29). 16 dic (22:05 ora di Roma): il Flight 16 compare nel piano operativo FAA (ATCSCC ADVZY 115, SpaceNotices); il piano del 17 dic (ADVZY 020) indica come primario il 20/12 21:00–22:55 UTC (22:00–23:55 ora di Roma) e come backup il 21/12 nella stessa finestra. È una finestra operativa, non l'orario di lancio. 14 dic (19:59 ora di Roma): SpaceX annuncia che il Flight 16 punta al lancio già domenica 20 dicembre; finestra di 75 minuti dalle 15:00 ora del Texas (22:00–23:15 ora di Roma); tentativi previsti il 20, 21 e 22 dicembre, poi dal 4 gennaio se necessario. 15 dic (verso le 19:35 ora di Roma): segnalata la modifica della licenza FAA VOL 23-129 Rev. 11.0, emessa e in vigore dal 14 dic; la pagina SpaceX, riletta il 17 dic, dice ancora «pending regulatory approval». Storico: 3 dic NET 16 dic nella slide CADENA (data di pianificazione); 11 dic i NOTAM di contingenza vengono spostati e indicano NET 20 dic.",
-    "net": "Decollo il 21 dic alle 22:14 circa (ora di Roma), B23 catturato e 24 Starlink V3 rilasciati. Il 22 dic alle 20:46 circa SpaceX annuncia «Mechazilla catches Starship!»: Ship 43 catturata alla torre.",
-    "sito": "Starbase, Texas (Pad 2)",
-    "obiettivo": "Ritorno e cattura alla torre sia della Ship sia del Super Heavy, con il rilascio di 24 Starlink V3",
-    "licenzaBreve": "Efficace dal 14 dic",
-    "licenzaStorico": "19 dic: licenza efficace dal 14 dic, nessun «pending» sulla pagina SpaceX. 15 dic (verso le 19:35 ora di Roma): NASASpaceflight, Spaceflight Now e SpaceNotices segnalano la modifica della licenza FAA di lancio e rientro Starship-Super Heavy, VOL 23-129 Rev. 11.0, emessa e in vigore dal 14 dic 2026, indicata come approvazione regolatoria per il Flight 16. La pagina SpaceX del Flight 16, riletta il 17 dic, riporta ancora «pending regulatory approval». 15 dic: pubblicati gli avvisi locali ai naviganti (USCG) per il lancio e per il tentativo di cattura di Ship 43, e un NOTAM sullo spazio aereo di Trinidad e Tobago (SpaceNotices). 16-17 dic: il Flight 16 è nel piano operativo FAA, primario 20/12 21:00–22:55 UTC (22:00–23:55 ora di Roma), backup 21/12.",
-    "licenzaFaa": "Rev. 11.0 in vigore dal 14 dic; il Flight 16 è partito il 21 dic con questa licenza.",
+    "volo": "Flight 17",
+    "veicoli": "Super Heavy B24 + Ship 44 (probabili, non confermato)",
+    "netBreve": "27 gen 2027, non confermato",
+    "net": "Data di pianificazione CADENA del 24 dic; SpaceX non ha annunciato una data.",
+    "netStorico": "24 dic: Starlink Group 30-1, atteso come Flight 17 da LC-39A, torna nella slide CADENA con NET 27 gen 2027 (non ufficiale).",
+    "sito": "KSC, LC-39A (non confermato)",
+    "obiettivo": "Primo lancio di Starship dalla Florida con la missione Starlink Group 30-1 (non confermato)",
+    "licenzaBreve": "Non disponibile",
+    "licenzaFaa": "Al 1 gen non risultano nuove licenze FAA; per LC-39A serve una licenza separata (NSF).",
     "licenzaSrc": {
-      "label": "@NASASpaceflight, 15 dic",
-      "url": "https://x.com/NASASpaceflight/status/2132907746559164575"
+      "label": "NSF, 23 dic",
+      "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/"
     },
     "netSrc": {
-      "label": "SpaceX, 22 dic 20:46",
-      "url": "https://x.com/SpaceX/status/2135462114399494413"
+      "label": "@SpaceNotices, 24 dic",
+      "url": "https://x.com/SpaceNotices/status/2136124153828962762"
     },
     "ship": {
-      "titolo": "Ship 43",
+      "titolo": "Ship 44 (prob.)",
       "versione": "V3",
       "stato": {
-        "label": "Catturata alla torre (22 dic)",
-        "tone": "success"
+        "label": "A Starbase, in attesa dello static fire",
+        "tone": "neutral"
       },
       "milestones": [
         {
           "nome": "Prova criogenica",
           "fatto": true,
-          "data": "entro il 23 ott",
-          "nota": "prove crio a Massey's concluse",
+          "data": "20 nov",
+          "nota": "primo cryo proof completato a Massey's",
           "src": {
-            "label": "NSF, 18 ott",
-            "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/"
+            "label": "@RGVaerialphotos, 21 nov",
+            "url": "https://x.com/RGVaerialphotos/status/2124265745681117187"
           }
         },
         {
-          "nome": "Prove di cattura al Pad 2",
-          "fatto": true,
-          "data": "26-27 ott",
-          "nota": "sollevata dai chopsticks con SQD collegato (NSF)",
+          "nome": "Static fire a Massey's",
+          "fatto": false,
+          "data": "da effettuare",
+          "nota": "il 23 dic si preparava alla campagna di static fire in Mega Bay 2",
           "src": {
-            "label": "@NASASpaceflight, 27 ott",
-            "url": "https://x.com/NASASpaceflight/status/2114904512217694216"
+            "label": "NSF, 23 dic",
+            "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/"
           }
         },
         {
-          "nome": "Motori installati",
-          "fatto": true,
-          "data": "entro il 4 dic",
-          "nota": "motori installati prima degli static fire del 5 dic",
+          "nome": "Trasporto in Florida",
+          "fatto": false,
+          "data": "gennaio 2027",
+          "nota": "la chiatta «You'll Thank Me Later» è arrivata a Brownsville il 1 gen; partenza stimata l'8 gen dal programma del porto del 31 dic (non confermato da SpaceX)",
           "src": {
-            "label": "NSF, 6 nov",
-            "url": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-awaits-faa/"
+            "label": "@LunarCitizens, 1 gen (programma del porto)",
+            "url": "https://x.com/LunarCitizens/status/2139028575156068750"
           }
         },
         {
-          "nome": "Static fire",
-          "fatto": true,
-          "data": "4-5 dic",
-          "nota": "Static fire a 1 motore (5 dic, ~01:10) e a 6 motori (5 dic, ~17:15, ora di Roma); poi rientro al sito di produzione il 7 dic",
+          "nome": "Impilamento con B24 a LC-39A",
+          "fatto": false,
+          "data": "da effettuare",
           "src": {
-            "label": "@NASASpaceflight, 5 dic",
-            "url": "https://x.com/NASASpaceflight/status/2129278621407981867"
+            "label": "@NASASpaceflight, 24 dic",
+            "url": "https://x.com/NASASpaceflight/status/2136126486205587559"
           }
         },
         {
-          "nome": "Controlli finali e FTS",
-          "fatto": true,
-          "data": "entro il 18 dic",
-          "nota": "uscita dalla Mega Bay 2 la sera del 18 dic (non confermato)",
+          "nome": "Prova generale con rifornimento a LC-39A",
+          "fatto": false,
+          "data": "da effettuare",
           "src": {
-            "label": "Starship Desk, 13 dic (non confermato)",
-            "url": "https://starshipdesk.com/v/S43/"
-          }
-        },
-        {
-          "nome": "Carico degli Starlink V3",
-          "fatto": true,
-          "data": "prima del lancio",
-          "nota": "SpaceX: 24 Starlink V3 a bordo (21 dic).",
-          "src": {
-            "label": "@SpaceX, 21 dic",
-            "url": "https://x.com/SpaceX/status/2135119342614245502"
-          }
-        },
-        {
-          "nome": "Rollout al Pad 2 e impilamento",
-          "fatto": true,
-          "data": "19 dic",
-          "nota": "impilata su B23 al Pad 2 (NSF)",
-          "src": {
-            "label": "Starship Desk, S43 (non confermato)",
-            "url": "https://starshipdesk.com/v/S43/"
+            "label": "@NASASpaceflight, 24 dic",
+            "url": "https://x.com/NASASpaceflight/status/2136126486205587559"
           }
         },
         {
           "nome": "Lancio",
-          "fatto": true,
-          "data": "21 dic, 22:14 circa",
-          "nota": "decollo dal Pad 2; hot-staging confermato da SpaceX",
+          "fatto": false,
+          "data": "da definire",
           "src": {
-            "label": "@SpaceX, decollo",
-            "url": "https://x.com/SpaceX/status/2135121847352004900"
-          }
-        },
-        {
-          "nome": "Spegnimento dei motori (SECO)",
-          "fatto": true,
-          "data": "21 dic, 22:22",
-          "nota": "salita completata, coast verso l'orbita",
-          "src": {
-            "label": "@LabPadre, SECO di Ship 43",
-            "url": "https://x.com/LabPadre/status/2135123803218817151"
-          }
-        },
-        {
-          "nome": "Inserimento in orbita",
-          "fatto": true,
-          "data": "21 dic, 22:41",
-          "nota": "accensione di inserimento completata, Ship 43 in orbita (SpaceX)"
-        },
-        {
-          "nome": "Rilascio di 24 Starlink V3",
-          "fatto": true,
-          "data": "21 dic, 22:59–23:30",
-          "nota": "tutti i 24 Starlink V3 rilasciati in orbita (SpaceX)",
-          "src": {
-            "label": "@SpaceX, rilascio Starlink",
-            "url": "https://x.com/SpaceX/status/2135140756843069584"
-          }
-        },
-        {
-          "nome": "Rientro e cattura alla torre",
-          "fatto": true,
-          "data": "22 dic, 20:46 circa",
-          "nota": "rientro in atmosfera alle 20:26, virata alle 20:44 e cattura dalle chopsticks della torre alle 20:46 circa (SpaceX)",
-          "src": {
-            "label": "@SpaceX, cattura",
-            "url": "https://x.com/SpaceX/status/2135462114399494413"
+            "label": "SpaceX, trasporto in Florida",
+            "url": "https://www.spacex.com/updates/starship-to-florida"
           }
         }
       ]
     },
     "booster": {
-      "titolo": "Super Heavy B23",
+      "titolo": "Super Heavy B24 (prob.)",
       "versione": "V3",
       "stato": {
-        "label": "Catturato dalla torre (21 dic)",
-        "tone": "accent"
+        "label": "In Florida, nella Gigabay di Roberts Road",
+        "tone": "neutral"
       },
       "milestones": [
         {
           "nome": "Prova criogenica",
           "fatto": true,
-          "data": "15 ott",
-          "nota": "nuove prove a Massey's dal 28 ott, esito non comunicato",
+          "data": "22-23 nov",
+          "nota": "primo cryo proof a Massey's completato",
           "src": {
-            "label": "NSF, 18 ott",
-            "url": "https://www.nasaspaceflight.com/2026/10/spacex-flight-15-16-milestones/"
+            "label": "@RGVaerialphotos, 22 nov",
+            "url": "https://x.com/RGVaerialphotos/status/2124613056231817244"
+          }
+        },
+        {
+          "nome": "Trasporto in Florida",
+          "fatto": true,
+          "data": "13 dic",
+          "nota": "sbarcato al Kennedy Space Center senza motori",
+          "src": {
+            "label": "Spaceflight Now, 13 dic",
+            "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/"
+          }
+        },
+        {
+          "nome": "Prime prove a LC-39A",
+          "fatto": true,
+          "data": "17-18 dic",
+          "nota": "posizionato sull'OLM e caricamento parziale di ossigeno liquido, senza motori",
+          "src": {
+            "label": "NSF, 19 dic",
+            "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"
           }
         },
         {
           "nome": "Motori installati",
-          "fatto": true,
-          "data": "entro il 9 dic",
-          "nota": "motori installati prima del rollout al Pad 2",
+          "fatto": false,
+          "data": "in corso il 23 dic",
+          "nota": "33 Raptor 3 da installare in Florida",
           "src": {
-            "label": "NSF, 6 nov",
-            "url": "https://www.nasaspaceflight.com/2026/11/starship-flight-15-awaits-faa/"
+            "label": "NSF, 23 dic",
+            "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/"
           }
         },
         {
-          "nome": "Rollout al Pad 2",
-          "fatto": true,
-          "data": "9 dic",
-          "nota": "montato sull'OLM e rilasciato dai chopstick",
+          "nome": "Static fire a LC-39A",
+          "fatto": false,
+          "data": "da effettuare",
           "src": {
-            "label": "@TrackingTheSB, 9 dic",
-            "url": "https://x.com/TrackingTheSB/status/2130777430373830692"
+            "label": "@NASASpaceflight, 24 dic",
+            "url": "https://x.com/NASASpaceflight/status/2136126486205587559"
           }
         },
         {
-          "nome": "Static fire",
-          "fatto": true,
-          "data": "11 dic, ~22:25",
-          "nota": "static fire a 33 motori a piena durata al Pad 2 (NSF, LabPadre); SpaceX lo ha confermato il 12 dic",
+          "nome": "Impilamento con S44 a LC-39A",
+          "fatto": false,
+          "data": "da effettuare",
           "src": {
-            "label": "@SpaceX, 12 dic",
-            "url": "https://x.com/SpaceX/status/2131794819584491979"
+            "label": "@NASASpaceflight, 24 dic",
+            "url": "https://x.com/NASASpaceflight/status/2136126486205587559"
           }
         },
         {
-          "nome": "Rientro in Mega Bay 1",
-          "fatto": true,
-          "data": "12 dic",
-          "nota": "sollevato dal mount del Pad 2 e riportato in produzione per FTS e controlli finali (NSF)",
+          "nome": "Prova generale con rifornimento a LC-39A",
+          "fatto": false,
+          "data": "da effettuare",
           "src": {
-            "label": "@LabPadre, 12 dic",
-            "url": "https://x.com/LabPadre/status/2131814636056088787"
+            "label": "@NASASpaceflight, 24 dic",
+            "url": "https://x.com/NASASpaceflight/status/2136126486205587559"
           }
         },
         {
-          "nome": "Nuovo rollout al Pad 2",
-          "fatto": true,
-          "data": "18 dic",
-          "nota": "Rollout da Mega Bay 1 e posa sul mount del Pad 2 in mattinata (NSF Starbase Live, ENNEPS)",
+          "nome": "Lancio",
+          "fatto": false,
+          "data": "da definire",
           "src": {
-            "label": "@ENNEPS, 18 dic",
-            "url": "https://x.com/ENNEPS/status/2133918003850813706"
-          }
-        },
-        {
-          "nome": "Impilamento con S43 al Pad 2",
-          "fatto": true,
-          "data": "19 dic",
-          "nota": "stack completo al Pad 2 (NSF)"
-        },
-        {
-          "nome": "Lancio e hot-staging",
-          "fatto": true,
-          "data": "21 dic, 22:14 circa",
-          "nota": "hot-staging confermato da SpaceX",
-          "src": {
-            "label": "@SpaceX, hot-staging",
-            "url": "https://x.com/SpaceX/status/2135122586644189635"
-          }
-        },
-        {
-          "nome": "Boostback e cattura alla torre",
-          "fatto": true,
-          "data": "21 dic, 22:21 circa",
-          "nota": "B23 catturato dalle chopsticks del Pad 2, primo booster V3 catturato; per NSF con un motore fuori uso (non confermato da SpaceX). Diverso dal previsto: motore fuori uso secondo NSF.",
-          "src": {
-            "label": "@SpaceX, cattura del Super Heavy",
-            "url": "https://x.com/SpaceX/status/2135123539711697034"
+            "label": "SpaceX, trasporto in Florida",
+            "url": "https://www.spacex.com/updates/starship-to-florida"
           }
         }
       ]
     }
   },
   "NEWS": [
+    {
+      "data": "1 gen",
+      "sez": "Prototipi",
+      "testo": "La chiatta «You'll Thank Me Later» è entrata oltre i moli di Brazos Santiago, verso il Porto di Brownsville, il 1 gen alle 13:50 ora di Roma (@JConcilus). Gli osservatori ritengono che vada a prelevare Ship 44 per portarla in Florida, non confermato da SpaceX. Secondo il programma del porto del 31 dic condiviso da @LunarCitizens, la partenza è stimata per l'8 gen (https://x.com/LunarCitizens/status/2139028575156068750); questa data non è confermata da SpaceX.",
+      "breve": "Chiatta YTML tornata a Brownsville, partenza stimata l'8 gen (nc)",
+      "src": {
+        "label": "@JConcilus, 1 gen",
+        "url": "https://x.com/JConcilus/status/2138989758395158686"
+      }
+    },
     {
       "data": "1 gen",
       "sez": "Test",
@@ -2766,9 +2706,9 @@
       "testo": "In una risposta su X, @RGVaerialphotos scrive che le Mega Bay verranno demolite per l'espansione delle Gigabay. Non è un annuncio e nella foto le due Mega Bay sono ancora in piedi (https://x.com/RGVaerialphotos/status/2137363519817630093)."
     },
     {
-      "titolo": "Chiatta YTML verso Brownsville, forse per Ship 44",
-      "data": "26 dic",
-      "testo": "La chiatta «You'll Thank Me Later» ha lasciato Port Canaveral verso Brownsville. Che sia diretta a prelevare Ship 44 per il trasporto in Florida è non confermato: lo riportano gli spotter, SpaceX non l'ha confermato. Il 27 dic era al largo di Miami; arrivo stimato intorno al 1° gennaio (https://x.com/JConcilus/status/2136904962756202819 · https://x.com/JConcilus/status/2137226860391985254)."
+      "titolo": "Chiatta YTML a Brownsville, forse per Ship 44",
+      "data": "1 gen",
+      "testo": "Partita da Port Canaveral il 26 dic, la chiatta «You'll Thank Me Later» è arrivata a Brownsville il 1 gen alle 13:50 ora di Roma. Gli osservatori ritengono che vada a prelevare Ship 44 per il trasporto in Florida: SpaceX non l'ha confermato. Il programma del porto del 31 dic, condiviso da @LunarCitizens, indicava la partenza stimata per l'8 gen (https://x.com/JConcilus/status/2138989758395158686 · https://x.com/LunarCitizens/status/2139028575156068750)."
     },
     {
       "titolo": "B22: operazioni di recupero dei detriti nel Golfo",
@@ -3643,12 +3583,12 @@
       "volo": "Flight 17",
       "voloNc": true,
       "volato": false,
-      "breve": "Terzo cryo proof completato; rientrata al Production Site con B24 (24 nov, nc).",
-      "note": "Il 25 ott spostata sul supporto centrale di Mega Bay 2. Al 30 ott ha ricevuto i raceway dopo l'impilamento finale del 20 ott (NSF). 19 nov: uscita da Mega Bay 2 e arrivata alla stazione crio di Massey's verso le 22:24 per prove di pressione, crio e thrust simulator (NSF). 20 nov: primo cryo proof completato (@RGVaerialphotos). Nella notte tra 20 e 21 nov doppio round di prove crio secondo @VickiCocks15 (non confermato); Next Spaceflight indica il cryo proof #2 il 21 nov. Notte tra 23 e 24 nov: terzo carico criogenico, non è chiaro se fosse un test della ship o della tank farm (@VickiCocks15, non confermato). 24 nov: terzo cryo proof completato (RGV, nc), poi rientro al Production Site insieme a Booster 24, primo doppio roll del programma (@VickiCocks15, RGV, non confermato). NSF (22-23 nov) la indica in coppia con B24 per il Flight 17, possibile debutto dal Pad 39A (non confermato). 26 dic: la chiatta YTML ha lasciato Port Canaveral verso Brownsville; che vada a prelevare Ship 44 è non confermato. Al 23 dic Ship 44 risultava in Mega Bay 2.",
-      "data": "24 nov",
+      "breve": "Prove criogeniche a Massey's completate; a Starbase in attesa dello static fire. Il 1 gen la chiatta YTML è tornata a Brownsville, presumibilmente per portarla in Florida (non confermato).",
+      "note": "Il 25 ott spostata sul supporto centrale di Mega Bay 2. Al 30 ott ha ricevuto i raceway dopo l'impilamento finale del 20 ott (NSF). 19 nov: uscita da Mega Bay 2 e arrivata alla stazione crio di Massey's verso le 22:24 per prove di pressione, crio e thrust simulator (NSF). 20 nov: primo cryo proof completato (@RGVaerialphotos). Nella notte tra 20 e 21 nov doppio round di prove crio secondo @VickiCocks15 (non confermato); Next Spaceflight indica il cryo proof #2 il 21 nov. Notte tra 23 e 24 nov: terzo carico criogenico, non è chiaro se fosse un test della ship o della tank farm (@VickiCocks15, non confermato). 24 nov: terzo cryo proof completato (RGV, nc), poi rientro al Production Site insieme a Booster 24, primo doppio roll del programma (@VickiCocks15, RGV, non confermato). NSF (22-23 nov) la indica in coppia con B24 per il Flight 17, possibile debutto dal Pad 39A (non confermato). 26 dic: la chiatta YTML ha lasciato Port Canaveral verso Brownsville; che vada a prelevare Ship 44 è non confermato. Al 23 dic Ship 44 risultava in Mega Bay 2. 1 gen 2027: la chiatta YTML è arrivata a Brownsville alle 13:50 ora di Roma; il programma del porto del 31 dic indicava una partenza stimata per l'8 gen (non confermato da SpaceX).",
+      "data": "1 gen",
       "src": {
-        "label": "@RGVaerialphotos, 24 nov",
-        "url": "https://x.com/RGVaerialphotos/status/2125126401380741500"
+        "label": "@JConcilus, 1 gen",
+        "url": "https://x.com/JConcilus/status/2138989758395158686"
       },
       "prove": [
         {
