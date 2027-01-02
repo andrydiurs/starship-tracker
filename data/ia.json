@@ -1,5 +1,5 @@
 {
-  "ultimoAggiornamento": "1 gen 2027, 08:35",
+  "ultimoAggiornamento": "2 gen 2027, 08:25",
   "intro": "I grandi cantieri delle infrastrutture per l'intelligenza artificiale e gli accordi stipulati per energia, calcolo, chip e joint venture. Ogni voce ha data e fonte; le voci «non confermato» vengono da fonti non ufficiali.",
   "cantieri": [
     {
@@ -228,8 +228,8 @@
       "stato": "In costruzione, con nodi sui permessi",
       "capacita": "Non pubblicata da OpenAI",
       "breve": "Il sito Stargate del New Mexico, sviluppato con Oracle e STACK Infrastructure, alle prese con i permessi per il gasdotto e la generazione elettrica.",
-      "dettagli": "Il 15 dicembre 2026 il CEO di Oracle ha detto che l'azienda continua a lavorare con le autorità locali, statali e federali, che si aspettava l'approvazione FERC per il gasdotto a dicembre e che procede sia con la generazione sul posto sia con la rete. Il 10 novembre 2026 i commissari della contea di Doña Ana avevano autorizzato una seconda contestazione di inadempienza verso gli sviluppatori.",
-      "data": "15 dic 2026",
+      "dettagli": "Il 15 dicembre 2026 il CEO di Oracle ha detto che l'azienda continua a lavorare con le autorità locali, statali e federali, che si aspettava l'approvazione FERC per il gasdotto a dicembre e che procede sia con la generazione sul posto sia con la rete. Il 10 novembre 2026 i commissari della contea di Doña Ana avevano autorizzato una seconda contestazione di inadempienza verso gli sviluppatori. Il 1 gennaio 2027 la governatrice del New Mexico Deb Haaland ha firmato un ordine esecutivo che sospende i nuovi grandi data center con domanda di picco superiore a 20 MW; l'ordine non si applica ai progetti già avviati, compreso Project Jupiter.",
+      "data": "1 gen 2027",
       "nc": false,
       "src": {
         "label": "DCD, 15 dic 2026",
@@ -239,6 +239,10 @@
         {
           "label": "Bernalillo Herald",
           "url": "https://bernalilloherald.com/article/don-a-ana-county-sends-second-breach-notice-to-project-jupiter-developers/"
+        },
+        {
+          "label": "Albuquerque Journal, 1 gen 2027",
+          "url": "https://www.abqjournal.com/news/in-first-official-action-as-governor-haaland-orders-moratorium-on-new-large-scale-data-centers/3192070"
         }
       ]
     },
